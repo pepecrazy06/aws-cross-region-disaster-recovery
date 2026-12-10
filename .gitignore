@@ -1,0 +1,11 @@
+*.pem
+*.ppk
+.env
+.env.*
+.aws/
+credentials
+__pycache__/
+*.pyc
+*.key
+evidence/private/
+private/
