@@ -1,18 +1,17 @@
 # Danh mục minh chứng tuần 01
 
-Phiên thực hành 10/12/2026. Bộ ảnh gốc được lưu trong hồ sơ riêng, không đăng vào repository công khai vì có thể chứa Account ID, địa chỉ IP và thông tin tài khoản.
+Ngày thực hành: 10/12/2026. Đã nhận 37 ảnh (12 ảnh ban đầu, 25 ảnh bổ sung). Ảnh gốc lưu riêng, không công khai thông tin tài khoản AWS.
 
-| Minh chứng | Trạng thái |
+| Nhóm minh chứng | Nội dung kiểm chứng |
 |---|---|
-| VPC Tags | Có ảnh |
-| VPC Resource Map | Có ảnh hai phần |
-| Main Route Table | Có ảnh |
-| Internet Gateway | Có ảnh |
-| Web SG inbound/outbound/tags | Có ảnh |
-| DB SG inbound/outbound | Có ảnh; outbound chưa thấy đích |
-| Ngân sách và End Lab | Có ảnh $0/$50 |
-| CIDR và quy tắc định tuyến chi tiết | Cần bổ sung ảnh đầy đủ |
-| DB SG Tags | Cần bổ sung |
-| Vùng dự phòng, IAM, Key Pair, S3 | Chưa có minh chứng |
+| VPC | Details, CIDR 10.10.0.0/16, DNS, Resource Map, Tags |
+| Subnet | 4 subnet, CIDR, 2 AZ, Tags từng subnet |
+| Route table | Public, Private 1, Private 2, Main; Routes và Tags |
+| Internet Gateway | Attached và Tags |
+| Web Security Group | Details, Inbound, Outbound, Tags |
+| DB Security Group | Details, Inbound TCP 3306 từ Web SG, Outbound, Tags |
+| IAM | LabRole Permissions, Trust relationships (một phần), Instance Profile ARN |
+| Chi phí | Learner Lab phiên đầu $0/$50; Console Cost and Usage tháng hiện tại $0.00 |
+| Trạng thái Lab | End Lab phiên đầu và cấu hình vẫn tồn tại sau khi mở lại |
 
-Cần chụp Console/CLI thể hiện Account ID, Region và thời gian theo yêu cầu GVHD, lưu bản gốc riêng để nộp. Không sửa ảnh để tạo bằng chứng giả; nếu chụp bổ sung phải ghi đúng ngày chụp.
+Một số ảnh trùng nội dung; lựa chọn ảnh rõ nhất khi trình bày. Chưa có thời gian chụp hiển thị rõ trên nhiều ảnh, và một ảnh Private Route Table 2 thiếu thanh Region. Ảnh IAM hiển thị Global; ngày tạo role không phải thời gian chụp. Cần lưu bản gốc để đối chiếu và bổ sung chứng cứ thời gian theo yêu cầu GVHD.

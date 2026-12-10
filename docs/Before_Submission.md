@@ -1,13 +1,11 @@
-# Danh sách cần hoàn thiện trước khi nộp
+# Danh sách rà soát tuần 01
 
-- [ ] VPC dự phòng, subnet, bảng định tuyến, IGW, nhóm bảo mật và thẻ.
-- [ ] Cặp khóa riêng us-west-2; không đưa file .pem lên Git.
-- [ ] Kiểm tra LabRole/LabInstanceProfile.
-- [ ] Hai bucket S3, Versioning và kiểm thử hai phiên bản.
-- [ ] Bổ sung ảnh Console/CLI đầy đủ ID tài khoản, vùng, thời gian; CIDR, quy tắc định tuyến, thẻ và đích lưu lượng ra DB SG.
-- [ ] Kiểm tra tài nguyên tính phí và chi phí cuối tuần; dọn dẹp theo quy định GVHD.
+- [x] Kiểm tra CIDR, subnet, định tuyến, IGW và Security Group tại vùng chính.
+- [x] Đối chiếu thẻ của 12 tài nguyên nền tảng.
+- [x] Kiểm tra LabRole/LabInstanceProfile.
+- [x] Khởi tạo kho GitHub và cập nhật tài liệu tiến độ.
+- [ ] Hoàn thiện các hạng mục nền tảng còn lại theo yêu cầu tuần 1 (mạng liên vùng, S3, Versioning và cặp khóa riêng us-west-2).
+- [ ] Bổ sung minh chứng thể hiện Account ID, Region và thời gian chụp theo yêu cầu.
+- [ ] Kiểm tra tài nguyên tính phí, chi phí và dọn dẹp theo quy định GVHD.
 - [ ] Điền nhật ký công việc thực tế tối thiểu 8 giờ/sinh viên.
-- [ ] Kiểm chứng lý thuyết và sơ đồ; cập nhật báo cáo theo kết quả thực tế.
-- [x] Khởi tạo kho GitHub và tài liệu tiến độ.
-- [ ] Lưu ảnh và báo cáo đầy đủ ở nơi riêng tư; cấp quyền xem GVHD nếu yêu cầu.
-- [ ] Xuất báo cáo và nhật ký sang PDF nếu cần nộp.
+- [ ] Rà soát lý thuyết, sơ đồ, báo cáo và ảnh gốc trước khi nộp.

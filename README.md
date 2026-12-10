@@ -9,10 +9,11 @@
 Thiết kế và kiểm thử chiến lược sao lưu và khôi phục (Backup & Restore) giữa us-east-1 và us-west-2 trên AWS Learner Lab; đo RTO và RPO thực tế trong buổi diễn tập cuối dự án.
 
 ## Tiến độ tuần 01 (10/12/2026)
-- Đã tạo VPC và nền tảng mạng vùng chính, nhóm bảo mật máy chủ web và cơ sở dữ liệu. Cần kiểm tra bổ sung thẻ và đích của quy tắc lưu lượng ra của DB SG, cùng một số minh chứng mạng.
-- Chưa tạo VPC dự phòng, hai bucket S3, cặp khóa vùng Tây và chưa xác minh IAM.
-- Đã kết thúc phiên Lab; ngân sách hiển thị đã dùng 0 USD trên 50 USD (có thể cập nhật trễ).
-- Sơ đồ là kiến trúc mục tiêu đề xuất, không phải hệ thống đã triển khai đầy đủ.
+- Thiết lập VPC tại us-east-1 với 4 subnet trên 2 Availability Zone, 4 bảng định tuyến, 1 Internet Gateway và 2 Security Group.
+- Kiểm tra CIDR, định tuyến, quy tắc truy cập và thẻ của 12 tài nguyên nền tảng.
+- Xác nhận LabRole, LabInstanceProfile và danh sách chính sách IAM có sẵn.
+- Kiểm tra lại cấu hình sau khi khởi động Learner Lab. Ngân sách phiên đầu hiển thị $0/$50; chi phí tháng hiện tại trên Console hiển thị $0.00.
+- Kết quả trên phản ánh phạm vi đã kiểm chứng tại thời điểm cập nhật, không phải toàn bộ hệ thống DR.
 
 ## Kế hoạch bốn tuần
 1. Nghiên cứu, thiết kế kiến trúc, thiết lập nền tảng, gắn thẻ.

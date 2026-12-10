@@ -8,7 +8,7 @@
 | Nhóm | Monitoring & Operations |
 | Môn học | Điện toán đám mây – HK1 2026–2027, đợt 2 |
 | Ngày cập nhật | 10/12/2026 |
-| Trạng thái | Dự thảo tiến độ – dừng trước bước tạo VPC dự phòng |
+| Trạng thái | Báo cáo tiến độ – nền tảng mạng vùng chính và IAM |
 
 ### 1. Mục tiêu tuần 1
 Nghiên cứu các dịch vụ AWS và chiến lược DR; xây dựng kiến trúc hai vùng; chuẩn bị VPC, IAM, S3, cặp khóa và thẻ. Thu thập minh chứng thực tế và lập nhật ký công việc tối thiểu 8 giờ/sinh viên.
@@ -52,27 +52,66 @@ Backup & Restore sao lưu dữ liệu và tái tạo hệ thống khi cần; Pil
 | NAT Gateway / VPC endpoint | Không / Không | Không / Không |
 | Thẻ bắt buộc | Project, Owner | Project, Owner |
 
-CIDR trên là quy hoạch; cần đối chiếu Console trước khi xác nhận. Xem [sơ đồ kiến trúc](../architecture/README.md).
+CIDR tại us-east-1 đã được đối chiếu với Console; thông số us-west-2 thuộc thiết kế mục tiêu. Xem [sơ đồ kiến trúc](../architecture/README.md).
 
-### 6. Kết quả thực tế phiên 1
+### 6. Kết quả triển khai và kiểm tra cấu hình
 
-| Hạng mục | Kết quả |
+#### 6.1. Hạ tầng mạng tại us-east-1
+
+| Hạng mục | Kết quả quan sát trên AWS Console |
 |---|---|
-| VPC vùng chính | dr-primary-vpc; 4 subnet tại us-east-1a/1b; 4 bảng định tuyến và 1 IGW. |
-| Bảng định tuyến | Main = Yes; 3 bảng còn lại có liên kết tường minh 1, 1, 2 subnet. Cần bổ sung ảnh quy tắc và CIDR. |
-| Internet Gateway | dr-primary-igw, Attached, đủ thẻ. |
-| Web SG | SSH TCP 22 từ một IP /32; HTTP TCP 80 từ mọi IPv4; outbound all traffic; đủ thẻ. |
-| DB SG | TCP 3306 chỉ từ Web SG; một quy tắc outbound all traffic, còn xác minh đích và thẻ. |
-| Learner Lab | End Lab; bộ đếm 00:00; chi phí hiển thị $0/$50, có thể cập nhật chậm. |
+| VPC | dr-primary-vpc, 10.10.0.0/16, Available; DNS hostnames và DNS resolution Enabled; tenancy default. |
+| Public subnet 1 | us-east-1a, 10.10.1.0/24, Available. |
+| Public subnet 2 | us-east-1b, 10.10.2.0/24, Available. |
+| Private subnet 1 | us-east-1a, 10.10.11.0/24, Available. |
+| Private subnet 2 | us-east-1b, 10.10.12.0/24, Available. |
+| Internet Gateway | dr-primary-igw, Attached vào VPC dự án. |
 
-### 7. Minh chứng
-Ảnh thực tế được lưu riêng để nộp GVHD, không đăng công khai thông tin tài khoản/IP. Một số ảnh cắt khung cần bổ sung Account ID, Region, thời gian, CIDR, quy tắc định tuyến và cấu hình DB SG. Xem [danh mục minh chứng](../evidence/week01/README.md).
+#### 6.2. Kiểm tra định tuyến
+
+| Bảng định tuyến | Destination | Target | Trạng thái | Liên kết subnet tường minh |
+|---|---|---|---|---|
+| dr-primary-rtb-public | 0.0.0.0/0; 10.10.0.0/16 | IGW; local | Active | 2 |
+| dr-primary-rtb-private1-us-east-1a | 10.10.0.0/16 | local | Active | 1 |
+| dr-primary-rtb-private2-us-east-1b | 10.10.0.0/16 | local | Active | 1 |
+| dr-primary-rtb-main | 10.10.0.0/16 | local | Active | 0 |
+
+Hai subnet công khai sử dụng bảng định tuyến có tuyến mặc định qua IGW. Hai subnet riêng tư chỉ có tuyến local. Chưa kiểm thử kết nối bằng EC2/RDS; kết quả hiện tại là kiểm tra cấu hình.
+
+#### 6.3. Kiểm tra Security Group
+
+| Security Group | Hướng | Giao thức/cổng | Nguồn hoặc đích |
+|---|---|---|---|
+| dr-primary-web-sg | Inbound | TCP 22 | IP quản trị /32 |
+| dr-primary-web-sg | Inbound | TCP 80 | 0.0.0.0/0 |
+| dr-primary-web-sg | Outbound | All traffic | 0.0.0.0/0 |
+| dr-primary-db-sg | Inbound | TCP 3306 | dr-primary-web-sg |
+| dr-primary-db-sg | Outbound | All traffic | 0.0.0.0/0 |
+
+#### 6.4. Kiểm tra thẻ tài nguyên
+Đã đối chiếu thẻ Name, Project=DisasterRecovery, Owner, Environment=Lab, Role=Primary trên 12 tài nguyên thuộc phạm vi kiểm tra (1 VPC, 4 subnet, 4 bảng định tuyến, 1 IGW, 2 Security Group). Không tính các tài nguyên mặc định tự sinh của VPC vào tổng số này.
+
+#### 6.5. Kiểm tra IAM
+
+| Thuộc tính | Kết quả |
+|---|---|
+| IAM Role | LabRole |
+| Instance Profile | LabInstanceProfile, xác nhận qua ARN trong Summary |
+| Chính sách gắn với role | 7 (4 AWS managed, 3 customer managed) |
+| Maximum session duration | 1 giờ |
+| Trusted entities quan sát được | Có EC2 và CloudFormation |
+| Phạm vi IAM | Global |
+
+Giữ nguyên các quyền do Learner Lab cấp. Ảnh Trust relationships chỉ thể hiện một phần chính sách; chưa xác minh quyền CRR và AWS Backup.
+
+### 7. Minh chứng và đánh giá
+Đã đối chiếu 37 ảnh nhận được, gồm 12 ảnh ban đầu và 25 ảnh bổ sung; một số ảnh trùng nội dung. VPC và các tài nguyên mạng đã quan sát vẫn tồn tại sau khi khởi động lại Lab. Cấu hình kiểm tra phù hợp với quy hoạch mạng. Một số ảnh chưa thể hiện thời gian chụp hoặc đầy đủ thanh Region; cần bổ sung theo yêu cầu GVHD. Ảnh gốc lưu riêng. Xem [danh mục minh chứng](../evidence/week01/README.md).
 
 ### 8. Chi phí và quản lý tài nguyên
-Ngày 10/12/2026, ngân sách hiển thị $0/$50. Đã End Lab nhưng chưa xác minh toàn bộ tài nguyên tính phí hai vùng và chưa thực hiện cleanup đầy đủ. Cần xác nhận quy định giữ hạ tầng nền tảng giữa các phiên với GVHD. End Lab không đồng nghĩa với xóa tài nguyên.
+Ngày 10/12/2026, ngân sách khi kết thúc phiên đầu hiển thị $0/$50. Sau khi mở lại Lab, mục Cost and Usage hiển thị chi phí tháng hiện tại $0.00. Các số liệu có thể cập nhật trễ và không chứng minh chi phí toàn dự án bằng 0. Chưa xác minh toàn bộ tài nguyên tính phí hai vùng và chưa xác nhận kết thúc phiên kiểm tra bổ sung. Cần xác nhận quy định giữ hạ tầng nền tảng giữa các phiên với GVHD. End Lab không đồng nghĩa với xóa tài nguyên.
 
-### 9. Công việc còn lại và rủi ro
-Tạo nền tảng vùng dự phòng; tạo Key Pair us-west-2; kiểm tra IAM; tạo hai S3 bucket, bật và kiểm thử Versioning; rà soát thẻ, chi phí, ảnh và nhật ký. CRR yêu cầu Versioning tại hai bucket và vai trò có quyền/quan hệ tin cậy thích hợp; không tạo vai trò mới trái yêu cầu. AWS Backup và Route 53 cũng cần kiểm tra quyền thực tế.
+### 9. Giới hạn đánh giá
+Báo cáo này chỉ xác nhận nền tảng mạng us-east-1 và IAM. Các thành phần còn lại trong thiết kế liên vùng, lưu trữ S3, sao lưu, khôi phục và chuyển đổi dự phòng chưa được xác nhận trong phạm vi minh chứng hiện có. Cần kiểm tra quyền dịch vụ thực tế của Learner Lab; không tạo IAM role trái quy định. RTO/RPO chưa được đo.
 
 ### 10. Khai báo sử dụng AI
 ChatGPT hỗ trợ tổng hợp kiến thức, đề xuất kiến trúc, quy hoạch CIDR, hướng dẫn thao tác, lập mẫu báo cáo/nhật ký, sơ đồ và cập nhật Git. Sinh viên trực tiếp triển khai AWS và chịu trách nhiệm kiểm chứng, giải thích mọi cấu hình. AI không trực tiếp triển khai tài nguyên AWS.
