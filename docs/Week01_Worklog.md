@@ -15,3 +15,6 @@
 | | **Tổng thời gian thực tế** | … | Chưa xác nhận số giờ |
 
 Chỉ ghi thời gian sinh viên thực tế làm việc, không tính trùng hoặc tự ước lượng thời gian chưa xác nhận.
+
+### Đối chiếu thời gian
+Tên các tệp ảnh bổ sung chứa mốc 15:56:34–16:09:57 ngày 10/12/2026; chưa xác minh đây là giờ chụp thực tế hay múi giờ. Không dùng để tự điền tổng giờ làm việc. Sinh viên xác nhận thời lượng thực tế trước khi nộp.

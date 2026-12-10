@@ -15,3 +15,5 @@ Ngày thực hành: 10/12/2026. Đã nhận 37 ảnh (12 ảnh ban đầu, 25 �
 | Trạng thái Lab | End Lab phiên đầu và cấu hình vẫn tồn tại sau khi mở lại |
 
 Một số ảnh trùng nội dung; lựa chọn ảnh rõ nhất khi trình bày. Chưa có thời gian chụp hiển thị rõ trên nhiều ảnh, và một ảnh Private Route Table 2 thiếu thanh Region. Ảnh IAM hiển thị Global; ngày tạo role không phải thời gian chụp. Cần lưu bản gốc để đối chiếu và bổ sung chứng cứ thời gian theo yêu cầu GVHD.
+
+Xem [danh mục tên tệp và mốc thời gian nguồn](Image_Index.md). Báo cáo Word có phụ lục ảnh được lưu riêng cùng bộ minh chứng, không đưa dữ liệu tài khoản AWS lên kho công khai.
