@@ -19,4 +19,4 @@
 
 Minh chứng theo nhóm công việc: [Biên bản triển khai](../week01/docs/03-deployment-record.md), [Danh mục ảnh](../evidence/week01/README.md), [Hồ sơ tuần 01](../week01/README.md).
 
-Mốc thao tác AWS ngày 10/12/2026: [CloudTrail](../week01/docs/05-cloudtrail-review.md). Ngày 11/12 bổ sung triển khai S3 hai vùng và kiểm tra EC2/chi phí; thời lượng bổ sung chưa xác nhận, không cộng vào 8 giờ đã xác nhận.
+Mốc thao tác AWS ngày 10/12/2026: [CloudTrail](../week01/docs/05-cloudtrail-review.md). Ngày 11/12 bổ sung triển khai S3 hai vùng, Key Pair, kiểm tra EC2/chi phí và End Lab; thời lượng bổ sung chưa xác nhận, không cộng vào 8 giờ đã xác nhận.

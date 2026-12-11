@@ -13,6 +13,8 @@
 - CloudTrail: 118 sự kiện nguồn, 32 liên quan mạng dự án, 0 mã lỗi trong nhóm này.
 - S3: hai bucket khác Region, Versioning Enabled, SSE-S3, Block Public Access On, 5 tags mỗi bucket; chưa CRR.
 - EC2 hai vùng: 0 instance/volume/snapshot/Elastic IP/load balancer/ASG trước tạo S3; ngân sách hiển thị $0/$50.
+- Key Pair RSA riêng tại us-west-2 đã tạo thành công lúc 13:38 GMT+7 ngày 11/12.
+- End Lab cuối phiên thành công, ngân sách hiển thị $0/$50 sau tạo S3 và Key Pair.
 - Worklog: 8 giờ ước tính theo xác nhận của sinh viên.
 
 ## Hồ sơ

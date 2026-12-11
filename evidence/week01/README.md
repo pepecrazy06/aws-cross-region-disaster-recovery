@@ -41,3 +41,10 @@ CloudTrail thu thập ngày 11/12/2026: JSON/CSV cùng 118 Event ID; [bảng đ�
 | COST-06 | Learner Lab Used $0 of $50 | image(20261211-061357).webp |
 
 Mốc tạo bucket đọc từ Console, không phải thời gian chụp. Một số ảnh không có thanh Account ID/Region.
+| ID | Nội dung | Tệp gốc (lưu riêng) |
+|---|---|---|
+| KEY-01 | Key Pair RSA us-west-2, tạo thành công | image(20261211-063832).webp |
+| KEY-02 | Manage tags: 5 thẻ hiển thị | image(20261211-063917).webp |
+| COST-07 | Cost and Usage sau tạo S3/Key Pair | image(20261211-063956).webp |
+| COST-08 | Learner Lab trước End Lab | image(20261211-064003).webp |
+| COST-09 | End Lab thành công, $0/$50, 00:00 | image(20261211-064016).webp |

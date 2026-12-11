@@ -8,7 +8,7 @@
 | Nhóm | Monitoring & Operations |
 | Môn học | Điện toán đám mây – HK1 2026–2027, đợt 2 |
 | Ngày cập nhật tài liệu | 11/12/2026 |
-| Trạng thái | Báo cáo tiến độ – nền tảng mạng vùng chính, IAM và S3 hai vùng |
+| Trạng thái | Báo cáo tiến độ – nền tảng mạng vùng chính, IAM, S3 hai vùng và Key Pair |
 
 ### 1. Mục tiêu tuần 1
 Nghiên cứu các dịch vụ AWS và chiến lược DR; xây dựng kiến trúc hai vùng; chuẩn bị VPC, IAM, S3, cặp khóa và thẻ. Thu thập minh chứng thực tế và lập nhật ký công việc tối thiểu 8 giờ/sinh viên.
@@ -109,6 +109,11 @@ Hai General Purpose Bucket được tạo ngày 11/12/2026: vùng chính us-east
 
 Tổng cộng 14 tài nguyên dự án đã đối chiếu thẻ: 12 tài nguyên mạng và 2 S3 bucket. Xem [biên bản S3](../week01/docs/08-s3-foundation.md).
 
+#### 6.7. Key Pair vùng dự phòng
+Ngày 11/12/2026 lúc 13:38 GMT+7, tạo thành công RSA Key Pair dr-recovery-key tại us-west-2. Màn hình Manage tags hiển thị đủ 5 thẻ Name, Project, Owner, Environment, Role; chưa có ảnh xác nhận Save riêng. Khóa riêng lưu trên máy sinh viên, không đưa vào Git hoặc báo cáo.
+
+15 tài nguyên dự án được ghi nhận: 12 tài nguyên mạng, 2 bucket S3, 1 Key Pair. Tags đã xác minh trên 14 tài nguyên; 5 thẻ của Key Pair quan sát trong màn hình Manage tags.
+
 ### 7. Minh chứng và đánh giá
 Đã đối chiếu 37 ảnh nhận được, gồm 12 ảnh ban đầu và 25 ảnh bổ sung; một số ảnh trùng nội dung. VPC và các tài nguyên mạng đã quan sát vẫn tồn tại sau khi khởi động lại Lab. Cấu hình kiểm tra phù hợp với quy hoạch mạng. Một số ảnh chưa thể hiện thời gian chụp hoặc đầy đủ thanh Region; cần bổ sung theo yêu cầu GVHD. Ảnh gốc lưu riêng. Xem [danh mục minh chứng](../evidence/week01/README.md).
 
@@ -117,10 +122,12 @@ CloudTrail xuất ngày 11/12/2026: JSON và CSV có cùng 118 Event ID. 32 sự
 ### 8. Chi phí và quản lý tài nguyên
 Ngày 10/12/2026, ngân sách khi kết thúc phiên đầu hiển thị $0/$50. Sau khi mở lại Lab, mục Cost and Usage hiển thị chi phí tháng hiện tại $0.00. Các số liệu có thể cập nhật trễ và không chứng minh chi phí toàn dự án bằng 0. Chưa xác minh toàn bộ tài nguyên tính phí hai vùng và chưa xác nhận kết thúc phiên kiểm tra bổ sung. Cần xác nhận quy định giữ hạ tầng nền tảng giữa các phiên với GVHD. End Lab không đồng nghĩa với xóa tài nguyên.
 
-Ngày 11/12/2026, trước khi tạo S3: EC2 Dashboard tại cả hai Region hiển thị 0 instances, 0 running, 0 EBS volumes, 0 snapshots, 0 Elastic IPs, 0 load balancers, 0 Auto Scaling Groups và 0 dedicated hosts. Capacity Reservations bị Access denied tại cả hai vùng. EC2 cost Global hiển thị $0.00 (6 tháng gần nhất); Cost and Usage tháng hiện tại và dự báo cuối tháng $0.00; Learner Lab hiển thị Used $0 of $50. Chưa xác minh RDS/NAT/endpoints và chi phí sau khi tạo S3, chưa có minh chứng End Lab cuối phiên.
+Ngày 11/12/2026, trước khi tạo S3: EC2 Dashboard tại cả hai Region hiển thị 0 instances, 0 running, 0 EBS volumes, 0 snapshots, 0 Elastic IPs, 0 load balancers, 0 Auto Scaling Groups và 0 dedicated hosts. Capacity Reservations bị Access denied tại cả hai vùng. EC2 cost Global hiển thị $0.00 (6 tháng gần nhất); Cost and Usage tháng hiện tại và dự báo cuối tháng $0.00; Learner Lab hiển thị Used $0 of $50. Chưa xác minh RDS/NAT/endpoints; kiểm tra chi phí và End Lab bổ sung bên dưới.
+
+Sau khi tạo S3 và Key Pair, Console Cost and Usage hiển thị chi phí tháng hiện tại và dự báo cuối tháng $0.00; Learner Lab hiển thị Used $0 of $50. End Lab thành công, biểu tượng đỏ và timer 00:00. Số liệu có thể cập nhật trễ; End Lab không xác nhận xóa tài nguyên. RDS/NAT/endpoints chưa được rà soát đầy đủ.
 
 ### 9. Giới hạn đánh giá
-Báo cáo xác nhận nền tảng mạng us-east-1, IAM và S3 hai vùng. Mạng vùng đích, Key Pair riêng, kiểm thử đối tượng S3, sao lưu, khôi phục và chuyển đổi dự phòng chưa được xác nhận. Cần kiểm tra quyền dịch vụ thực tế của Learner Lab; không tạo IAM role trái quy định. RTO/RPO chưa được đo.
+Báo cáo xác nhận nền tảng mạng us-east-1, IAM và S3 hai vùng. Mạng vùng đích, kiểm thử đối tượng S3, sao lưu, khôi phục và chuyển đổi dự phòng chưa được xác nhận. Cần kiểm tra quyền dịch vụ thực tế của Learner Lab; không tạo IAM role trái quy định. RTO/RPO chưa được đo.
 
 ### 10. Khai báo sử dụng AI
 ChatGPT hỗ trợ tổng hợp kiến thức, đề xuất kiến trúc, quy hoạch CIDR, hướng dẫn thao tác, lập mẫu báo cáo/nhật ký, sơ đồ và cập nhật Git. Sinh viên trực tiếp triển khai AWS và chịu trách nhiệm kiểm chứng, giải thích mọi cấu hình. AI không trực tiếp triển khai tài nguyên AWS.
@@ -132,7 +139,7 @@ Sau khi hoàn thành tuần 1: DB Subnet Group, EC2, RDS, ứng dụng thử ngh
 - [Nghiên cứu dịch vụ](../week01/docs/01-service-research.md).
 - [Chiến lược DR và phương pháp đo](../week01/docs/02-dr-strategy.md).
 - [Biên bản triển khai](../week01/docs/03-deployment-record.md).
-- [Bảng kiểm tra cấu hình](../week01/docs/04-validation-results.md): 13 kiểm tra cấu hình đạt, 1 kiểm tra một phần, 3 chưa xác nhận; không phải kiểm thử kết nối.
+- [Bảng kiểm tra cấu hình](../week01/docs/04-validation-results.md): 14 kiểm tra cấu hình đạt, 1 kiểm tra một phần, 2 chưa xác nhận; không phải kiểm thử kết nối.
 - [Đối chiếu CloudTrail](../week01/docs/05-cloudtrail-review.md): đã đối chiếu 32 sự kiện mạng dự án.
 - [Chi phí và quản lý tài nguyên](../week01/docs/06-cost-and-cleanup.md).
 - [Kế hoạch tuần 2](../week01/docs/07-week02-plan.md).

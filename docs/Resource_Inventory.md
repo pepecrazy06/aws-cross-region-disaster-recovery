@@ -34,3 +34,8 @@ Resource ID thực tế lưu trong hồ sơ nội bộ. Danh mục chỉ liệt 
 | dr-recovery-s3 | us-west-2 | 13:28:21 | Versioning Enabled; SSE-S3; Block all public access On; 5 tags |
 
 Tổng số tài nguyên dự án đã kiểm tra thẻ: 14. Tên bucket đầy đủ lưu trong minh chứng riêng. CRR chưa cấu hình.
+
+## Key Pair vùng đích
+Ngày 11/12/2026 lúc 13:38 GMT+7, tạo thành công RSA Key Pair dr-recovery-key tại us-west-2. Màn hình Manage tags hiển thị đủ 5 thẻ Name, Project, Owner, Environment, Role; chưa có ảnh xác nhận Save riêng. Khóa riêng lưu trên máy sinh viên, không đưa vào Git hoặc báo cáo.
+
+Tổng tài nguyên dự án ghi nhận: 15 (12 mạng + 2 S3 + 1 Key Pair).

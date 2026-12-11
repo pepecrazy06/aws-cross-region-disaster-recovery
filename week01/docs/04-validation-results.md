@@ -17,11 +17,11 @@ PASS-CFG: cấu hình quan sát trên ảnh phù hợp tiêu chí; không phải
 | W1-11 | LabRole | Role có sẵn, danh sách permissions | PASS-CFG | 23–24 |
 | W1-12 | Instance Profile | ARN LabInstanceProfile quan sát được | PASS-CFG | 25 |
 | W1-13 | Hạ tầng vùng đích | Phù hợp quy hoạch mạng và tags | NOT VERIFIED | — |
-| W1-14 | Key Pair vùng đích | Có cặp khóa riêng tại us-west-2 | NOT VERIFIED | — |
+| W1-14 | Key Pair vùng đích | Có cặp khóa riêng tại us-west-2 | PASS-CFG | KEY-01–02 |
 | W1-15 | S3 nền tảng | Hai bucket đúng vùng, Block Public Access On, mã hóa, tags, Versioning | PASS-CFG | S3-01–07 |
 | W1-16 | S3 versioning | Hai phiên bản đối tượng thử có thể đọc | NOT VERIFIED | — |
-| W1-17 | Kiểm tra tài nguyên tính phí | Rà soát hai vùng và trạng thái cuối phiên | PARTIAL | COST-01–06; trước tạo S3 |
+| W1-17 | Kiểm tra tài nguyên tính phí | Rà soát hai vùng và trạng thái cuối phiên | PARTIAL | COST-01–09; End Lab xác nhận, RDS/NAT/endpoints chưa rà soát |
 
-Tổng theo bảng: 13/17 kiểm tra cấu hình đạt; 1 kiểm tra một phần; 3 chưa xác nhận. Không dùng tỷ lệ này làm điểm hoàn thành đồ án. Nguồn số ảnh: [Image Index](../../evidence/week01/Image_Index.md) và [danh mục ảnh ban đầu](../../evidence/week01/README.md).
+Tổng theo bảng: 14/17 kiểm tra cấu hình đạt; 1 kiểm tra một phần; 2 chưa xác nhận. Không dùng tỷ lệ này làm điểm hoàn thành đồ án. Nguồn số ảnh: [Image Index](../../evidence/week01/Image_Index.md) và [danh mục ảnh ban đầu](../../evidence/week01/README.md).
 
 CloudTrail bổ sung bằng chứng cho W1-01 đến W1-10 (các API tạo/cấu hình/tag; không thay thế ảnh trạng thái cuối) và W1-11/12 (IAM được Lab tự cấp). Xem [đối chiếu sự kiện](05-cloudtrail-review.md). S3 bổ sung ngày 11/12 được đối chiếu riêng bằng ảnh Console; chưa có Event history S3. W1-16 là kiểm thử chức năng, dự kiến tuần 2.
