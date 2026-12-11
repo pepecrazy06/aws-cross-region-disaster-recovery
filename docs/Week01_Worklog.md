@@ -16,3 +16,5 @@
 | | **Tổng cộng** | **8** | |
 
 *Thời lượng ước tính theo xác nhận của sinh viên.*
+
+Minh chứng theo nhóm công việc: [Biên bản triển khai](../week01/docs/03-deployment-record.md), [Danh mục ảnh](../evidence/week01/README.md), [Hồ sơ tuần 01](../week01/README.md).

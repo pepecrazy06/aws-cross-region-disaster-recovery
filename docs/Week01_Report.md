@@ -7,7 +7,7 @@
 | GVHD | Huỳnh Xuân Phụng |
 | Nhóm | Monitoring & Operations |
 | Môn học | Điện toán đám mây – HK1 2026–2027, đợt 2 |
-| Ngày cập nhật | 10/12/2026 |
+| Ngày cập nhật tài liệu | 11/12/2026 |
 | Trạng thái | Báo cáo tiến độ – nền tảng mạng vùng chính và IAM |
 
 ### 1. Mục tiêu tuần 1
@@ -119,7 +119,16 @@ ChatGPT hỗ trợ tổng hợp kiến thức, đề xuất kiến trúc, quy ho
 ### 11. Kế hoạch tuần 2
 Sau khi hoàn thành tuần 1: DB Subnet Group, EC2, RDS, ứng dụng thử nghiệm, AMI Copy, RDS Snapshot Copy, S3 CRR, AWS Backup và kiểm thử từng thành phần.
 
-### 12. Tài liệu tham khảo
+### 12. Hồ sơ kỹ thuật bổ sung
+- [Nghiên cứu dịch vụ](../week01/docs/01-service-research.md).
+- [Chiến lược DR và phương pháp đo](../week01/docs/02-dr-strategy.md).
+- [Biên bản triển khai](../week01/docs/03-deployment-record.md).
+- [Bảng kiểm tra cấu hình](../week01/docs/04-validation-results.md): 12 kiểm tra đạt theo ảnh, 5 chưa xác nhận; không phải kiểm thử kết nối.
+- [Đối chiếu CloudTrail](../week01/docs/05-cloudtrail-review.md): chưa thu thập sự kiện.
+- [Chi phí và quản lý tài nguyên](../week01/docs/06-cost-and-cleanup.md).
+- [Kế hoạch tuần 2](../week01/docs/07-week02-plan.md).
+
+### 13. Tài liệu tham khảo
 - [Các phương án DR trên AWS](https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html)
 - [Điều kiện sao chép S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/replication-requirements.html)
 - [Tạo RDS instance](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_CreateDBInstance.html)

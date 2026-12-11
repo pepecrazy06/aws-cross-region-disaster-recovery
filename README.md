@@ -22,6 +22,7 @@ Thiết kế và kiểm thử chiến lược sao lưu và khôi phục (Backup 
 4. Diễn tập khôi phục, đo RTO/RPO thực tế, quản lý chi phí, dọn dẹp, báo cáo tổng kết và trình diễn.
 
 ## Tài liệu
+- [Hồ sơ tuần 01](week01/README.md) — nghiên cứu, thiết kế, biên bản triển khai, kiểm tra cấu hình và kế hoạch chuyển tiếp.
 - [Báo cáo tiến độ tuần 01](docs/Week01_Report.md)
 - [Nhật ký công việc tuần 01](docs/Week01_Worklog.md)
 - [Danh mục tài nguyên](docs/Resource_Inventory.md)
