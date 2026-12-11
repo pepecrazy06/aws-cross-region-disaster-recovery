@@ -20,7 +20,7 @@ Thiết kế và kiểm thử chiến lược sao lưu và khôi phục (Backup 
 - Hai General Purpose Bucket được tạo ngày 11/12/2026: vùng chính us-east-1 lúc 13:25:28 và vùng dự phòng us-west-2 lúc 13:28:21 (UTC+7 theo Console). Cả hai bật Versioning, SSE-S3, Block all public access, có đủ 5 thẻ Name, Project=DisasterRecovery, Owner=ThaiNhutHuy, Environment=Lab, Role tương ứng Primary/Recovery. Chưa cấu hình CRR hoặc kiểm thử phiên bản đối tượng.
 - Kiểm tra EC2 hai vùng trước khi tạo S3: không có instance, volume, snapshot, Elastic IP, load balancer hoặc Auto Scaling Group. Ngân sách hiển thị $0/$50.
 
-- Ngày 11/12/2026 lúc 13:38 GMT+7, tạo thành công RSA Key Pair dr-recovery-key tại us-west-2. Màn hình Manage tags hiển thị đủ 5 thẻ Name, Project, Owner, Environment, Role; chưa có ảnh xác nhận Save riêng. Khóa riêng lưu trên máy sinh viên, không đưa vào Git hoặc báo cáo.
+- Ngày 11/12/2026 lúc 13:38 GMT+7, tạo thành công RSA Key Pair dr-recovery-key tại us-west-2. Đã lưu đủ 5 thẻ Name, Project, Owner, Environment, Role theo xác nhận của sinh viên. Khóa riêng lưu trên máy sinh viên, không đưa vào Git hoặc báo cáo.
 - Sau khi tạo S3 và Key Pair, Console Cost and Usage hiển thị chi phí tháng hiện tại và dự báo cuối tháng $0.00; Learner Lab hiển thị Used $0 of $50. End Lab thành công, biểu tượng đỏ và timer 00:00. Số liệu có thể cập nhật trễ; End Lab không xác nhận xóa tài nguyên. RDS/NAT/endpoints chưa được rà soát đầy đủ.
 
 ## Kế hoạch bốn tuần

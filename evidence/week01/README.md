@@ -44,7 +44,7 @@ Mốc tạo bucket đọc từ Console, không phải thời gian chụp. Một 
 | ID | Nội dung | Tệp gốc (lưu riêng) |
 |---|---|---|
 | KEY-01 | Key Pair RSA us-west-2, tạo thành công | image(20261211-063832).webp |
-| KEY-02 | Manage tags: 5 thẻ hiển thị | image(20261211-063917).webp |
+| KEY-02 | Manage tags: 5 thẻ; đã lưu theo xác nhận của sinh viên | image(20261211-063917).webp |
 | COST-07 | Cost and Usage sau tạo S3/Key Pair | image(20261211-063956).webp |
 | COST-08 | Learner Lab trước End Lab | image(20261211-064003).webp |
 | COST-09 | End Lab thành công, $0/$50, 00:00 | image(20261211-064016).webp |

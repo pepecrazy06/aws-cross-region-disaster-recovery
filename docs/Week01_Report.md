@@ -110,9 +110,9 @@ Hai General Purpose Bucket được tạo ngày 11/12/2026: vùng chính us-east
 Tổng cộng 14 tài nguyên dự án đã đối chiếu thẻ: 12 tài nguyên mạng và 2 S3 bucket. Xem [biên bản S3](../week01/docs/08-s3-foundation.md).
 
 #### 6.7. Key Pair vùng dự phòng
-Ngày 11/12/2026 lúc 13:38 GMT+7, tạo thành công RSA Key Pair dr-recovery-key tại us-west-2. Màn hình Manage tags hiển thị đủ 5 thẻ Name, Project, Owner, Environment, Role; chưa có ảnh xác nhận Save riêng. Khóa riêng lưu trên máy sinh viên, không đưa vào Git hoặc báo cáo.
+Ngày 11/12/2026 lúc 13:38 GMT+7, tạo thành công RSA Key Pair dr-recovery-key tại us-west-2. Đã lưu đủ 5 thẻ Name, Project, Owner, Environment, Role theo xác nhận của sinh viên. Khóa riêng lưu trên máy sinh viên, không đưa vào Git hoặc báo cáo.
 
-15 tài nguyên dự án được ghi nhận: 12 tài nguyên mạng, 2 bucket S3, 1 Key Pair. Tags đã xác minh trên 14 tài nguyên; 5 thẻ của Key Pair quan sát trong màn hình Manage tags.
+15 tài nguyên dự án được ghi nhận: 12 tài nguyên mạng, 2 bucket S3, 1 Key Pair. Tags đã đối chiếu trên 15 tài nguyên; sinh viên xác nhận đã lưu thẻ Key Pair.
 
 ### 7. Minh chứng và đánh giá
 Đã đối chiếu 37 ảnh nhận được, gồm 12 ảnh ban đầu và 25 ảnh bổ sung; một số ảnh trùng nội dung. VPC và các tài nguyên mạng đã quan sát vẫn tồn tại sau khi khởi động lại Lab. Cấu hình kiểm tra phù hợp với quy hoạch mạng. Một số ảnh chưa thể hiện thời gian chụp hoặc đầy đủ thanh Region; cần bổ sung theo yêu cầu GVHD. Ảnh gốc lưu riêng. Xem [danh mục minh chứng](../evidence/week01/README.md).
