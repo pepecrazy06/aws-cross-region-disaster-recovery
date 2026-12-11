@@ -33,7 +33,7 @@
 | [Nhật ký công việc](../docs/Week01_Worklog.md) | Phân công và thời lượng |
 | [Danh mục tài nguyên](../docs/Resource_Inventory.md) | Cấu hình đã đối chiếu |
 | [Kiến trúc](../architecture/README.md) | Sơ đồ mục tiêu và Draw.io |
-| [Danh mục minh chứng](../evidence/week01/README.md) | Ảnh gốc lưu riêng |
+| [Danh mục minh chứng](../evidence/week01/README.md) | 56 ảnh và log xem trực tiếp |
 | [Rà soát trước khi nộp](../docs/Before_Submission.md) | Trạng thái các yêu cầu |
 
 ## Mốc lưu tài liệu

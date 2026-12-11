@@ -7,7 +7,8 @@
 - [x] Tạo S3 hai vùng; kiểm tra Versioning, SSE-S3, Block Public Access và 5 tags mỗi bucket.
 - [x] Tạo Key Pair riêng tại us-west-2.
 - [ ] Hoàn thiện mạng vùng đích trước khi triển khai EC2/DR tuần 2.
-- [ ] Bổ sung minh chứng thể hiện Account ID, Region và thời gian chụp theo yêu cầu.
+- [x] Đưa 56 ảnh minh chứng và log CloudTrail lên GitHub để xem trực tiếp.
+- [ ] Kiểm tra yêu cầu Account ID, Region và thời gian chụp (một số ảnh chưa đủ).
 - [x] Kiểm tra EC2 Dashboard hai vùng và ngân sách trước khi tạo S3.
 - [x] Kiểm tra chi phí hiển thị sau tạo S3/Key Pair và End Lab cuối phiên.
 - [ ] Kiểm tra RDS/NAT/endpoints và xác nhận việc giữ nền tảng theo quy định.

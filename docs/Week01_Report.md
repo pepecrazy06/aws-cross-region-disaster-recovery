@@ -115,7 +115,7 @@ Ngày 11/12/2026 lúc 13:38 GMT+7, tạo thành công RSA Key Pair dr-recovery-k
 15 tài nguyên dự án được ghi nhận: 12 tài nguyên mạng, 2 bucket S3, 1 Key Pair. Tags đã đối chiếu trên 15 tài nguyên; sinh viên xác nhận đã lưu thẻ Key Pair.
 
 ### 7. Minh chứng và đánh giá
-Đã đối chiếu 37 ảnh mạng/IAM ban đầu và 18 ảnh bổ sung S3, Key Pair, EC2, chi phí và End Lab; một số ảnh trùng nội dung. VPC và các tài nguyên mạng đã quan sát vẫn tồn tại sau khi khởi động lại Lab. Cấu hình kiểm tra phù hợp với quy hoạch mạng. Một số ảnh chưa thể hiện thời gian chụp hoặc đầy đủ thanh Region; cần bổ sung theo yêu cầu GVHD. Ảnh gốc lưu riêng. Xem [danh mục minh chứng](../evidence/week01/README.md).
+Hồ sơ có 56 ảnh: 37 ảnh mạng/IAM ban đầu, 18 ảnh bổ sung S3, Key Pair, EC2, chi phí và End Lab, cùng 1 ảnh CloudTrail; một số ảnh trùng nội dung. VPC và các tài nguyên mạng đã quan sát vẫn tồn tại sau khi khởi động lại Lab. Cấu hình kiểm tra phù hợp với quy hoạch mạng. Một số ảnh chưa thể hiện thời gian chụp hoặc đầy đủ thanh Region; cần bổ sung theo yêu cầu GVHD. Ảnh minh chứng có thể xem trực tiếp tại [thư mục ảnh](../evidence/week01/images) và [danh mục minh chứng](../evidence/week01/README.md).
 
 CloudTrail xuất ngày 11/12/2026: JSON và CSV có cùng 118 Event ID. 32 sự kiện mạng liên quan dự án ngày 10/12/2026, gồm 31 API qua phiên sinh viên và 1 sự kiện AWS tự tạo tài nguyên mặc định, không có mã lỗi. Mốc tạo VPC 13:49:24 và quy tắc DB SG 14:46:08 (UTC+7). Xem [bảng sự kiện](../week01/docs/05-cloudtrail-review.md).
 

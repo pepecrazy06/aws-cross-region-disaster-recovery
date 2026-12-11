@@ -41,4 +41,4 @@ Thiết kế và kiểm thử chiến lược sao lưu và khôi phục (Backup 
 ## Khai báo sử dụng AI
 AI hỗ trợ nghiên cứu, thiết kế, hướng dẫn cấu hình, soạn tài liệu và cập nhật Git. Sinh viên chịu trách nhiệm trực tiếp triển khai và kiểm chứng trên AWS.
 
-Kho hiện công khai: ảnh Console gốc, thông tin tài khoản, địa chỉ IP cá nhân, mã tài nguyên thực tế, thông tin xác thực và khóa riêng không được công khai. Bản hồ sơ đầy đủ được lưu riêng để nộp giảng viên.
+Ảnh minh chứng tuần 1 được lưu trong [evidence/week01/images](evidence/week01/images). Kho công khai; không đưa khóa riêng, thông tin xác thực hoặc dữ liệu phiên CloudTrail thô lên Git.
