@@ -11,6 +11,8 @@
 - Thiết kế: Backup & Restore liên vùng, quy hoạch địa chỉ, sơ đồ kiến trúc và mục tiêu thử nghiệm RTO/RPO.
 - Ngân sách phiên đầu hiển thị $0/$50; chi phí tháng hiện tại trên Console tại lần kiểm tra bổ sung hiển thị $0.00.
 - CloudTrail: 118 sự kiện nguồn, 32 liên quan mạng dự án, 0 mã lỗi trong nhóm này.
+- S3: hai bucket khác Region, Versioning Enabled, SSE-S3, Block Public Access On, 5 tags mỗi bucket; chưa CRR.
+- EC2 hai vùng: 0 instance/volume/snapshot/Elastic IP/load balancer/ASG trước tạo S3; ngân sách hiển thị $0/$50.
 - Worklog: 8 giờ ước tính theo xác nhận của sinh viên.
 
 ## Hồ sơ
@@ -24,6 +26,7 @@
 | [Bảng kiểm tra cấu hình](docs/04-validation-results.md) | Tiêu chí, kết quả, nguồn minh chứng |
 | [Đối chiếu CloudTrail](docs/05-cloudtrail-review.md) | 32 sự kiện mạng đã đối chiếu |
 | [Chi phí và quản lý tài nguyên](docs/06-cost-and-cleanup.md) | Số liệu và kiểm tra cuối phiên |
+| [Nền tảng S3](docs/08-s3-foundation.md) | Kết quả cấu hình hai bucket |
 | [Kế hoạch tuần 02](docs/07-week02-plan.md) | Thứ tự và tiêu chí kiểm thử dự kiến |
 | [Nhật ký công việc](../docs/Week01_Worklog.md) | Phân công và thời lượng |
 | [Danh mục tài nguyên](../docs/Resource_Inventory.md) | Cấu hình đã đối chiếu |

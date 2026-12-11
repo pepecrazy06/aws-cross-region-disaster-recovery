@@ -15,3 +15,8 @@ Hạ tầng VPC, subnet, route table, IGW, SG không có phí duy trì riêng; l
 Tại cả hai Region, kiểm tra EC2 (Instances, Volumes, Elastic IPs), RDS (Databases), VPC (NAT gateways, Endpoints) và các dịch vụ dự án đã sử dụng. Chỉ dừng/xóa tài nguyên thuộc dự án theo quy định; không xóa tài nguyên Lab hoặc dự án khác. Lưu minh chứng chi phí và trạng thái trước/sau. Kiểm tra với GVHD về việc giữ tài nguyên nền tảng giữa các phiên; End Lab không thay thế cleanup.
 
 Chưa có kết quả rà soát đầy đủ hai Region, không ghi nhận đã hoàn tất.
+
+## Rà soát ngày 11/12/2026
+Ngày 11/12/2026, trước khi tạo S3: EC2 Dashboard tại cả hai Region hiển thị 0 instances, 0 running, 0 EBS volumes, 0 snapshots, 0 Elastic IPs, 0 load balancers, 0 Auto Scaling Groups và 0 dedicated hosts. Capacity Reservations bị Access denied tại cả hai vùng. EC2 cost Global hiển thị $0.00 (6 tháng gần nhất); Cost and Usage tháng hiện tại và dự báo cuối tháng $0.00; Learner Lab hiển thị Used $0 of $50. Chưa xác minh RDS/NAT/endpoints và chi phí sau khi tạo S3, chưa có minh chứng End Lab cuối phiên.
+
+S3 đã tạo sau lần kiểm tra ngân sách; chưa có kết quả kiểm thử upload hay CRR. Không coi $0 hiển thị trước tạo S3 là chi phí cuối phiên.

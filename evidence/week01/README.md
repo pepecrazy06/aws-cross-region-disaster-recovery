@@ -21,3 +21,23 @@ Xem [danh mục tên tệp và mốc thời gian nguồn](Image_Index.md). Báo 
 Đối chiếu theo từng tiêu chí: [Bảng kiểm tra nền tảng](../../week01/docs/04-validation-results.md) và [Biên bản triển khai](../../week01/docs/03-deployment-record.md).
 
 CloudTrail thu thập ngày 11/12/2026: JSON/CSV cùng 118 Event ID; [bảng đối chiếu 32 sự kiện mạng](../../week01/docs/05-cloudtrail-review.md). Tệp thô chứa định danh và dữ liệu phiên nên lưu riêng, không công khai.
+
+## Minh chứng bổ sung 11/12/2026
+
+| ID | Nội dung | Tệp gốc (lưu riêng) |
+|---|---|---|
+| S3-01 | Danh sách hai bucket và thời điểm tạo | image(20261211-062849).webp |
+| S3-02 | Primary Region, Versioning | image(20261211-062935).webp |
+| S3-03 | Primary Tags, SSE-S3 | image(20261211-062945).webp |
+| S3-04 | Primary Block Public Access On | image(20261211-063000).webp |
+| S3-05 | Recovery Region, Versioning | image(20261211-063020).webp |
+| S3-06 | Recovery Tags, SSE-S3 | image(20261211-063027).webp |
+| S3-07 | Recovery Block Public Access On | image(20261211-063038).webp |
+| COST-01 | EC2 Instances us-east-1 | image(20261211-061010).webp |
+| COST-02 | EC2 Instances us-west-2 | image(20261211-061105).webp |
+| COST-03 | EC2 Dashboard us-west-2 | image(20261211-061142).webp |
+| COST-04 | EC2 Dashboard us-east-1 | image(20261211-061218).webp |
+| COST-05 | Console Cost and Usage | image(20261211-061250).webp |
+| COST-06 | Learner Lab Used $0 of $50 | image(20261211-061357).webp |
+
+Mốc tạo bucket đọc từ Console, không phải thời gian chụp. Một số ảnh không có thanh Account ID/Region.

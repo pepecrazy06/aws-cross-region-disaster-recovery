@@ -8,7 +8,7 @@
 ## Mục tiêu
 Thiết kế và kiểm thử chiến lược sao lưu và khôi phục (Backup & Restore) giữa us-east-1 và us-west-2 trên AWS Learner Lab; đo RTO và RPO thực tế trong buổi diễn tập cuối dự án.
 
-## Tiến độ tuần 01 (10/12/2026)
+## Tiến độ tuần 01 (10–11/12/2026)
 - Thiết lập VPC tại us-east-1 với 4 subnet trên 2 Availability Zone, 4 bảng định tuyến, 1 Internet Gateway và 2 Security Group.
 - Kiểm tra CIDR, định tuyến, quy tắc truy cập và thẻ của 12 tài nguyên nền tảng.
 - Xác nhận LabRole, LabInstanceProfile và danh sách chính sách IAM có sẵn.
@@ -16,6 +16,9 @@ Thiết kế và kiểm thử chiến lược sao lưu và khôi phục (Backup 
 - Kết quả trên phản ánh phạm vi đã kiểm chứng tại thời điểm cập nhật, không phải toàn bộ hệ thống DR.
 
 - Đối chiếu CloudTrail ngày 10/12: 32 sự kiện mạng liên quan dự án (31 API qua phiên sinh viên, 1 sự kiện tự động của AWS), không có mã lỗi trong nhóm này. [Biên bản CloudTrail](week01/docs/05-cloudtrail-review.md).
+
+- Hai General Purpose Bucket được tạo ngày 11/12/2026: vùng chính us-east-1 lúc 13:25:28 và vùng dự phòng us-west-2 lúc 13:28:21 (UTC+7 theo Console). Cả hai bật Versioning, SSE-S3, Block all public access, có đủ 5 thẻ Name, Project=DisasterRecovery, Owner=ThaiNhutHuy, Environment=Lab, Role tương ứng Primary/Recovery. Chưa cấu hình CRR hoặc kiểm thử phiên bản đối tượng.
+- Kiểm tra EC2 hai vùng trước khi tạo S3: không có instance, volume, snapshot, Elastic IP, load balancer hoặc Auto Scaling Group. Ngân sách hiển thị $0/$50.
 
 ## Kế hoạch bốn tuần
 1. Nghiên cứu, thiết kế kiến trúc, thiết lập nền tảng, gắn thẻ.

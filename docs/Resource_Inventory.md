@@ -25,3 +25,12 @@
 - Không tạo mới hoặc sửa quyền IAM.
 
 Resource ID thực tế lưu trong hồ sơ nội bộ. Danh mục chỉ liệt kê tài nguyên có minh chứng, không đại diện toàn bộ kiến trúc mục tiêu.
+
+## S3 – ngày 11/12/2026
+
+| Name tag | Region | Thời gian tạo (UTC+7) | Cấu hình |
+|---|---|---|---|
+| dr-primary-s3 | us-east-1 | 13:25:28 | Versioning Enabled; SSE-S3; Block all public access On; 5 tags |
+| dr-recovery-s3 | us-west-2 | 13:28:21 | Versioning Enabled; SSE-S3; Block all public access On; 5 tags |
+
+Tổng số tài nguyên dự án đã kiểm tra thẻ: 14. Tên bucket đầy đủ lưu trong minh chứng riêng. CRR chưa cấu hình.

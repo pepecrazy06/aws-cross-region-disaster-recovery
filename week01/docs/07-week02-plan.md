@@ -13,7 +13,7 @@
 | 7 | Kiểm tra riêng từng thành phần | Log/ảnh có thời gian, Region, Account ID; commit code thực tế; ghi chi phí và cleanup |
 
 ## Điều kiện chuyển tiếp
-Nền tảng mạng hai vùng, cặp khóa vùng đích, S3 và IAM cần được xác nhận phù hợp trước khi triển khai. Nếu thiếu quyền hoặc ngân sách, ghi nhận lỗi và thống nhất phương án với GVHD.
+S3 hai vùng đã bật Versioning và bảo mật cơ bản. Trước triển khai EC2/DR, hoàn thiện mạng vùng đích và Key Pair; kiểm tra quyền IAM thực thi. Kiểm thử phiên bản đối tượng và CRR ở tuần 2. Nếu thiếu quyền hoặc ngân sách, ghi nhận lỗi và thống nhất phương án với GVHD.
 
 ## Ranh giới
 Tuần 3 dành cho tích hợp, bảo mật, CloudWatch, CloudFormation và Route 53 hoặc mô phỏng. Tuần 4 dành cho diễn tập đầu cuối, RTO/RPO thực tế, tối ưu chi phí và báo cáo/demo. Không ghi nhận các kết quả tương lai trong báo cáo tuần 1.
