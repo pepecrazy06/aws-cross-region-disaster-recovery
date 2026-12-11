@@ -115,25 +115,25 @@ Ngày 11/12/2026 lúc 13:38 GMT+7, tạo thành công RSA Key Pair dr-recovery-k
 15 tài nguyên dự án được ghi nhận: 12 tài nguyên mạng, 2 bucket S3, 1 Key Pair. Tags đã đối chiếu trên 15 tài nguyên; sinh viên xác nhận đã lưu thẻ Key Pair.
 
 ### 7. Minh chứng và đánh giá
-Đã đối chiếu 37 ảnh nhận được, gồm 12 ảnh ban đầu và 25 ảnh bổ sung; một số ảnh trùng nội dung. VPC và các tài nguyên mạng đã quan sát vẫn tồn tại sau khi khởi động lại Lab. Cấu hình kiểm tra phù hợp với quy hoạch mạng. Một số ảnh chưa thể hiện thời gian chụp hoặc đầy đủ thanh Region; cần bổ sung theo yêu cầu GVHD. Ảnh gốc lưu riêng. Xem [danh mục minh chứng](../evidence/week01/README.md).
+Đã đối chiếu 37 ảnh mạng/IAM ban đầu và 18 ảnh bổ sung S3, Key Pair, EC2, chi phí và End Lab; một số ảnh trùng nội dung. VPC và các tài nguyên mạng đã quan sát vẫn tồn tại sau khi khởi động lại Lab. Cấu hình kiểm tra phù hợp với quy hoạch mạng. Một số ảnh chưa thể hiện thời gian chụp hoặc đầy đủ thanh Region; cần bổ sung theo yêu cầu GVHD. Ảnh gốc lưu riêng. Xem [danh mục minh chứng](../evidence/week01/README.md).
 
 CloudTrail xuất ngày 11/12/2026: JSON và CSV có cùng 118 Event ID. 32 sự kiện mạng liên quan dự án ngày 10/12/2026, gồm 31 API qua phiên sinh viên và 1 sự kiện AWS tự tạo tài nguyên mặc định, không có mã lỗi. Mốc tạo VPC 13:49:24 và quy tắc DB SG 14:46:08 (UTC+7). Xem [bảng sự kiện](../week01/docs/05-cloudtrail-review.md).
 
 ### 8. Chi phí và quản lý tài nguyên
-Ngày 10/12/2026, ngân sách khi kết thúc phiên đầu hiển thị $0/$50. Sau khi mở lại Lab, mục Cost and Usage hiển thị chi phí tháng hiện tại $0.00. Các số liệu có thể cập nhật trễ và không chứng minh chi phí toàn dự án bằng 0. Chưa xác minh toàn bộ tài nguyên tính phí hai vùng và chưa xác nhận kết thúc phiên kiểm tra bổ sung. Cần xác nhận quy định giữ hạ tầng nền tảng giữa các phiên với GVHD. End Lab không đồng nghĩa với xóa tài nguyên.
+Ngày 10/12/2026, ngân sách khi kết thúc phiên đầu hiển thị $0/$50. Sau khi mở lại Lab, mục Cost and Usage hiển thị chi phí tháng hiện tại $0.00. Các số liệu có thể cập nhật trễ và không chứng minh chi phí toàn dự án bằng 0. Chưa xác minh toàn bộ tài nguyên tính phí hai vùng; kết quả End Lab cuối phiên được ghi nhận bên dưới. Cần xác nhận quy định giữ hạ tầng nền tảng giữa các phiên với GVHD. End Lab không đồng nghĩa với xóa tài nguyên.
 
 Ngày 11/12/2026, trước khi tạo S3: EC2 Dashboard tại cả hai Region hiển thị 0 instances, 0 running, 0 EBS volumes, 0 snapshots, 0 Elastic IPs, 0 load balancers, 0 Auto Scaling Groups và 0 dedicated hosts. Capacity Reservations bị Access denied tại cả hai vùng. EC2 cost Global hiển thị $0.00 (6 tháng gần nhất); Cost and Usage tháng hiện tại và dự báo cuối tháng $0.00; Learner Lab hiển thị Used $0 of $50. Chưa xác minh RDS/NAT/endpoints; kiểm tra chi phí và End Lab bổ sung bên dưới.
 
 Sau khi tạo S3 và Key Pair, Console Cost and Usage hiển thị chi phí tháng hiện tại và dự báo cuối tháng $0.00; Learner Lab hiển thị Used $0 of $50. End Lab thành công, biểu tượng đỏ và timer 00:00. Số liệu có thể cập nhật trễ; End Lab không xác nhận xóa tài nguyên. RDS/NAT/endpoints chưa được rà soát đầy đủ.
 
 ### 9. Giới hạn đánh giá
-Báo cáo xác nhận nền tảng mạng us-east-1, IAM và S3 hai vùng. Mạng vùng đích, kiểm thử đối tượng S3, sao lưu, khôi phục và chuyển đổi dự phòng chưa được xác nhận. Cần kiểm tra quyền dịch vụ thực tế của Learner Lab; không tạo IAM role trái quy định. RTO/RPO chưa được đo.
+Báo cáo xác nhận nền tảng mạng us-east-1, IAM, S3 hai vùng và Key Pair us-west-2. Mạng vùng đích, kiểm thử đối tượng S3, sao lưu, khôi phục và chuyển đổi dự phòng chưa được xác nhận. Cần kiểm tra quyền dịch vụ thực tế của Learner Lab; không tạo IAM role trái quy định. RTO/RPO chưa được đo.
 
 ### 10. Khai báo sử dụng AI
 ChatGPT hỗ trợ tổng hợp kiến thức, đề xuất kiến trúc, quy hoạch CIDR, hướng dẫn thao tác, lập mẫu báo cáo/nhật ký, sơ đồ và cập nhật Git. Sinh viên trực tiếp triển khai AWS và chịu trách nhiệm kiểm chứng, giải thích mọi cấu hình. AI không trực tiếp triển khai tài nguyên AWS.
 
 ### 11. Kế hoạch tuần 2
-Sau khi hoàn thành tuần 1: DB Subnet Group, EC2, RDS, ứng dụng thử nghiệm, AMI Copy, RDS Snapshot Copy, S3 CRR, AWS Backup và kiểm thử từng thành phần.
+Tuần 2: hoàn thiện mạng vùng dự phòng, DB Subnet Group, EC2, RDS, ứng dụng thử nghiệm, AMI Copy, RDS Snapshot Copy, S3 CRR, AWS Backup và kiểm thử từng thành phần.
 
 ### 12. Hồ sơ kỹ thuật bổ sung
 - [Nghiên cứu dịch vụ](../week01/docs/01-service-research.md).
@@ -150,4 +150,4 @@ Sau khi hoàn thành tuần 1: DB Subnet Group, EC2, RDS, ứng dụng thử ngh
 - [Tạo RDS instance](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_CreateDBInstance.html)
 - [Route 53 failover trong private hosted zone](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/dns-failover-private-hosted-zones.html)
 
-*Đây là bản Markdown tiến độ dùng trên Git, không thay thế bản báo cáo có ảnh minh chứng nộp riêng.*
+[Danh mục minh chứng và log](../evidence/week01/README.md). Báo cáo tuần sử dụng Markdown và liên kết GitHub.

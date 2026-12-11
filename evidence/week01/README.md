@@ -48,3 +48,6 @@ Mốc tạo bucket đọc từ Console, không phải thời gian chụp. Một 
 | COST-07 | Cost and Usage sau tạo S3/Key Pair | image(20261211-063956).webp |
 | COST-08 | Learner Lab trước End Lab | image(20261211-064003).webp |
 | COST-09 | End Lab thành công, $0/$50, 00:00 | image(20261211-064016).webp |
+
+## Dữ liệu log đối chiếu
+[project-events.csv](project-events.csv): 32 sự kiện mạng ngày 10/12/2026, us-east-1, trích từ JSON CloudTrail gốc; thời gian UTC, tên sự kiện, Event ID và errorCode. Không chứa định danh phiên, IP hay request/response. Bản log thô lưu riêng.

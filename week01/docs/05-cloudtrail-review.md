@@ -54,3 +54,5 @@ CloudTrail chỉ ghi sự kiện API trong phạm vi xuất dữ liệu us-east-
 SHA-256 tệp JSON nguồn: `f372cde7d92eebf6b847a4849efd9e8334512ece7ef5043f0d018bd026d93b95`.
 
 [Danh mục minh chứng](../../evidence/week01/README.md) · [Biên bản triển khai](03-deployment-record.md).
+
+[Tệp CSV trích xuất 32 sự kiện dự án](../../evidence/week01/project-events.csv) (UTC, không chứa dữ liệu phiên).
