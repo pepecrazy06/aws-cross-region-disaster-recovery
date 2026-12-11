@@ -9,5 +9,5 @@
 - [ ] Kiểm tra tài nguyên tính phí, chi phí và dọn dẹp theo quy định GVHD.
 - [x] Cập nhật Worklog 8 giờ ước tính theo xác nhận của sinh viên.
 - [x] Bổ sung nghiên cứu, chiến lược DR, biên bản triển khai, bảng kiểm tra và kế hoạch tuần 2.
-- [ ] Thu thập CloudTrail Event history nếu được cấp quyền.
+- [x] Thu thập và đối chiếu CloudTrail Event history ngày 10/12/2026.
 - [ ] Rà soát lý thuyết, sơ đồ, báo cáo và ảnh gốc trước khi nộp.

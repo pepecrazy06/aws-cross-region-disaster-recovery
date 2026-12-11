@@ -30,3 +30,5 @@
 - [CloudTrail Event history](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/view-cloudtrail-events-console.html)
 
 Đây là nghiên cứu và thiết kế tuần 1, không phải kết quả triển khai các dịch vụ lõi.
+
+Đối chiếu CloudTrail ngày 10/12 xác nhận trust của LabRole có S3 và AWS Backup, nhưng chưa kiểm tra quyền thực thi; xem [biên bản](05-cloudtrail-review.md).

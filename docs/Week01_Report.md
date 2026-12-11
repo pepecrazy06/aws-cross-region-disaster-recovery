@@ -102,10 +102,12 @@ Hai subnet công khai sử dụng bảng định tuyến có tuyến mặc đị
 | Trusted entities quan sát được | Có EC2 và CloudFormation |
 | Phạm vi IAM | Global |
 
-Giữ nguyên các quyền do Learner Lab cấp. Ảnh Trust relationships chỉ thể hiện một phần chính sách; chưa xác minh quyền CRR và AWS Backup.
+Giữ nguyên các quyền do Learner Lab cấp. CloudTrail bổ sung xác nhận LabInstanceProfile gắn LabRole và trust của EC2, CloudFormation, S3, AWS Backup do Lab cấu hình tự động. Chưa kiểm chứng quyền thực thi CRR/AWS Backup.
 
 ### 7. Minh chứng và đánh giá
 Đã đối chiếu 37 ảnh nhận được, gồm 12 ảnh ban đầu và 25 ảnh bổ sung; một số ảnh trùng nội dung. VPC và các tài nguyên mạng đã quan sát vẫn tồn tại sau khi khởi động lại Lab. Cấu hình kiểm tra phù hợp với quy hoạch mạng. Một số ảnh chưa thể hiện thời gian chụp hoặc đầy đủ thanh Region; cần bổ sung theo yêu cầu GVHD. Ảnh gốc lưu riêng. Xem [danh mục minh chứng](../evidence/week01/README.md).
+
+CloudTrail xuất ngày 11/12/2026: JSON và CSV có cùng 118 Event ID. 32 sự kiện mạng liên quan dự án ngày 10/12/2026, gồm 31 API qua phiên sinh viên và 1 sự kiện AWS tự tạo tài nguyên mặc định, không có mã lỗi. Mốc tạo VPC 13:49:24 và quy tắc DB SG 14:46:08 (UTC+7). Xem [bảng sự kiện](../week01/docs/05-cloudtrail-review.md).
 
 ### 8. Chi phí và quản lý tài nguyên
 Ngày 10/12/2026, ngân sách khi kết thúc phiên đầu hiển thị $0/$50. Sau khi mở lại Lab, mục Cost and Usage hiển thị chi phí tháng hiện tại $0.00. Các số liệu có thể cập nhật trễ và không chứng minh chi phí toàn dự án bằng 0. Chưa xác minh toàn bộ tài nguyên tính phí hai vùng và chưa xác nhận kết thúc phiên kiểm tra bổ sung. Cần xác nhận quy định giữ hạ tầng nền tảng giữa các phiên với GVHD. End Lab không đồng nghĩa với xóa tài nguyên.
@@ -124,7 +126,7 @@ Sau khi hoàn thành tuần 1: DB Subnet Group, EC2, RDS, ứng dụng thử ngh
 - [Chiến lược DR và phương pháp đo](../week01/docs/02-dr-strategy.md).
 - [Biên bản triển khai](../week01/docs/03-deployment-record.md).
 - [Bảng kiểm tra cấu hình](../week01/docs/04-validation-results.md): 12 kiểm tra đạt theo ảnh, 5 chưa xác nhận; không phải kiểm thử kết nối.
-- [Đối chiếu CloudTrail](../week01/docs/05-cloudtrail-review.md): chưa thu thập sự kiện.
+- [Đối chiếu CloudTrail](../week01/docs/05-cloudtrail-review.md): đã đối chiếu 32 sự kiện mạng dự án.
 - [Chi phí và quản lý tài nguyên](../week01/docs/06-cost-and-cleanup.md).
 - [Kế hoạch tuần 2](../week01/docs/07-week02-plan.md).
 

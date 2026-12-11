@@ -23,3 +23,5 @@ PASS-CFG: cấu hình quan sát trên ảnh phù hợp tiêu chí; không phải
 | W1-17 | Kiểm tra tài nguyên tính phí | Rà soát hai vùng và trạng thái cuối phiên | NOT VERIFIED | — |
 
 Tổng theo bảng: 12/17 kiểm tra cấu hình đạt; 5 chưa xác nhận. Không dùng tỷ lệ này làm điểm hoàn thành đồ án. Nguồn số ảnh: [Image Index](../../evidence/week01/Image_Index.md) và [danh mục ảnh ban đầu](../../evidence/week01/README.md).
+
+CloudTrail bổ sung bằng chứng cho W1-01 đến W1-10 (các API tạo/cấu hình/tag; không thay thế ảnh trạng thái cuối) và W1-11/12 (IAM được Lab tự cấp). Xem [đối chiếu sự kiện](05-cloudtrail-review.md). Không thay đổi kết quả 12 PASS-CFG và 5 NOT VERIFIED.

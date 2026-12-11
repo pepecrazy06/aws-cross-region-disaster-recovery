@@ -19,3 +19,5 @@ Một số ảnh trùng nội dung; lựa chọn ảnh rõ nhất khi trình bà
 Xem [danh mục tên tệp và mốc thời gian nguồn](Image_Index.md). Báo cáo Word có phụ lục ảnh được lưu riêng cùng bộ minh chứng, không đưa dữ liệu tài khoản AWS lên kho công khai.
 
 Đối chiếu theo từng tiêu chí: [Bảng kiểm tra nền tảng](../../week01/docs/04-validation-results.md) và [Biên bản triển khai](../../week01/docs/03-deployment-record.md).
+
+CloudTrail thu thập ngày 11/12/2026: JSON/CSV cùng 118 Event ID; [bảng đối chiếu 32 sự kiện mạng](../../week01/docs/05-cloudtrail-review.md). Tệp thô chứa định danh và dữ liệu phiên nên lưu riêng, không công khai.

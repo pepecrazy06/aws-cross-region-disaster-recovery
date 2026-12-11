@@ -18,3 +18,5 @@
 *Thời lượng ước tính theo xác nhận của sinh viên.*
 
 Minh chứng theo nhóm công việc: [Biên bản triển khai](../week01/docs/03-deployment-record.md), [Danh mục ảnh](../evidence/week01/README.md), [Hồ sơ tuần 01](../week01/README.md).
+
+Mốc thao tác AWS ngày 10/12/2026 được đối chiếu tại [CloudTrail](../week01/docs/05-cloudtrail-review.md). Tổng 8 giờ giữ theo xác nhận trước đó, không tính từ khoảng cách các sự kiện.

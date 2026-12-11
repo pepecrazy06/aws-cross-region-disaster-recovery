@@ -19,7 +19,7 @@
 Số ảnh ở cột minh chứng tham chiếu [Image Index](../../evidence/week01/Image_Index.md); ảnh ban đầu và ảnh bổ sung lưu trong hồ sơ riêng. Đây là đối chiếu cấu hình qua ảnh, chưa có kiểm thử lưu lượng ứng dụng.
 
 ## Kết quả rà soát
-12 tài nguyên mạng được đối chiếu, không tính tài nguyên mặc định tự sinh. Danh mục chi tiết: [Resource Inventory](../../docs/Resource_Inventory.md). Đã quan sát hạ tầng vẫn tồn tại sau khi Start Lab lại. Chưa xác nhận thời điểm từng API qua CloudTrail.
+12 tài nguyên mạng được đối chiếu, không tính tài nguyên mặc định tự sinh. Danh mục chi tiết: [Resource Inventory](../../docs/Resource_Inventory.md). Đã quan sát hạ tầng vẫn tồn tại sau khi Start Lab lại. Đã đối chiếu 32 sự kiện mạng CloudTrail ngày 10/12/2026, từ 13:49:24 đến 14:46:08 (UTC+7); xem [bảng sự kiện](05-cloudtrail-review.md).
 
 ## Phạm vi đánh giá
-Biên bản chỉ ghi nhận hạ tầng vùng chính và IAM. Các cấu hình trong kiến trúc mục tiêu không được tính là đã triển khai. Chưa có thao tác AWS mới trong lần cập nhật tài liệu ngày 11/12/2026.
+Biên bản chỉ ghi nhận hạ tầng vùng chính và IAM. Các cấu hình trong kiến trúc mục tiêu không được tính là đã triển khai. Ngày 11/12/2026 chỉ xuất Event history và cập nhật hồ sơ, không triển khai thêm tài nguyên.

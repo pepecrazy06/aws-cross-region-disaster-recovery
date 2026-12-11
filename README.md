@@ -15,6 +15,8 @@ Thiết kế và kiểm thử chiến lược sao lưu và khôi phục (Backup 
 - Kiểm tra lại cấu hình sau khi khởi động Learner Lab. Ngân sách phiên đầu hiển thị $0/$50; chi phí tháng hiện tại trên Console hiển thị $0.00.
 - Kết quả trên phản ánh phạm vi đã kiểm chứng tại thời điểm cập nhật, không phải toàn bộ hệ thống DR.
 
+- Đối chiếu CloudTrail ngày 10/12: 32 sự kiện mạng liên quan dự án (31 API qua phiên sinh viên, 1 sự kiện tự động của AWS), không có mã lỗi trong nhóm này. [Biên bản CloudTrail](week01/docs/05-cloudtrail-review.md).
+
 ## Kế hoạch bốn tuần
 1. Nghiên cứu, thiết kế kiến trúc, thiết lập nền tảng, gắn thẻ.
 2. Triển khai ứng dụng EC2/RDS, sao chép AMI và snapshot, S3 CRR, AWS Backup và kiểm thử từng thành phần.

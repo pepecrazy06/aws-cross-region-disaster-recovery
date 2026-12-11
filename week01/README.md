@@ -10,6 +10,7 @@
 - IAM: kiểm tra LabRole và LabInstanceProfile có sẵn.
 - Thiết kế: Backup & Restore liên vùng, quy hoạch địa chỉ, sơ đồ kiến trúc và mục tiêu thử nghiệm RTO/RPO.
 - Ngân sách phiên đầu hiển thị $0/$50; chi phí tháng hiện tại trên Console tại lần kiểm tra bổ sung hiển thị $0.00.
+- CloudTrail: 118 sự kiện nguồn, 32 liên quan mạng dự án, 0 mã lỗi trong nhóm này.
 - Worklog: 8 giờ ước tính theo xác nhận của sinh viên.
 
 ## Hồ sơ
@@ -21,7 +22,7 @@
 | [Chiến lược DR](docs/02-dr-strategy.md) | Lựa chọn phương án, phương pháp đo RTO/RPO |
 | [Biên bản triển khai](docs/03-deployment-record.md) | Kết quả AWS theo ảnh hiện có |
 | [Bảng kiểm tra cấu hình](docs/04-validation-results.md) | Tiêu chí, kết quả, nguồn minh chứng |
-| [Đối chiếu CloudTrail](docs/05-cloudtrail-review.md) | Phương pháp và trạng thái thu thập |
+| [Đối chiếu CloudTrail](docs/05-cloudtrail-review.md) | 32 sự kiện mạng đã đối chiếu |
 | [Chi phí và quản lý tài nguyên](docs/06-cost-and-cleanup.md) | Số liệu và kiểm tra cuối phiên |
 | [Kế hoạch tuần 02](docs/07-week02-plan.md) | Thứ tự và tiêu chí kiểm thử dự kiến |
 | [Nhật ký công việc](../docs/Week01_Worklog.md) | Phân công và thời lượng |
@@ -32,7 +33,7 @@
 
 ## Mốc lưu tài liệu
 - [6d58632](https://github.com/pepecrazy06/aws-cross-region-disaster-recovery/commit/6d58632535eb35644f64644cbcca9e5863e4f945): hồ sơ ban đầu.
-- [30c9f91](https://github.com/pepecrazy06/aws-cross-region-disaster-recovery/commit/30c9f91baaa38f351cc866695a8617c9b2e49050): kết quả mạng và IAM.
+- [30c9f91](https://github.com/pepecrazy06/aws-cross-region-disaster-recovery/commit/30c9f91): kết quả mạng và IAM.
 - [018ef44](https://github.com/pepecrazy06/aws-cross-region-disaster-recovery/commit/018ef44f4c3ecd45a786b05dc3fe83ddfc41d7be): danh mục minh chứng.
 - [ba8b558](https://github.com/pepecrazy06/aws-cross-region-disaster-recovery/commit/ba8b558479e8eaacb5f5490f76d7822e9bea6231): nhật ký công việc.
 
