@@ -23,12 +23,12 @@ Thiết kế và kiểm thử chiến lược sao lưu và khôi phục (Backup 
 - Ngày 11/12/2026 lúc 13:38 GMT+7, tạo thành công RSA Key Pair dr-recovery-key tại us-west-2. Đã lưu đủ 5 thẻ Name, Project, Owner, Environment, Role theo xác nhận của sinh viên. Khóa riêng lưu trên máy sinh viên, không đưa vào Git hoặc báo cáo.
 - Sau khi tạo S3 và Key Pair, Console Cost and Usage hiển thị chi phí tháng hiện tại và dự báo cuối tháng $0.00; Learner Lab hiển thị Used $0 of $50. End Lab thành công, biểu tượng đỏ và timer 00:00. Số liệu có thể cập nhật trễ; End Lab không xác nhận xóa tài nguyên. RDS/NAT/endpoints chưa được rà soát đầy đủ.
 
-## Tiến độ tuần 02 (16/12/2026 — đợt 1)
+## Tiến độ tuần 02 (16/12/2026)
 - Hoàn thiện hạ tầng mạng Recovery: VPC, 4 subnet, route tables, IGW, Web/DB SG; tạo DB Subnet Group hai Region.
 - Xác minh Primary DB SG, hai S3 bucket và Key Pair Recovery; ghi nhận lỗi quyền Resource Explorer và rà soát tags thủ công.
-- Chưa tạo RDS/EC2, chưa sao chép backup hoặc đo RTO/RPO. Mốc tiếp tục: Create database tại us-east-1.
+- Đã tạo [RDS MySQL Primary](week02/docs/06-rds-deployment.md). [Flask](week02/app/README.md) đã qua kiểm thử cục bộ. Chưa kiểm thử EC2–RDS–S3 hoặc đo RTO/RPO.
 - Theo nhận xét GVHD 11/12, tuần 2 bổ sung failover sơ bộ và đo thời gian khôi phục; tuần 4 diễn tập tổng thể.
-- [Hồ sơ tuần 02](week02/README.md) · [Báo cáo đợt 1](docs/Week02_Report.md) · [Worklog](docs/Week02_Worklog.md) · [Danh mục minh chứng](evidence/week02/README.md).
+- [Hồ sơ tuần 02](week02/README.md) · [Báo cáo tiến độ](docs/Week02_Report.md) · [Worklog](docs/Week02_Worklog.md) · [Danh mục minh chứng](evidence/week02/README.md).
 
 ## Kế hoạch bốn tuần
 1. Nghiên cứu, thiết kế kiến trúc, thiết lập nền tảng, gắn thẻ.

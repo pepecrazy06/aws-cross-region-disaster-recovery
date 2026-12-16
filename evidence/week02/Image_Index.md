@@ -1,0 +1,19 @@
+# Đối chiếu minh chứng tuần 02
+
+[Mở danh mục ảnh](README.md)
+
+Các ảnh 01–31 không hiện đồng hồ chụp. Ngày tạo ở ảnh 20–21 thuộc về Key Pair và bucket. Không dùng tên tệp hoặc giờ lưu tệp để suy ra giờ thao tác AWS. Cần đối chiếu sự kiện CloudTrail cho các thao tác tạo tài nguyên.
+
+| Ảnh | Phạm vi kiểm chứng | Giới hạn |
+|---|---|---|
+| 01 | Console Cost and usage | Không thể hiện số dư Lab |
+| 02–08 | VPC hai vùng | 06 thiếu Account ID và Region. Đối chiếu VPC ID với 07–08 |
+| 09–10, 23 | Inbound Security Groups | Chưa kiểm tra kết nối thực tế. 09 đã che nguồn SSH |
+| 11–12, 22 | DB subnet groups | 11 chụp trước khi bổ sung tags ở 12 |
+| 13 | Lỗi Search | Thanh điều hướng Global, view us-east-1 |
+| 14–19 | Tags đại diện | Chưa bao phủ mọi subnet và route table |
+| 20–21 | Key Pair và S3 | Chưa xác nhận CRR |
+| 24–30 | Trước khi tạo RDS và các lựa chọn trên form | Chưa chứng minh cấu hình đã áp dụng |
+| 31 | RDS Creating | Chưa chứng minh kết nối MySQL |
+| 32, 35 | Sự kiện RDS ngày 16/12/2026, UTC+7 | Giờ sự kiện khác giờ chụp và không phải RTO |
+| 33–34, 36–37 | Cấu hình và trạng thái | Không hiện đồng hồ chụp. 36 hiển thị ngày hết hạn chứng chỉ |

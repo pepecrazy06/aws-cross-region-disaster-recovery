@@ -23,11 +23,11 @@
 | [Giới hạn Lab](docs/05-lab-limitations.md) | IAM, chi phí, giới hạn minh chứng |
 | [Báo cáo tiến độ](../docs/Week02_Report.md) | Kết quả và công việc còn lại |
 | [Worklog](../docs/Week02_Worklog.md) | Thời lượng chờ sinh viên xác nhận |
-| [Danh mục minh chứng](../evidence/week02/README.md) | Ảnh nguồn đã đối chiếu trong phiên hướng dẫn; chờ tải tệp lên Git |
+| [Danh mục minh chứng](../evidence/week02/README.md) | Ảnh Console và giới hạn đối chiếu thời gian |
 
 ## Mốc tiếp tục
-Bước 6.1 — RDS > Databases > Create database > Full configuration, us-east-1. Chưa tạo DB instance trong phiên được ghi nhận.
+Đợt 2 đã tạo [RDS Primary](docs/06-rds-deployment.md). Tiếp theo kiểm tra mạng EC2, triển khai [Flask](app/README.md) và kiểm thử đọc ghi với MySQL và S3.
 
 Theo phản hồi GVHD ngày 11/12, bổ sung failover sơ bộ và đo thời gian khôi phục ngay tuần 2. Tuần 4 vẫn thực hiện diễn tập tổng thể. Không báo cáo kết quả RTO/RPO trước khi đo thực tế.
 
-AI hỗ trợ hướng dẫn cấu hình, phân tích ảnh và soạn/cập nhật Git. Sinh viên trực tiếp thực hiện trên AWS và chịu trách nhiệm kiểm chứng.
+AI hỗ trợ hướng dẫn cấu hình, phân tích ảnh và soạn/cập nhật Git. Đợt 2, AI hỗ trợ thao tác Console theo xác nhận của sinh viên, lưu ảnh và viết mã. Sinh viên tự nhập mật khẩu và chịu trách nhiệm kiểm chứng.

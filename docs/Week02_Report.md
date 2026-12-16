@@ -1,4 +1,4 @@
-# Báo cáo tiến độ tuần 02 — Đợt 1
+# Báo cáo tiến độ tuần 02 — Đợt 1 và 2
 
 **Sinh viên:** Thái Nhựt Huy — 24110227  
 **GVHD:** Huỳnh Xuân Phụng  
@@ -13,17 +13,19 @@ Resource Explorer bị từ chối quyền Search; chuyển sang rà soát thủ
 ## Công việc còn lại
 | Hạng mục | Trạng thái |
 |---|---|
-| RDS MySQL Primary | Chưa tạo; dừng ở Create database |
-| EC2 và Flask; kiểm thử EC2–RDS–S3 | Chưa thực hiện |
+| RDS MySQL Primary | Đã tạo [dr-primary-db](../week02/docs/06-rds-deployment.md) tại us-east-1b |
+| EC2 và Flask, kiểm thử EC2–RDS–S3 | Ba test Flask cục bộ đạt với mock. Chưa xác nhận kết nối thật |
 | AMI Copy, RDS Snapshot Copy, S3 CRR | Chưa thực hiện |
 | AWS Backup | Chưa thực hiện; kiểm tra quyền Lab |
 | Failover sơ bộ, đo RTO/RPO | Chưa thực hiện; bổ sung tuần 2 theo phản hồi GVHD ngày 11/12 |
 | CloudWatch, CloudFormation, Route 53 | Theo kế hoạch tuần 3 |
 | Kiểm tra chi phí cuối phiên và cleanup | Chưa xác nhận |
 | Worklog | Chờ xác nhận giờ thực tế |
-| Ảnh minh chứng Git | Danh mục đã lập, chờ tải ảnh thực tế lên Git |
+| Ảnh minh chứng Git | [Ảnh và giới hạn minh chứng](../evidence/week02/README.md) |
 
 ## Phạm vi và AI
-Kết quả ghi từ ảnh AWS Console sinh viên gửi ngày 16/12, không phải kiểm tra trực tiếp tài khoản AWS bởi AI. Một số tags chưa có ảnh riêng và thời gian chụp chưa hiện rõ; cần bổ sung. AI hỗ trợ hướng dẫn, đối chiếu ảnh, soạn tài liệu và cập nhật repository; sinh viên trực tiếp thao tác và chịu trách nhiệm giải thích cấu hình. Không có số liệu RTO/RPO thực nghiệm ở mốc này.
+Đợt 2, AI hỗ trợ thao tác Chrome sau khi sinh viên xác nhận, chụp Console, soạn mã và chạy unit test. Sinh viên tự nhập mật khẩu. Learner Lab hiển thị Used $0 of $50 trước khi tạo RDS. Chưa chốt chi phí sau triển khai.
+
+Đợt 1 ghi từ ảnh AWS Console sinh viên gửi ngày 16/12, không phải kiểm tra trực tiếp tài khoản AWS bởi AI. Một số tags chưa có ảnh riêng và thời gian chụp chưa hiện rõ; cần bổ sung. AI hỗ trợ hướng dẫn, đối chiếu ảnh, soạn tài liệu và cập nhật repository; sinh viên trực tiếp thao tác và chịu trách nhiệm giải thích cấu hình. Không có số liệu RTO/RPO thực nghiệm ở mốc này.
 
 [Hồ sơ kỹ thuật](../week02/README.md) · [Worklog](Week02_Worklog.md) · [Danh mục minh chứng](../evidence/week02/README.md)

@@ -1,31 +1,47 @@
-# Danh mục minh chứng tuần 02 — đợt 1
+# Minh chứng tuần 02
 
-Ngày thực hành: 16/12/2026. 23 ảnh nguồn đã được đối chiếu trong phiên hướng dẫn. **Tệp ảnh chưa được tải lên Git tại mốc này**; danh sách sau là tên đích để bổ sung vào thư mục `images/`, không phải liên kết tới ảnh đã upload. Giữ bản gốc riêng, che thông tin đăng nhập/IP quản trị khi công khai. Account ID và Region cần hiển thị theo yêu cầu GVHD; các ảnh thiếu đồng hồ/Region cần bổ sung minh chứng thời gian AWS (ví dụ CloudTrail), không suy diễn từ tên tệp.
+Ngày thực hành theo nhật ký là 16/12/2026. Ảnh 01–23 do sinh viên cung cấp. Từ ảnh 24, AI hỗ trợ thao tác và chụp Chrome trong Learner Lab. Bản công khai che dòng đăng nhập và IP quản trị. Bản gốc lưu riêng.
 
-| ID | Tên tệp dự kiến |
-|---|---|
-| 01 | `images/01-aws-console-start.png` |
-| 02 | `images/02-primary-vpc-resource-map.png` |
-| 03 | `images/03-recovery-vpc-before-setup.png` |
-| 04 | `images/04-recovery-default-vpc.png` |
-| 05 | `images/05-recovery-vpc-created.png` |
-| 06 | `images/06-recovery-vpc-workflow-success.png` |
-| 07 | `images/07-recovery-vpc-resource-map.png` |
-| 08 | `images/08-recovery-vpc-tags.png` |
-| 09 | `images/09-recovery-web-sg-inbound.png` |
-| 10 | `images/10-recovery-db-sg-inbound.png` |
-| 11 | `images/11-recovery-db-subnet-group.png` |
-| 12 | `images/12-recovery-db-subnet-group-tags.png` |
-| 13 | `images/13-resource-explorer-access-denied.png` |
-| 14 | `images/14-recovery-subnet-tags.png` |
-| 15 | `images/15-recovery-route-table-tags.png` |
-| 16 | `images/16-recovery-igw-tags.png` |
-| 17 | `images/17-recovery-web-sg-tags.png` |
-| 18 | `images/18-recovery-db-sg-tags.png` |
-| 19 | `images/19-recovery-main-route-table-tags.png` |
-| 20 | `images/20-recovery-key-pair.png` |
-| 21 | `images/21-s3-buckets-verification.png` |
-| 22 | `images/22-primary-db-subnet-group.png` |
-| 23 | `images/23-primary-db-sg-inbound.png` |
+## Ảnh xem trực tiếp
 
-Ảnh 01 là Console Cost and usage, không phải trang ngân sách Learner Lab. Ảnh 06 workflow đã cắt nên thiếu thanh Account ID/Region. Ảnh 13 ghi lỗi quyền Resource Explorer. Các ảnh không chứng minh kết quả EC2/RDS/DR drill chưa thực hiện.
+| ID | Nội dung | Region |
+|---|---|---|
+| 01 | [Chi phí tại Console Home](images/01-aws-console-start.png) | us-east-1 |
+| 02 | [Resource map VPC Primary](images/02-primary-vpc-resource-map.png) | us-east-1 |
+| 03 | [Danh sách VPC trước triển khai](images/03-recovery-vpc-before-setup.png) | us-west-2 |
+| 04 | [Default VPC tại Oregon](images/04-recovery-default-vpc.png) | us-west-2 |
+| 05 | [VPC Recovery mới ở trạng thái Available](images/05-recovery-vpc-created.png) | us-west-2 |
+| 06 | [Create VPC workflow thành công](images/06-recovery-vpc-workflow-success.png) | Không hiển thị |
+| 07 | [Resource map VPC Recovery](images/07-recovery-vpc-resource-map.png) | us-west-2 |
+| 08 | [Tags VPC Recovery](images/08-recovery-vpc-tags.png) | us-west-2 |
+| 09 | [Web SG Recovery, nguồn SSH đã che](images/09-recovery-web-sg-inbound.png) | us-west-2 |
+| 10 | [DB SG Recovery, TCP 3306](images/10-recovery-db-sg-inbound.png) | us-west-2 |
+| 11 | [Tạo DB subnet group Recovery, chưa có tags](images/11-recovery-db-subnet-group.png) | us-west-2 |
+| 12 | [Bốn tags của DB subnet group Recovery](images/12-recovery-db-subnet-group-tags.png) | us-west-2 |
+| 13 | [Resource Explorer từ chối Search](images/13-resource-explorer-access-denied.png) | Global |
+| 14 | [Tags public subnet 1](images/14-recovery-subnet-tags.png) | us-west-2 |
+| 15 | [Tags public route table](images/15-recovery-route-table-tags.png) | us-west-2 |
+| 16 | [Tags Internet Gateway](images/16-recovery-igw-tags.png) | us-west-2 |
+| 17 | [Tags Web SG](images/17-recovery-web-sg-tags.png) | us-west-2 |
+| 18 | [Tags DB SG](images/18-recovery-db-sg-tags.png) | us-west-2 |
+| 19 | [Tags main route table](images/19-recovery-main-route-table-tags.png) | us-west-2 |
+| 20 | [Key Pair Recovery](images/20-recovery-key-pair.png) | us-west-2 |
+| 21 | [Hai S3 bucket và Region](images/21-s3-buckets-verification.png) | us-east-1 và us-west-2 |
+| 22 | [DB subnet group Primary và tags](images/22-primary-db-subnet-group.png) | us-east-1 |
+| 23 | [DB SG Primary, TCP 3306](images/23-primary-db-sg-inbound.png) | us-east-1 |
+| 24 | [Danh sách RDS trước khi tạo, 0 DB](images/24-rds-before.png) | us-east-1 |
+| 25 | [Biểu mẫu RDS, cổng 3306 và 5 tags](images/25-rds-tags-form.png) | us-east-1 |
+| 26 | [Biểu mẫu drdb, mã hóa và backup](images/26-rds-drdb-encryption-form.png) | us-east-1 |
+| 27 | [Biểu mẫu mạng riêng và DB SG](images/27-rds-network-form.png) | us-east-1 |
+| 28 | [Biểu mẫu VPC và subnet group](images/28-rds-storage-vpc-form.png) | us-east-1 |
+| 29 | [Biểu mẫu db.t3.micro, gp3 20 GiB và autoscaling tắt](images/29-rds-instance-storage-form.png) | us-east-1 |
+| 30 | [Biểu mẫu MySQL và định danh](images/30-rds-engine-identifier-form.png) | us-east-1 |
+| 31 | [RDS đã nhận yêu cầu, trạng thái Creating](images/31-rds-primary-creating.png) | us-east-1 |
+| 32 | [Sự kiện tạo RDS lúc 23:12 UTC+7](images/32-rds-log-view.png) | us-east-1 |
+| 33 | [Năm thẻ thực tế trên RDS](images/33-rds-tags.png) | us-east-1 |
+| 34 | [Cấu hình MySQL và mã hóa đã áp dụng](images/34-rds-configuration.png) | us-east-1 |
+| 35 | [RDS Available và sự kiện backup hoàn tất lúc 23:16 UTC+7](images/35-rds-available-full.png) | us-east-1 |
+| 36 | [RDS private, cổng 3306, DB SG Active](images/36-rds-network-active.png) | us-east-1 |
+| 37 | [EC2 Dashboard trước khi launch](images/37-ec2-dashboard-before.png) | us-east-1 |
+
+Xem [giới hạn về thời gian, Account ID và Region](Image_Index.md) và [báo cáo](../../docs/Week02_Report.md).
