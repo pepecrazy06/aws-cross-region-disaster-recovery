@@ -2,6 +2,7 @@
 *.ppk
 .env
 .env.*
+!week02/app/.env.example
 .aws/
 credentials
 __pycache__/
