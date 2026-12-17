@@ -1,4 +1,4 @@
-# Báo cáo tiến độ tuần 02 — Đợt 1–3
+# Báo cáo tiến độ tuần 02 — Đợt 1–4
 
 **Sinh viên:** Thái Nhựt Huy — 24110227  
 **GVHD:** Huỳnh Xuân Phụng  
@@ -19,7 +19,8 @@ EC2 Primary đã chạy khi mở phiên. AI hỗ trợ kiểm tra mạng, cập 
 |---|---|
 | RDS MySQL Primary | Đã tạo [dr-primary-db](../week02/docs/06-rds-deployment.md) tại us-east-1b |
 | EC2 và Flask, kiểm thử EC2–RDS–S3 | [Đã kiểm thử trên AWS](../week02/docs/07-ec2-flask-deployment.md), 1 bản ghi, 1 tệp và SHA-256 khớp |
-| AMI Copy, RDS Snapshot Copy, S3 CRR | Chưa thực hiện |
+| AMI Copy và RDS Snapshot Copy | Đợt 4 ngày 17/12, [cả hai bản sao Available ở Oregon](../week02/docs/08-cross-region-copies.md). AI hỗ trợ AWS CLI và chụp Console |
+| S3 CRR | Chưa thực hiện |
 | AWS Backup | Chưa thực hiện; kiểm tra quyền Lab |
 | Failover sơ bộ, đo RTO/RPO | Chưa thực hiện; bổ sung tuần 2 theo phản hồi GVHD ngày 11/12 |
 | CloudWatch, CloudFormation, Route 53 | Theo kế hoạch tuần 3 |

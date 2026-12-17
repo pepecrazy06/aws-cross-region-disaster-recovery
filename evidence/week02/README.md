@@ -50,5 +50,9 @@ Ngày thực hành theo nhật ký là 16/12/2026. Ảnh 01–23 do sinh viên c
 | 42 | [SSH, lần cập nhật đầu chưa kết nối được](images/42-web-sg-update.png) | us-east-1 |
 | 43 | [SSH sau khi xác minh nguồn /32](images/43-web-sg-current.png) | us-east-1 |
 | 44 | [Flask đọc bản ghi MySQL và tệp S3, 04:26:02 UTC](images/44-flask-primary.jpg) | us-east-1 |
+| 45 | [Snapshot MySQL nguồn](images/45-rds-primary-snapshot.png) | us-east-1 |
+| 46 | [AMI Primary](images/46-ami-primary-ready.png) | us-east-1 |
+| 47 | [AMI Recovery và Source AMI ID](images/47-ami-recovery.png) | us-west-2 |
+| 48 | [Snapshot Recovery và vùng nguồn](images/48-rds-recovery-snapshot.png) | us-west-2 |
 
 Xem [giới hạn về thời gian, Account ID và Region](Image_Index.md) và [báo cáo](../../docs/Week02_Report.md).

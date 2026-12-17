@@ -3,7 +3,7 @@
 **Sinh viên:** Thái Nhựt Huy — MSSV 24110227  
 **GVHD:** Huỳnh Xuân Phụng  
 **Nhóm:** Monitoring & Operations  
-**Cập nhật:** 17/12/2026 — đợt 3
+**Cập nhật:** 17/12/2026 — đợt 4
 
 ## Kết quả đợt 1
 - Xác minh lại VPC Primary, hai S3 bucket và Key Pair Recovery từ tuần 1.
@@ -26,7 +26,7 @@
 | [Danh mục minh chứng](../evidence/week02/README.md) | Ảnh Console và giới hạn đối chiếu thời gian |
 
 ## Mốc tiếp tục
-Đợt 2 đã tạo [RDS Primary](docs/06-rds-deployment.md). Ngày 17/12, [đã triển khai Flask, kiểm thử EC2–RDS–S3](docs/07-ec2-flask-deployment.md). Tiếp theo là AMI và RDS snapshot liên vùng.
+Đợt 2 đã tạo [RDS Primary](docs/06-rds-deployment.md). Ngày 17/12, [đã triển khai Flask, kiểm thử EC2–RDS–S3](docs/07-ec2-flask-deployment.md). Đợt 4 đã xác minh [AMI và snapshot RDS liên vùng](docs/08-cross-region-copies.md). Tiếp theo là S3 CRR và AWS Backup.
 
 Theo phản hồi GVHD ngày 11/12, bổ sung failover sơ bộ và đo thời gian khôi phục ngay tuần 2. Tuần 4 vẫn thực hiện diễn tập tổng thể. Không báo cáo kết quả RTO/RPO trước khi đo thực tế.
 

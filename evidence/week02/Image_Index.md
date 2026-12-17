@@ -21,3 +21,4 @@ Các ảnh 01–31 không hiện đồng hồ chụp. Ngày tạo ở ảnh 20�
 | 41 | Instance, LabRole, subnet và thời gian launch | Giờ launch khác giờ chụp |
 | 42–43 | Thay đổi SSH /32, đã che IP | Không có giờ chụp, không chứng minh đăng nhập |
 | 44 | Trang Flask thực tế qua SSH tunnel | UTC do ứng dụng ghi khi phục vụ yêu cầu, Account ID từ STS. Đây là ảnh ứng dụng bổ sung cho Console |
+| 45–48 | AMI và snapshot Available ở hai vùng | Giờ tạo trên Console (AMI UTC, RDS UTC+7), chưa có giờ chụp. Đã che danh tính phiên, tên quản trị và ID khóa RDS |
