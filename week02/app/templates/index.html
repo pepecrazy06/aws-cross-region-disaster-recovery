@@ -2,6 +2,7 @@
 <html lang="vi"><meta charset="utf-8"><title>Kiểm tra DR</title>
 <style>body{font:16px system-ui;max-width:980px;margin:3rem auto;color:#16314b}button,input{padding:.6rem}button{background:#075858;color:white;border:0}li{margin:1em 0;overflow-wrap:anywhere}code{color:#075858}</style>
 <h1>Kiểm tra DR · {{ region }}</h1>
+<p>AWS Account ID {{ account }} · EC2 · {{ observed }}</p>
 <a href="/health">Ứng dụng</a> · <a href="/ready">Kiểm tra MySQL và S3</a> · <a href="/inventory">Danh mục JSON</a>
 <h2>MySQL · {{ records|length }} bản ghi</h2>
 <form method="post" action="/record"><input name="note" maxlength="200" placeholder="Nội dung thử nghiệm" required> <button>Ghi dữ liệu</button></form>

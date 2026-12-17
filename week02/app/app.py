@@ -2,6 +2,7 @@ import hashlib
 import os
 from datetime import datetime, timezone
 from uuid import uuid4
+from functools import lru_cache
 
 import boto3
 import pymysql
@@ -79,9 +80,17 @@ def inventory():
     return dict(region=region, records=rows, objects=objects)
 
 
+@lru_cache(maxsize=1)
+def account_id():
+    return boto3.client("sts", region_name=region,
+                        config=Config(connect_timeout=3, read_timeout=5,
+                                      retries={"total_max_attempts": 2})).get_caller_identity()["Account"]
+
+
 @app.get("/")
 def home():
-    return render_template("index.html", **inventory())
+    return render_template("index.html", **inventory(), account=account_id(),
+                           observed=datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC"))
 
 
 @app.get("/inventory")

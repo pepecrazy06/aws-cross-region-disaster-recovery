@@ -26,7 +26,11 @@ class LocalTest(unittest.TestCase):
     @patch("app.storage")
     def test_read_write(self, storage, query):
         self.assertEqual(self.c.get("/ready").status_code, 200)
-        self.assertEqual(self.c.get("/").status_code, 200)
+        with patch("app.account_id", return_value="test-account"):
+            page = self.c.get("/")
+            self.assertEqual(page.status_code, 200)
+            self.assertIn(b"test-account", page.data)
+            self.assertIn(b"UTC", page.data)
         self.assertEqual(self.c.post("/record", data={"note": "a'b"}, headers=self.headers).status_code, 303)
         sql, params = query.call_args.args
         self.assertNotIn("a'b", sql)
