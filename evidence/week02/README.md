@@ -69,5 +69,6 @@ Ngày thực hành theo nhật ký là 16/12/2026. Ảnh 01–23 do sinh viên c
 | 61 | [Kiểm tra bằng CLI qua Systems Manager](images/61-cli-backup.png) | us-east-1 |
 | 62 | [Vault Primary và Job ID EC2](images/62-jobs-start.png) | us-east-1 |
 | 63 | [EC2 hoàn tất hai vùng, RDS ở CREATED](images/63-ec2-job-copy.png) | us-east-1 |
+| 64 | [Primary sau khi bật lại Lab, kiểm tra trước diễn tập](images/64-primary-ready.png) | us-east-1 |
 
 Xem [giới hạn về thời gian, Account ID và Region](Image_Index.md) và [báo cáo](../../docs/Week02_Report.md).

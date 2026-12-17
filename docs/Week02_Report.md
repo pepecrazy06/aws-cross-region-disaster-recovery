@@ -22,7 +22,7 @@ EC2 Primary đã chạy khi mở phiên. AI hỗ trợ kiểm tra mạng, cập 
 | AMI Copy và RDS Snapshot Copy | Đợt 4 ngày 17/12, [cả hai bản sao Available ở Oregon](../week02/docs/08-cross-region-copies.md). AI hỗ trợ AWS CLI và chụp Console |
 | S3 CRR | [COMPLETED và REPLICA, SHA-256 khớp](../week02/docs/10-s3-replication.md). Đã chép thủ công tệp cũ |
 | AWS Backup | [EC2 COMPLETED ở cả hai vùng](../week02/docs/11-aws-backup.md), RDS đang chờ |
-| Failover sơ bộ, đo RTO/RPO | Chưa thực hiện; bổ sung tuần 2 theo phản hồi GVHD ngày 11/12 |
+| Failover sơ bộ, đo RTO/RPO | [Primary đã sẵn sàng](../week02/docs/12-failover.md). Chưa đo thời gian diễn tập |
 | CloudWatch, CloudFormation, Route 53 | Theo kế hoạch tuần 3 |
 | Kiểm tra chi phí cuối phiên và cleanup | Chưa xác nhận |
 | Worklog | Chờ xác nhận giờ thực tế |

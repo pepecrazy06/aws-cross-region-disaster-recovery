@@ -28,6 +28,8 @@
 ## Mốc tiếp tục
 Đợt 2 đã tạo [RDS Primary](docs/06-rds-deployment.md). Ngày 17/12, [đã triển khai Flask, kiểm thử EC2–RDS–S3](docs/07-ec2-flask-deployment.md). Đợt 4 đã xác minh [AMI và snapshot RDS liên vùng](docs/08-cross-region-copies.md). Đã [kiểm thử S3 CRR](docs/10-s3-replication.md) thành công. [AWS Backup](docs/11-aws-backup.md) đã sao chép EC2 sang Oregon, cần kiểm tra kết quả RDS.
 
+[Kiểm tra Primary sau khi bật lại Lab và cách đo RTO/RPO](docs/12-failover.md).
+
 Theo phản hồi GVHD ngày 11/12, bổ sung failover sơ bộ và đo thời gian khôi phục ngay tuần 2. Tuần 4 vẫn thực hiện diễn tập tổng thể. Không báo cáo kết quả RTO/RPO trước khi đo thực tế.
 
 AI hỗ trợ hướng dẫn cấu hình, phân tích ảnh và soạn/cập nhật Git. Đợt 2, AI hỗ trợ thao tác Console theo xác nhận của sinh viên, lưu ảnh và viết mã. Sinh viên tự nhập mật khẩu và chịu trách nhiệm kiểm chứng.

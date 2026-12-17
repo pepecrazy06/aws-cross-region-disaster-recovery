@@ -25,3 +25,4 @@ Các ảnh 01–31 không hiện đồng hồ chụp. Ngày tạo ở ảnh 20�
 | 49–56 | CRR và bản chép riêng | 51, 52 và 56 ghi Last modified (UTC+7). Các ảnh còn lại không hiển thị giờ chụp |
 | 57–60 | Timeout trên Console | Không có giờ chụp. Timeout chưa chứng minh thiếu quyền |
 | 61–63 | Run Command từ us-east-1 | Giờ UTC trong kết quả. 63 hiển thị cả hai vùng và ID bản sao EC2 |
+| 64 | Primary sau khi bật lại Lab | Giờ Run Command UTC, 06:17:42–06:17:50. Chưa bắt đầu diễn tập |
