@@ -17,8 +17,9 @@
 | 17/12/2026 | Kiểm thử S3 | AI cấu hình CRR, so sánh SHA-256 và chép riêng tệp cũ theo xác nhận của sinh viên | Chờ xác nhận | [S3 CRR](../week02/docs/10-s3-replication.md) |
 | 17/12/2026 | AWS Backup | AI xử lý timeout qua Systems Manager, gửi job và kiểm tra kết quả theo xác nhận của sinh viên | Chờ xác nhận | [AWS Backup](../week02/docs/11-aws-backup.md) |
 | 17/12/2026 | Chuẩn bị diễn tập | Sinh viên nhập lại drapp qua SSM. AI kiểm tra HTTP, MySQL, S3 và Oregon | Chờ xác nhận | [Ảnh 64](../evidence/week02/images/64-primary-ready.png) |
+| 17/12/2026 | Diễn tập sơ bộ | Sinh viên duyệt diễn tập và nhập drapp. AI khôi phục EC2/RDS ở Oregon, đối chiếu UUID và SHA-256, ghi T0/T1 và kiểm tra Primary sau khi bật lại | Chờ xác nhận | [Kết quả diễn tập](../week02/docs/12-failover.md) |
 | | | **Tổng giờ đã xác nhận** | **Chưa xác nhận** | Mục tiêu tối thiểu 8 giờ/tuần |
 
 Không ghi khống thời lượng. Sinh viên bổ sung giờ làm thực tế theo từng ngày trước khi nộp; thời gian hỗ trợ tự động không tự động tính là thời gian làm việc của sinh viên.
 
-Mốc tiếp tục: kiểm tra AWS Backup. Xem [hồ sơ](../week02/README.md).
+Mốc cần chốt: sinh viên xác nhận số giờ thực tế theo từng ngày. Xem [hồ sơ](../week02/README.md).

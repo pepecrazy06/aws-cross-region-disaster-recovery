@@ -70,5 +70,13 @@ Ngày thực hành theo nhật ký là 16/12/2026. Ảnh 01–23 do sinh viên c
 | 62 | [Vault Primary và Job ID EC2](images/62-jobs-start.png) | us-east-1 |
 | 63 | [EC2 hoàn tất hai vùng, RDS ở CREATED](images/63-ec2-job-copy.png) | us-east-1 |
 | 64 | [Primary sau khi bật lại Lab, kiểm tra trước diễn tập](images/64-primary-ready.png) | us-east-1 |
+| 65 | [T0, marker, tệp đã sao chép và yêu cầu tạo Recovery](images/65-drill-t0.png) | us-east-1 |
+| 66 | [RDS Recovery Available](images/66-recovery-rds.png) | us-west-2 |
+| 67 | [EC2 Recovery Running và SSM Online](images/67-recovery-ec2.png) | us-west-2 |
+| 68 | [T1, HTTP, MySQL và SHA-256 tại Oregon](images/68-drill-t1.png) | us-west-2 |
+| 69 | [Primary phục vụ lại, AWS Backup RDS nguồn COMPLETED](images/69-primary-restored.png) | us-east-1 |
+| 70 | [AWS Backup RDS Copy Job CREATED](images/70-rds-backup-copy-created.png) | us-east-1 → us-west-2 |
+| 71 | [Ngân sách Learner Lab sau diễn tập](images/71-lab-budget-after-drill.png) | Learner Lab |
+| 72 | [AWS Backup RDS COMPLETED và có recovery point trong vault Oregon](images/72-rds-backup-copy-completed.png) | us-east-1 → us-west-2 |
 
 Xem [giới hạn về thời gian, Account ID và Region](Image_Index.md) và [báo cáo](../../docs/Week02_Report.md).

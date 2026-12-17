@@ -26,3 +26,5 @@ Các ảnh 01–31 không hiện đồng hồ chụp. Ngày tạo ở ảnh 20�
 | 57–60 | Timeout trên Console | Không có giờ chụp. Timeout chưa chứng minh thiếu quyền |
 | 61–63 | Run Command từ us-east-1 | Giờ UTC trong kết quả. 63 hiển thị cả hai vùng và ID bản sao EC2 |
 | 64 | Primary sau khi bật lại Lab | Giờ Run Command UTC, 06:17:42–06:17:50. Chưa bắt đầu diễn tập |
+| 65–71 | Diễn tập và AWS Backup RDS | 65, 68–70 có giờ UTC và Account ID. 66–67 ghi trạng thái tại Oregon, 71 ghi ngân sách Learner Lab. Đã che danh tính và ID phiên trình duyệt |
+| 72 | AWS Backup RDS hoàn tất | Hiện giờ UTC, Account ID, hai Region và Recovery Point ARN. Đã che ID phiên trình duyệt |

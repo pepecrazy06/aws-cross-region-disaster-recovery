@@ -21,10 +21,10 @@ EC2 Primary đã chạy khi mở phiên. AI hỗ trợ kiểm tra mạng, cập 
 | EC2 và Flask, kiểm thử EC2–RDS–S3 | [Đã kiểm thử trên AWS](../week02/docs/07-ec2-flask-deployment.md), 1 bản ghi, 1 tệp và SHA-256 khớp |
 | AMI Copy và RDS Snapshot Copy | Đợt 4 ngày 17/12, [cả hai bản sao Available ở Oregon](../week02/docs/08-cross-region-copies.md). AI hỗ trợ AWS CLI và chụp Console |
 | S3 CRR | [COMPLETED và REPLICA, SHA-256 khớp](../week02/docs/10-s3-replication.md). Đã chép thủ công tệp cũ |
-| AWS Backup | [EC2 COMPLETED ở cả hai vùng](../week02/docs/11-aws-backup.md), RDS đang chờ |
-| Failover sơ bộ, đo RTO/RPO | [Primary đã sẵn sàng](../week02/docs/12-failover.md). Chưa đo thời gian diễn tập |
+| AWS Backup | [EC2 COMPLETED ở cả hai vùng](../week02/docs/11-aws-backup.md), RDS COMPLETED và có recovery point ở cả hai vùng |
+| Failover sơ bộ, đo RTO/RPO | [Đã kiểm thử Recovery](../week02/docs/12-failover.md). T1 − T0 là 25 phút 40,411 giây. RPO quan sát khoảng 1 giờ 59 phút với MySQL, 24,726 giây với S3 |
 | CloudWatch, CloudFormation, Route 53 | Theo kế hoạch tuần 3 |
-| Kiểm tra chi phí cuối phiên và cleanup | Chưa xác nhận |
+| Kiểm tra chi phí cuối phiên và cleanup | Learner Lab hiển thị 0,10/50 USD sau diễn tập. Giữ tài nguyên theo yêu cầu sinh viên |
 | Worklog | Chờ xác nhận giờ thực tế |
 | Ảnh minh chứng Git | [Ảnh và giới hạn minh chứng](../evidence/week02/README.md) |
 

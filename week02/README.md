@@ -5,7 +5,7 @@
 **Nhóm:** Monitoring & Operations  
 **Cập nhật:** 17/12/2026 — đợt 4
 
-## Kết quả đợt 1
+## Kết quả nền tảng
 - Xác minh lại VPC Primary, hai S3 bucket và Key Pair Recovery từ tuần 1.
 - Tạo mạng Recovery tại us-west-2: VPC, 4 subnet, 4 route table (kể cả main), 1 IGW; bật DNS.
 - Tạo Web/DB Security Group Recovery; xác minh DB SG Primary.
@@ -33,11 +33,11 @@
 | [Worklog](../docs/Week02_Worklog.md) | Thời lượng chờ sinh viên xác nhận |
 | [Danh mục minh chứng](../evidence/week02/README.md) | Ảnh Console và giới hạn đối chiếu thời gian |
 
-## Mốc tiếp tục
-Đợt 2 đã tạo [RDS Primary](docs/06-rds-deployment.md). Ngày 17/12, [đã triển khai Flask, kiểm thử EC2–RDS–S3](docs/07-ec2-flask-deployment.md). Đợt 4 đã xác minh [AMI và snapshot RDS liên vùng](docs/08-cross-region-copies.md). Đã [kiểm thử S3 CRR](docs/10-s3-replication.md) thành công. [AWS Backup](docs/11-aws-backup.md) đã sao chép EC2 sang Oregon, cần kiểm tra kết quả RDS.
+## Triển khai và diễn tập
+Đợt 2 đã tạo [RDS Primary](docs/06-rds-deployment.md). Ngày 17/12, [đã triển khai Flask, kiểm thử EC2–RDS–S3](docs/07-ec2-flask-deployment.md). Đợt 4 đã xác minh [AMI và snapshot RDS liên vùng](docs/08-cross-region-copies.md). Đã [kiểm thử S3 CRR](docs/10-s3-replication.md) thành công. [AWS Backup](docs/11-aws-backup.md) đã sao lưu EC2 và RDS, đã xác minh recovery point của cả hai tại Oregon.
 
-[Kiểm tra Primary sau khi bật lại Lab và cách đo RTO/RPO](docs/12-failover.md).
+[Kết quả diễn tập sơ bộ và số liệu thời gian khôi phục](docs/12-failover.md).
 
-Theo phản hồi GVHD ngày 11/12, bổ sung failover sơ bộ và đo thời gian khôi phục ngay tuần 2. Tuần 4 vẫn thực hiện diễn tập tổng thể. Không báo cáo kết quả RTO/RPO trước khi đo thực tế.
+Theo phản hồi GVHD ngày 11/12, bổ sung failover sơ bộ và đo thời gian khôi phục ngay tuần 2. Tuần 4 vẫn thực hiện diễn tập tổng thể. Các số liệu Tuần 2 phản ánh lần diễn tập sơ bộ qua Session Manager.
 
 AI hỗ trợ hướng dẫn cấu hình, phân tích ảnh và soạn/cập nhật Git. Đợt 2, AI hỗ trợ thao tác Console theo xác nhận của sinh viên, lưu ảnh và viết mã. Sinh viên tự nhập mật khẩu và chịu trách nhiệm kiểm chứng.
