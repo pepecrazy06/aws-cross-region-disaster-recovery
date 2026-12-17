@@ -27,9 +27,9 @@ Thiết kế và kiểm thử chiến lược sao lưu và khôi phục (Backup 
 - Hoàn thiện hạ tầng mạng Recovery: VPC, 4 subnet, route tables, IGW, Web/DB SG; tạo DB Subnet Group hai Region.
 - Xác minh Primary DB SG, hai S3 bucket và Key Pair Recovery; ghi nhận lỗi quyền Resource Explorer và rà soát tags thủ công.
 - Đã tạo [RDS MySQL Primary](week02/docs/06-rds-deployment.md). Ngày 17/12, [kiểm thử Flask trên EC2 với RDS và S3](week02/docs/07-ec2-flask-deployment.md) thành công. [AMI và snapshot RDS](week02/docs/08-cross-region-copies.md) đã sẵn sàng ở Oregon. [S3 CRR](week02/docs/10-s3-replication.md) đã kiểm thử thành công. [Đã đo thời gian khôi phục và đối chiếu dữ liệu trong diễn tập sơ bộ](week02/docs/12-failover.md).
-- Theo nhận xét GVHD 11/12, tuần 2 bổ sung failover sơ bộ và đo thời gian khôi phục; tuần 4 diễn tập tổng thể.
+- Diễn tập sơ bộ qua Session Manager ghi nhận thời gian khôi phục 25 phút 40,411 giây. RPO trên mẫu MySQL là 1 giờ 58 phút 51,417 giây, vượt mục tiêu 30 phút. RPO trên mẫu S3 là 24,726 giây.
 - [Mã Flask và kiểm thử](week02/app/) · [Script triển khai](week02/scripts/) · [AWS Backup](week02/docs/11-aws-backup.md) · [Diễn tập và cách đo](week02/docs/12-failover.md).
-- [Hồ sơ tuần 02](week02/README.md) · [Báo cáo tiến độ](docs/Week02_Report.md) · [Worklog](docs/Week02_Worklog.md) · [Danh mục minh chứng](evidence/week02/README.md).
+- [Hồ sơ tuần 02](week02/README.md) · [Báo cáo Tuần 2](docs/Week02_Report.md) · [Worklog](docs/Week02_Worklog.md) · [72 ảnh minh chứng](evidence/week02/README.md).
 
 ## Kế hoạch bốn tuần
 1. Nghiên cứu, thiết kế kiến trúc, thiết lập nền tảng, gắn thẻ.

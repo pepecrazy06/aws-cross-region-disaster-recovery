@@ -1,6 +1,6 @@
 # Minh chứng tuần 02
 
-Ngày thực hành theo nhật ký là 16/12/2026. Ảnh 01–23 do sinh viên cung cấp. Từ ảnh 24, AI hỗ trợ thao tác và chụp Chrome trong Learner Lab. Bản công khai che dòng đăng nhập và IP quản trị. Bản gốc lưu riêng.
+Hồ sơ thực hành ngày 16–17/12/2026 gồm 72 ảnh. Ảnh 01–23 do sinh viên cung cấp. Từ ảnh 24, AI hỗ trợ thao tác và chụp Chrome trong Learner Lab. Bản công khai che dòng đăng nhập, thông tin phiên và IP quản trị ở các ảnh liên quan. Bản gốc lưu riêng. Xem [báo cáo Tuần 2](../../docs/Week02_Report.md).
 
 ## Ảnh xem trực tiếp
 

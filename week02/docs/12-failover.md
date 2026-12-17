@@ -40,6 +40,6 @@ SHA-256 của tệp mới `dr/41ff169a-cdd4-4ad1-ab07-984427f96321.bin` là `a42
 
 ## Chi phí và tài nguyên sau diễn tập
 
-Learner Lab hiển thị [0,10 USD trên 50 USD](../../evidence/week02/images/71-lab-budget-after-drill.png) sau diễn tập. Đây là số đã cập nhật trên giao diện ở thời điểm kiểm tra. Giữ các máy để tiếp tục theo yêu cầu sinh viên. Tài nguyên lưu trữ, AMI, snapshot, S3 và AWS Backup cần được rà soát khi kết thúc phiên.
+Learner Lab hiển thị 0,10 USD trên 50 USD sau diễn tập. Sau mốc này, sinh viên xác nhận đã dừng các tài nguyên đang chạy phục vụ bài thực hành và chọn End Lab. Các bản sao cần thiết được giữ lại. Ảnh hiện có ghi ngân sách trước khi kết thúc phiên. [Ảnh ngân sách sau diễn tập](../../evidence/week02/images/71-lab-budget-after-drill.png).
 
 AI hỗ trợ gửi lệnh diễn tập, kiểm tra HTTP/MySQL/S3, chụp minh chứng và tính chênh lệch thời gian. Sinh viên xác nhận thao tác và tự nhập mật khẩu trên Console.
