@@ -15,6 +15,7 @@
 | 17/12/2026 | Triển khai và kiểm thử | Sinh viên xác nhận triển khai và nhập mật khẩu. AI hỗ trợ xử lý SSH, cài Flask, kiểm thử, chụp ảnh và quản lý Git | Chờ xác nhận | [Đọc và ghi MySQL, S3](../week02/docs/07-ec2-flask-deployment.md) |
 | 17/12/2026 | Sao lưu liên vùng | Sinh viên duyệt tạo và copy. AI chạy CLI và xác minh Console | Chờ xác nhận | [AMI và RDS](../week02/docs/08-cross-region-copies.md) |
 | 17/12/2026 | Kiểm thử S3 | AI cấu hình CRR, so sánh SHA-256 và chép riêng tệp cũ theo xác nhận của sinh viên | Chờ xác nhận | [S3 CRR](../week02/docs/10-s3-replication.md) |
+| 17/12/2026 | AWS Backup | AI xử lý timeout qua Systems Manager, gửi job và kiểm tra kết quả theo xác nhận của sinh viên | Chờ xác nhận | [AWS Backup](../week02/docs/11-aws-backup.md) |
 | | | **Tổng giờ đã xác nhận** | **Chưa xác nhận** | Mục tiêu tối thiểu 8 giờ/tuần |
 
 Không ghi khống thời lượng. Sinh viên bổ sung giờ làm thực tế theo từng ngày trước khi nộp; thời gian hỗ trợ tự động không tự động tính là thời gian làm việc của sinh viên.

@@ -62,5 +62,12 @@ Ngày thực hành theo nhật ký là 16/12/2026. Ảnh 01–23 do sinh viên c
 | 54 | [SHA-256 bản sao](images/54-sha256-west.png) | us-west-2 |
 | 55 | [Chép thủ công một tệp 69 B](images/55-copy-result.png) | us-east-1 |
 | 56 | [Hai tệp trong dr/ ở Oregon](images/56-s3-west-files.png) | us-west-2 |
+| 57 | [Timeout khi đọc Backup plans](images/57-plans-timeout.png) | us-east-1 |
+| 58 | [Timeout khi đọc Vaults Oregon](images/58-vault-west-timeout.png) | us-west-2 |
+| 59 | [Timeout khi chọn vault cho EC2](images/59-ondemand-timeout.png) | us-east-1 |
+| 60 | [Timeout khi tạo vault trên Console](images/60-vault-timeout.png) | us-east-1 |
+| 61 | [Kiểm tra bằng CLI qua Systems Manager](images/61-cli-backup.png) | us-east-1 |
+| 62 | [Vault Primary và Job ID EC2](images/62-jobs-start.png) | us-east-1 |
+| 63 | [EC2 hoàn tất hai vùng, RDS ở CREATED](images/63-ec2-job-copy.png) | us-east-1 |
 
 Xem [giới hạn về thời gian, Account ID và Region](Image_Index.md) và [báo cáo](../../docs/Week02_Report.md).

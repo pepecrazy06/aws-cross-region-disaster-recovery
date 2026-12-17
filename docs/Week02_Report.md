@@ -21,7 +21,7 @@ EC2 Primary đã chạy khi mở phiên. AI hỗ trợ kiểm tra mạng, cập 
 | EC2 và Flask, kiểm thử EC2–RDS–S3 | [Đã kiểm thử trên AWS](../week02/docs/07-ec2-flask-deployment.md), 1 bản ghi, 1 tệp và SHA-256 khớp |
 | AMI Copy và RDS Snapshot Copy | Đợt 4 ngày 17/12, [cả hai bản sao Available ở Oregon](../week02/docs/08-cross-region-copies.md). AI hỗ trợ AWS CLI và chụp Console |
 | S3 CRR | [COMPLETED và REPLICA, SHA-256 khớp](../week02/docs/10-s3-replication.md). Đã chép thủ công tệp cũ |
-| AWS Backup | Chưa thực hiện; kiểm tra quyền Lab |
+| AWS Backup | [EC2 COMPLETED ở cả hai vùng](../week02/docs/11-aws-backup.md), RDS đang chờ |
 | Failover sơ bộ, đo RTO/RPO | Chưa thực hiện; bổ sung tuần 2 theo phản hồi GVHD ngày 11/12 |
 | CloudWatch, CloudFormation, Route 53 | Theo kế hoạch tuần 3 |
 | Kiểm tra chi phí cuối phiên và cleanup | Chưa xác nhận |
