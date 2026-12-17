@@ -54,5 +54,13 @@ Ngày thực hành theo nhật ký là 16/12/2026. Ảnh 01–23 do sinh viên c
 | 46 | [AMI Primary](images/46-ami-primary-ready.png) | us-east-1 |
 | 47 | [AMI Recovery và Source AMI ID](images/47-ami-recovery.png) | us-west-2 |
 | 48 | [Snapshot Recovery và vùng nguồn](images/48-rds-recovery-snapshot.png) | us-west-2 |
+| 49 | [Quy tắc CRR Enabled, LabRole](images/49-s3-crr-enabled.png) | us-east-1 |
+| 50 | [Upload thành công 56 B](images/50-s3-upload-success.png) | us-east-1 |
+| 51 | [COMPLETED ở nguồn](images/51-s3-source.png) | us-east-1 |
+| 52 | [REPLICA ở đích](images/52-s3-west.png) | us-west-2 |
+| 53 | [SHA-256 nguồn](images/53-sha256-source.png) | us-east-1 |
+| 54 | [SHA-256 bản sao](images/54-sha256-west.png) | us-west-2 |
+| 55 | [Chép thủ công một tệp 69 B](images/55-copy-result.png) | us-east-1 |
+| 56 | [Hai tệp trong dr/ ở Oregon](images/56-s3-west-files.png) | us-west-2 |
 
 Xem [giới hạn về thời gian, Account ID và Region](Image_Index.md) và [báo cáo](../../docs/Week02_Report.md).
