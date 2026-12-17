@@ -17,3 +17,7 @@ Các ảnh 01–31 không hiện đồng hồ chụp. Ngày tạo ở ảnh 20�
 | 31 | RDS Creating | Chưa chứng minh kết nối MySQL |
 | 32, 35 | Sự kiện RDS ngày 16/12/2026, UTC+7 | Giờ sự kiện khác giờ chụp và không phải RTO |
 | 33–34, 36–37 | Cấu hình và trạng thái | Không hiện đồng hồ chụp. 36 hiển thị ngày hết hạn chứng chỉ |
+| 38–40 | Biểu mẫu, chi phí và ngân sách | Không có giờ chụp. 40 không có Region hoặc Account ID, Vocareum từng báo lỗi truy xuất chi phí |
+| 41 | Instance, LabRole, subnet và thời gian launch | Giờ launch khác giờ chụp |
+| 42–43 | Thay đổi SSH /32, đã che IP | Không có giờ chụp, không chứng minh đăng nhập |
+| 44 | Trang Flask thực tế qua SSH tunnel | UTC do ứng dụng ghi khi phục vụ yêu cầu, Account ID từ STS. Đây là ảnh ứng dụng bổ sung cho Console |

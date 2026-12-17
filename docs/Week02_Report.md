@@ -1,8 +1,8 @@
-# Báo cáo tiến độ tuần 02 — Đợt 1 và 2
+# Báo cáo tiến độ tuần 02 — Đợt 1–3
 
 **Sinh viên:** Thái Nhựt Huy — 24110227  
 **GVHD:** Huỳnh Xuân Phụng  
-**Ngày cập nhật:** 16/12/2026  
+**Ngày cập nhật:** 17/12/2026
 **Trạng thái:** Đang thực hiện, chưa phải báo cáo tuần 2 cuối cùng.
 
 ## Kết quả thực hiện
@@ -10,11 +10,15 @@
 
 Resource Explorer bị từ chối quyền Search; chuyển sang rà soát thủ công. Không thay đổi IAM. Chi phí Console đầu phiên $0.00; chưa xác nhận chi phí cuối phiên.
 
-## Công việc còn lại
+## Đợt 3 ngày 17/12/2026
+
+EC2 Primary đã chạy khi mở phiên. AI hỗ trợ kiểm tra mạng, cập nhật IP SSH, triển khai ứng dụng và kiểm thử theo xác nhận của sinh viên. Sinh viên nhập mật khẩu riêng. Console hiển thị chi phí tháng 0,06 USD và dự báo 0,07 USD. Vocareum hiển thị 0,1/50 USD sau cảnh báo lỗi truy xuất. Các số liệu này chưa phải chi phí cuối kỳ.
+
+## Trạng thái triển khai
 | Hạng mục | Trạng thái |
 |---|---|
 | RDS MySQL Primary | Đã tạo [dr-primary-db](../week02/docs/06-rds-deployment.md) tại us-east-1b |
-| EC2 và Flask, kiểm thử EC2–RDS–S3 | Ba test Flask cục bộ đạt với mock. Chưa xác nhận kết nối thật |
+| EC2 và Flask, kiểm thử EC2–RDS–S3 | [Đã kiểm thử trên AWS](../week02/docs/07-ec2-flask-deployment.md), 1 bản ghi, 1 tệp và SHA-256 khớp |
 | AMI Copy, RDS Snapshot Copy, S3 CRR | Chưa thực hiện |
 | AWS Backup | Chưa thực hiện; kiểm tra quyền Lab |
 | Failover sơ bộ, đo RTO/RPO | Chưa thực hiện; bổ sung tuần 2 theo phản hồi GVHD ngày 11/12 |

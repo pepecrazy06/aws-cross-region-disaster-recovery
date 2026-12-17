@@ -43,5 +43,12 @@ Ngày thực hành theo nhật ký là 16/12/2026. Ảnh 01–23 do sinh viên c
 | 35 | [RDS Available và sự kiện backup hoàn tất lúc 23:16 UTC+7](images/35-rds-available-full.png) | us-east-1 |
 | 36 | [RDS private, cổng 3306, DB SG Active](images/36-rds-network-active.png) | us-east-1 |
 | 37 | [EC2 Dashboard trước khi launch](images/37-ec2-dashboard-before.png) | us-east-1 |
+| 38 | [Biểu mẫu EC2 ngày 16/12, chưa chứng minh đã launch](images/38-ec2-network-form.png) | us-east-1 |
+| 39 | [Cost and usage 17/12](images/39-cost-17.png) | us-east-1 |
+| 40 | [Ngân sách Vocareum hiển thị 0,1/50 USD](images/40-lab-budget.png) | Learner Lab |
+| 41 | [EC2 Running, launch time 11:01:59 GMT+7](images/41-ec2-summary.png) | us-east-1 |
+| 42 | [SSH, lần cập nhật đầu chưa kết nối được](images/42-web-sg-update.png) | us-east-1 |
+| 43 | [SSH sau khi xác minh nguồn /32](images/43-web-sg-current.png) | us-east-1 |
+| 44 | [Flask đọc bản ghi MySQL và tệp S3, 04:26:02 UTC](images/44-flask-primary.jpg) | us-east-1 |
 
 Xem [giới hạn về thời gian, Account ID và Region](Image_Index.md) và [báo cáo](../../docs/Week02_Report.md).
