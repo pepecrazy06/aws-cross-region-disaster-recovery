@@ -183,7 +183,7 @@ Sinh viên triển khai mạng Recovery, xác nhận cấu hình AWS và tham gi
 
 ### 11. Công việc theo kế hoạch sau Tuần 2
 
-Các hạng mục tích hợp, CloudWatch, CloudFormation và Route 53 hoặc mô phỏng thuộc Tuần 3. Diễn tập tổng thể, tối ưu chi phí, dọn dẹp cuối dự án và video demo thuộc Tuần 4. Hồ sơ hiện tại chốt kết quả kỹ thuật của Tuần 2.
+Các hạng mục tích hợp, CloudWatch, CloudFormation và Route 53 hoặc mô phỏng thuộc Tuần 3. Xem [kế hoạch Tuần 3](../week02/docs/13-week03-plan.md) để biết thứ tự và tiêu chí kiểm thử. Diễn tập tổng thể, tối ưu chi phí, dọn dẹp cuối dự án và video demo thuộc Tuần 4. Hồ sơ hiện tại chốt kết quả kỹ thuật của Tuần 2.
 
 ### 12. Hồ sơ kỹ thuật bổ sung
 

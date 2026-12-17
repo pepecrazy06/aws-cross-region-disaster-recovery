@@ -27,6 +27,7 @@
 | [S3 CRR](docs/10-s3-replication.md) | SHA-256 và xử lý tệp cũ, ảnh 49–56 |
 | [AWS Backup](docs/11-aws-backup.md) | Job ID, recovery point ở hai vùng và lỗi Console, ảnh 57–63, 69–70, 72 |
 | [Diễn tập sơ bộ](docs/12-failover.md) | T0/T1, đối chiếu MySQL và SHA-256, ảnh 64–69 |
+| [Kế hoạch Tuần 3](docs/13-week03-plan.md) | Thứ tự, tiêu chí kiểm thử và điều kiện chuyển tiếp |
 | [Mã Flask](app/app.py) · [Kiểm thử](app/test_app.py) | [Hướng dẫn chạy](app/README.md) và [giao diện](app/templates/index.html) |
 | [Cài đặt](scripts/install.sh) · [Khởi tạo](scripts/bootstrap.py) | [SQL](scripts/init-db.sql) và [kiểm thử HTTP](scripts/smoke-test.sh) |
 | [Báo cáo Tuần 2](../docs/Week02_Report.md) | Kiến trúc, triển khai, kết quả đo và đối chiếu yêu cầu GVHD |
