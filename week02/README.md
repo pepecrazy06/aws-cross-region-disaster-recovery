@@ -21,6 +21,14 @@
 | [Security Groups](docs/03-security-groups.md) | Kiểm soát truy cập |
 | [DB Subnet Groups](docs/04-db-subnet-groups.md) | Mạng cơ sở dữ liệu |
 | [Giới hạn Lab](docs/05-lab-limitations.md) | IAM, chi phí, giới hạn minh chứng |
+| [RDS Primary](docs/06-rds-deployment.md) | Cấu hình MySQL và minh chứng |
+| [EC2 và Flask](docs/07-ec2-flask-deployment.md) | Kiểm thử ứng dụng với MySQL và S3 |
+| [AMI và snapshot RDS](docs/08-cross-region-copies.md) | Bốn bản nguồn và đích, ảnh 45–48 |
+| [S3 CRR](docs/10-s3-replication.md) | SHA-256 và xử lý tệp cũ, ảnh 49–56 |
+| [AWS Backup](docs/11-aws-backup.md) | Job ID, recovery point và lỗi Console, ảnh 57–63 |
+| [Diễn tập sơ bộ](docs/12-failover.md) | Kiểm tra Primary, ảnh 64 và cách đo RTO/RPO |
+| [Mã Flask](app/app.py) · [Kiểm thử](app/test_app.py) | [Hướng dẫn chạy](app/README.md) và [giao diện](app/templates/index.html) |
+| [Cài đặt](scripts/install.sh) · [Khởi tạo](scripts/bootstrap.py) | [SQL](scripts/init-db.sql) và [kiểm thử HTTP](scripts/smoke-test.sh) |
 | [Báo cáo tiến độ](../docs/Week02_Report.md) | Kết quả và công việc còn lại |
 | [Worklog](../docs/Week02_Worklog.md) | Thời lượng chờ sinh viên xác nhận |
 | [Danh mục minh chứng](../evidence/week02/README.md) | Ảnh Console và giới hạn đối chiếu thời gian |
