@@ -34,8 +34,12 @@ Thiết kế và kiểm thử chiến lược sao lưu và khôi phục (Backup 
 ## Tiến độ tuần 03 (21/12/2026)
 
 - Rà soát tài nguyên, bản sao và bảo mật hai Region, đọc metric mặc định của EC2 và RDS Primary từ CloudWatch.
-- Hai EC2 đã Stopped. Đã gửi yêu cầu dừng tạm hai RDS và sinh viên xác nhận End Lab.
-- [Hồ sơ Tuần 3](week03/README.md) · [Worklog](docs/Week03_Worklog.md) · [15 ảnh minh chứng](evidence/week03/README.md) · [Kế hoạch ba buổi](week02/docs/13-week03-plan.md).
+- Kiểm thử tích hợp Flask, MySQL và S3 hai vùng. Triển khai CloudWatch AppReady, log và alarm; xác minh chu trình OK → ALARM → OK.
+- Tạo/copy hai snapshot RDS mới, ghi marker mỗi khoảng 5 phút. Dựng môi trường Recovery mới tại Oregon bằng CloudFormation, stack CREATE_COMPLETE và kiểm thử ứng dụng thành công. Mô phỏng chuyển đầu truy cập qua SSM và quay về Primary.
+- **RPO MySQL đo lại 5 phút 54,043 giây, đạt mục tiêu 30 phút, giảm khoảng 95,04% so với Tuần 2.**
+- Xác minh cả 3 EC2 Stopped, 3 RDS Stopped temporarily; sinh viên xác nhận End Lab. Giữ bản sao và stack phục vụ Tuần 4. Ngân sách Learner Lab quan sát cuối phiên 4/50 USD.
+- Worklog ghi 2,0 giờ thực tế đã xác nhận. Còn 6,0 giờ dự kiến phân bổ qua ba buổi tự nghiên cứu, rà soát và chuẩn bị vấn đáp.
+- [Hồ sơ Tuần 3](week03/README.md) · [Báo cáo Tuần 3](docs/Week03_Report.md) · [Worklog](docs/Week03_Worklog.md) · [76 ảnh minh chứng](evidence/week03/README.md) · [Kế hoạch Tuần 4](week03/docs/07-week04-plan.md).
 
 ## Kế hoạch bốn tuần
 1. Nghiên cứu, thiết kế kiến trúc, thiết lập nền tảng, gắn thẻ.
@@ -53,6 +57,6 @@ Thiết kế và kiểm thử chiến lược sao lưu và khôi phục (Backup 
 - [Danh mục minh chứng](evidence/week01/README.md)
 
 ## Khai báo sử dụng AI
-AI hỗ trợ nghiên cứu, thiết kế, hướng dẫn cấu hình, soạn tài liệu và cập nhật Git. Tuần 2, AI hỗ trợ thao tác Console, triển khai và kiểm thử trên EC2 theo xác nhận của sinh viên. Sinh viên giữ thông tin xác thực, kiểm chứng và giải thích kết quả.
+AI hỗ trợ nghiên cứu, thiết kế, hướng dẫn cấu hình, soạn tài liệu và cập nhật Git. Tuần 2 và 3, AI hỗ trợ thao tác AWS, tạo script/template, kiểm thử theo yêu cầu của sinh viên và tổng hợp minh chứng. Sinh viên giữ thông tin xác thực, xác nhận phạm vi, kiểm chứng và giải thích kết quả.
 
 Ảnh minh chứng tuần 1 được lưu trong [evidence/week01/images](evidence/week01/images). Kho công khai; không đưa khóa riêng, thông tin xác thực hoặc dữ liệu phiên CloudTrail thô lên Git.

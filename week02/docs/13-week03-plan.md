@@ -60,3 +60,9 @@ Mỗi buổi lưu ảnh thực tế vào `evidence/week03/` theo danh mục ản
 ## Ranh giới
 
 Tuần 3 kiểm thử tích hợp, mẫu hạ tầng, tín hiệu giám sát, chuyển hướng và mục tiêu RPO MySQL. Tuần 4 diễn tập đầu cuối, đánh giá lại RTO/RPO toàn hệ thống, tối ưu chi phí, dọn dẹp cuối dự án và hoàn thiện video demo.
+
+## Điều chỉnh lịch sau buổi thực hành ngày 21/12/2026
+
+Sinh viên đã thực hiện gộp các hạng mục kỹ thuật trong ngày 21/12, thay vì trải đều theo lịch triển khai dự kiến ở trên. Kết quả ghi theo các mốc thực tế trong [báo cáo Tuần 3](../../docs/Week03_Report.md). Worklog đã xác nhận 2,0 giờ, còn 6,0 giờ để đáp ứng yêu cầu tối thiểu 8 giờ/tuần.
+
+Ba buổi tự nghiên cứu, rà soát mã nguồn, kiểm chứng minh chứng và chuẩn bị vấn đáp được dự kiến vào ngày 22, 23, 24/12, mỗi buổi 2,0 giờ. Lịch có thể điều chỉnh theo hạn nộp. [Bảng phân bổ công việc bổ sung](../../docs/Week03_Worklog.md#kế-hoạch-bổ-sung-thời-lượng). Thời lượng và commit được cập nhật theo thời điểm thực hiện, với số giờ thực tế do sinh viên xác nhận.
