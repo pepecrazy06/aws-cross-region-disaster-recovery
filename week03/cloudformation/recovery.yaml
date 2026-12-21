@@ -1,0 +1,231 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: Isolated DR recovery test in us-west-2 from existing AMI and RDS snapshot
+
+Parameters:
+  RecoveryAmi:
+    Type: AWS::EC2::Image::Id
+    Description: Available copied Amazon Linux 2023 AMI in Oregon
+  RecoverySnapshot:
+    Type: String
+    AllowedPattern: '[a-z][a-z0-9-]+'
+    Description: Available manual RDS snapshot identifier in Oregon
+  KeyPair:
+    Type: AWS::EC2::KeyPair::KeyName
+    Default: dr-recovery-key
+  InstanceProfile:
+    Type: String
+    Default: LabInstanceProfile
+    AllowedValues: [LabInstanceProfile]
+  Project:
+    Type: String
+    Default: DisasterRecovery
+  Owner:
+    Type: String
+    Default: ThaiNhutHuy
+  DatabaseIdentifier:
+    Type: String
+    Default: dr-recovery-week03-db
+    AllowedPattern: 'dr-recovery-week03-db[a-z0-9-]*'
+
+Resources:
+  RecoveryVpc:
+    Type: AWS::EC2::VPC
+    Properties:
+      CidrBlock: 10.30.0.0/16
+      EnableDnsSupport: true
+      EnableDnsHostnames: true
+      Tags:
+        - {Key: Name, Value: !Sub '${AWS::StackName}-vpc'}
+        - {Key: Project, Value: !Ref Project}
+        - {Key: Owner, Value: !Ref Owner}
+
+  Gateway:
+    Type: AWS::EC2::InternetGateway
+    Properties:
+      Tags:
+        - {Key: Name, Value: !Sub '${AWS::StackName}-igw'}
+        - {Key: Project, Value: !Ref Project}
+        - {Key: Owner, Value: !Ref Owner}
+
+  AttachGateway:
+    Type: AWS::EC2::VPCGatewayAttachment
+    Properties:
+      VpcId: !Ref RecoveryVpc
+      InternetGatewayId: !Ref Gateway
+
+  PublicSubnet:
+    Type: AWS::EC2::Subnet
+    Properties:
+      VpcId: !Ref RecoveryVpc
+      CidrBlock: 10.30.1.0/24
+      AvailabilityZone: !Select [0, !GetAZs '']
+      MapPublicIpOnLaunch: true
+      Tags:
+        - {Key: Name, Value: !Sub '${AWS::StackName}-public'}
+        - {Key: Project, Value: !Ref Project}
+        - {Key: Owner, Value: !Ref Owner}
+
+  DatabaseSubnetA:
+    Type: AWS::EC2::Subnet
+    Properties:
+      VpcId: !Ref RecoveryVpc
+      CidrBlock: 10.30.11.0/24
+      AvailabilityZone: !Select [0, !GetAZs '']
+      MapPublicIpOnLaunch: false
+      Tags:
+        - {Key: Name, Value: !Sub '${AWS::StackName}-db-a'}
+        - {Key: Project, Value: !Ref Project}
+        - {Key: Owner, Value: !Ref Owner}
+
+  DatabaseSubnetB:
+    Type: AWS::EC2::Subnet
+    Properties:
+      VpcId: !Ref RecoveryVpc
+      CidrBlock: 10.30.12.0/24
+      AvailabilityZone: !Select [1, !GetAZs '']
+      MapPublicIpOnLaunch: false
+      Tags:
+        - {Key: Name, Value: !Sub '${AWS::StackName}-db-b'}
+        - {Key: Project, Value: !Ref Project}
+        - {Key: Owner, Value: !Ref Owner}
+
+  PublicRoutes:
+    Type: AWS::EC2::RouteTable
+    Properties:
+      VpcId: !Ref RecoveryVpc
+      Tags:
+        - {Key: Name, Value: !Sub '${AWS::StackName}-public-rt'}
+        - {Key: Project, Value: !Ref Project}
+        - {Key: Owner, Value: !Ref Owner}
+
+  InternetRoute:
+    Type: AWS::EC2::Route
+    DependsOn: AttachGateway
+    Properties:
+      RouteTableId: !Ref PublicRoutes
+      DestinationCidrBlock: 0.0.0.0/0
+      GatewayId: !Ref Gateway
+
+  PublicAssociation:
+    Type: AWS::EC2::SubnetRouteTableAssociation
+    Properties:
+      RouteTableId: !Ref PublicRoutes
+      SubnetId: !Ref PublicSubnet
+
+  PrivateRoutes:
+    Type: AWS::EC2::RouteTable
+    Properties:
+      VpcId: !Ref RecoveryVpc
+      Tags:
+        - {Key: Name, Value: !Sub '${AWS::StackName}-private-rt'}
+        - {Key: Project, Value: !Ref Project}
+        - {Key: Owner, Value: !Ref Owner}
+
+  DatabaseAssociationA:
+    Type: AWS::EC2::SubnetRouteTableAssociation
+    Properties:
+      RouteTableId: !Ref PrivateRoutes
+      SubnetId: !Ref DatabaseSubnetA
+
+  DatabaseAssociationB:
+    Type: AWS::EC2::SubnetRouteTableAssociation
+    Properties:
+      RouteTableId: !Ref PrivateRoutes
+      SubnetId: !Ref DatabaseSubnetB
+
+  WebSecurityGroup:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      GroupDescription: Recovery application via outbound SSM, no inbound rules
+      VpcId: !Ref RecoveryVpc
+      Tags:
+        - {Key: Name, Value: !Sub '${AWS::StackName}-web-sg'}
+        - {Key: Project, Value: !Ref Project}
+        - {Key: Owner, Value: !Ref Owner}
+
+  DatabaseSecurityGroup:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      GroupDescription: MySQL from recovery web security group only
+      VpcId: !Ref RecoveryVpc
+      SecurityGroupIngress:
+        - IpProtocol: tcp
+          FromPort: 3306
+          ToPort: 3306
+          SourceSecurityGroupId: !Ref WebSecurityGroup
+      Tags:
+        - {Key: Name, Value: !Sub '${AWS::StackName}-db-sg'}
+        - {Key: Project, Value: !Ref Project}
+        - {Key: Owner, Value: !Ref Owner}
+
+  DatabaseSubnets:
+    Type: AWS::RDS::DBSubnetGroup
+    DependsOn: [DatabaseAssociationA, DatabaseAssociationB]
+    Properties:
+      DBSubnetGroupDescription: Two private subnets in distinct Availability Zones
+      SubnetIds: [!Ref DatabaseSubnetA, !Ref DatabaseSubnetB]
+      Tags:
+        - {Key: Project, Value: !Ref Project}
+        - {Key: Owner, Value: !Ref Owner}
+
+  RecoveryWeb:
+    Type: AWS::EC2::Instance
+    DependsOn: [InternetRoute, PublicAssociation]
+    Properties:
+      ImageId: !Ref RecoveryAmi
+      InstanceType: t3.micro
+      KeyName: !Ref KeyPair
+      IamInstanceProfile: !Ref InstanceProfile
+      MetadataOptions:
+        HttpEndpoint: enabled
+        HttpTokens: required
+      NetworkInterfaces:
+        - DeviceIndex: '0'
+          SubnetId: !Ref PublicSubnet
+          GroupSet: [!Ref WebSecurityGroup]
+          AssociatePublicIpAddress: true
+          DeleteOnTermination: true
+      BlockDeviceMappings:
+        - DeviceName: /dev/xvda
+          Ebs:
+            VolumeType: gp3
+            VolumeSize: 8
+            Encrypted: true
+            DeleteOnTermination: true
+      PropagateTagsToVolumeOnCreation: true
+      Tags:
+        - {Key: Name, Value: !Sub '${AWS::StackName}-web'}
+        - {Key: Project, Value: !Ref Project}
+        - {Key: Owner, Value: !Ref Owner}
+        - {Key: Role, Value: Recovery}
+
+  RecoveryDatabase:
+    Type: AWS::RDS::DBInstance
+    DeletionPolicy: Delete
+    UpdateReplacePolicy: Delete
+    Properties:
+      DBInstanceIdentifier: !Ref DatabaseIdentifier
+      DBSnapshotIdentifier: !Ref RecoverySnapshot
+      DBInstanceClass: db.t3.micro
+      DBSubnetGroupName: !Ref DatabaseSubnets
+      VPCSecurityGroups: [!Ref DatabaseSecurityGroup]
+      PubliclyAccessible: false
+      MultiAZ: false
+      StorageType: gp3
+      BackupRetentionPeriod: 0
+      CopyTagsToSnapshot: true
+      Tags:
+        - {Key: Name, Value: !Ref DatabaseIdentifier}
+        - {Key: Project, Value: !Ref Project}
+        - {Key: Owner, Value: !Ref Owner}
+        - {Key: Role, Value: Recovery}
+
+Outputs:
+  VpcId:
+    Value: !Ref RecoveryVpc
+  WebInstanceId:
+    Value: !Ref RecoveryWeb
+  DatabaseEndpoint:
+    Value: !GetAtt RecoveryDatabase.Endpoint.Address
+  DatabaseIdentifier:
+    Value: !Ref RecoveryDatabase
