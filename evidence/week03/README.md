@@ -1,6 +1,6 @@
 # Minh chứng Tuần 03
 
-Ngày thực hành 21/12/2026 theo UTC+7. Phiên đầu có mốc CLI ngày 20/12/2026 UTC; phiên chiều tối có mốc CLI ngày 21/12/2026 UTC. Cột Region chỉ phạm vi tài nguyên/lệnh được kiểm tra. Ảnh được che thông tin phiên đăng nhập, principal cá nhân và thông tin mạng công cộng không cần thiết; bản gốc lưu riêng.
+Các ảnh CLI ghi ngày 20/12/2026 UTC ở lần rà soát đầu và 21/12/2026 UTC ở lần kiểm thử tiếp theo. Cả hai đều thuộc ngày 21/12/2026 theo giờ Việt Nam (UTC+7). Cột Region chỉ phạm vi tài nguyên/lệnh được kiểm tra. Ảnh được che thông tin phiên đăng nhập, principal cá nhân và thông tin mạng công cộng không cần thiết; bản gốc lưu riêng.
 
 ## Danh mục và đối chiếu 76 ảnh
 
@@ -21,7 +21,7 @@ Ngày thực hành 21/12/2026 theo UTC+7. Phiên đầu có mốc CLI ngày 20/1
 | 13 | [Gửi yêu cầu dừng tạm RDS Recovery](images/13-rds-recovery-stopping.png) | us-west-2 | Có | Không hiện giờ chụp |
 | 14 | [EC2 Primary đã Stopped](images/14-ec2-primary-stopped.png) | us-east-1 | Có | Không hiện giờ chụp |
 | 15 | [EC2 Recovery đã Stopped](images/15-ec2-recovery-stopped.png) | us-west-2 | Có | Không hiện giờ chụp |
-| 16 | [Ngân sách khi mở lại Lab chiều tối](images/16-evening-lab-budget.png) | Learner Lab | Không hiện | Không hiện (chỉ có bộ đếm Lab) |
+| 16 | [Ngân sách khi mở lại Lab](images/16-evening-lab-budget.png) | Learner Lab | Không hiện | Không hiện (chỉ có bộ đếm Lab) |
 | 17 | [EC2 Primary tự khởi động lại](images/17-primary-ec2-running.png) | us-east-1 | Có | Không hiện giờ chụp |
 | 18 | [RDS Primary vẫn dừng tạm thời](images/18-primary-rds-stopped.png) | us-east-1 | Có | Không hiện giờ chụp |
 | 19 | [RDS Recovery vẫn dừng tạm thời](images/19-recovery-rds-stopped.png) | us-west-2 | Có | Không hiện giờ chụp |

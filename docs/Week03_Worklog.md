@@ -4,23 +4,23 @@
 |---|---|
 | Sinh viên | Thái Nhựt Huy — 24110227 |
 | Nhóm và vai trò | Monitoring & Operations. Tích hợp, giám sát, kiểm thử và ghi nhận kết quả |
-| Thời gian đã thực hiện | 21/12/2026 |
+| Thời gian đã thực hiện | 20–21/12/2026 (UTC) |
 
-Ngày 21/12, em làm 0,5 giờ ở buổi đầu và 1,5 giờ ở buổi chiều tối. Ba dòng chiều tối là thời lượng ước tính theo nhóm việc trong cùng một phiên, gồm cả thời gian tự nghiên cứu và kiểm tra.
+Ngày trong bảng theo giờ UTC trên ảnh AWS. [Ảnh 04](../evidence/week03/images/04-inventory-east.png) ghi 17:34 ngày 20/12, tương ứng 00:34 ngày 21/12 tại Việt Nam. Thời lượng từng nhóm việc được ước tính trong tổng số giờ đã xác nhận.
 
-| Thời điểm | Nội dung công việc | Thời lượng (giờ) | Kết quả |
+| Ngày (UTC) | Nội dung công việc | Thời lượng (giờ) | Kết quả |
 |---|---|---:|---|
-| 21/12/2026 (buổi đầu) | Rà soát hạ tầng, bản sao lưu, bảo mật, CloudWatch và ngân sách ở hai vùng. Dừng tài nguyên và kết thúc phiên Lab | 0,5 | [Biên bản rà soát](../week03/docs/01-initial-review.md) và [ảnh 01–15](../evidence/week03/README.md) |
-| 21/12/2026 (chiều tối) | Kiểm thử Flask với MySQL và S3 ở Primary. Cấu hình và thử cảnh báo CloudWatch khi dừng rồi bật lại Flask | 0,5 | [Kiểm thử tích hợp thành công, alarm chuyển OK → ALARM → OK](../week03/docs/02-integration-cloudwatch.md) |
-| 21/12/2026 (chiều tối) | Ghi marker MySQL, tạo và sao chép snapshot. Kiểm tra mẫu CloudFormation và dựng Recovery tại Oregon | 0,5 | [Stack tạo thành công 17 tài nguyên, EC2 và RDS hoạt động](../week03/docs/03-cloudformation.md) |
-| 21/12/2026 (chiều tối) | Kiểm thử Recovery, đối chiếu marker, đo RPO và mô phỏng chuyển vùng qua SSM. Kiểm tra ngân sách và dừng tài nguyên trước khi End Lab | 0,5 | [RPO MySQL 5 phút 54,043 giây](../week03/docs/04-rpo-mysql.md), [chuyển về Primary thành công](../week03/docs/05-route53-simulation.md), [đã dừng 3 EC2 và 3 RDS](../week03/docs/06-cost-and-cleanup.md) |
+| 20/12/2026 | Rà soát hạ tầng, bản sao lưu, bảo mật, CloudWatch và ngân sách ở hai vùng. Dừng tài nguyên và kết thúc phiên Lab | 0,5 | [Biên bản rà soát](../week03/docs/01-initial-review.md) và [ảnh 01–15](../evidence/week03/README.md) |
+| 21/12/2026 | Kiểm thử Flask với MySQL và S3 ở Primary. Cấu hình và thử cảnh báo CloudWatch khi dừng rồi bật lại Flask | 0,5 | [Kiểm thử tích hợp thành công, alarm chuyển OK → ALARM → OK](../week03/docs/02-integration-cloudwatch.md) |
+| 21/12/2026 | Ghi marker MySQL, tạo và sao chép snapshot. Kiểm tra mẫu CloudFormation và dựng Recovery tại Oregon | 0,5 | [Stack tạo thành công 17 tài nguyên, EC2 và RDS hoạt động](../week03/docs/03-cloudformation.md) |
+| 21/12/2026 | Kiểm thử Recovery, đối chiếu marker, đo RPO và mô phỏng chuyển vùng qua SSM. Kiểm tra ngân sách và dừng tài nguyên trước khi End Lab | 0,5 | [RPO MySQL 5 phút 54,043 giây](../week03/docs/04-rpo-mysql.md), [chuyển về Primary thành công](../week03/docs/05-route53-simulation.md), [đã dừng 3 EC2 và 3 RDS](../week03/docs/06-cost-and-cleanup.md) |
 | | **Tổng cộng đã xác nhận** | **2,0** | **[76 ảnh minh chứng](../evidence/week03/README.md)** |
 
-So với yêu cầu tối thiểu 8,0 giờ/tuần, em **còn thiếu 6,0 giờ**.
+Tổng thời gian đã thực hiện là **2,0/8,0 giờ**, gồm 0,5 giờ ngày 20/12 và 1,5 giờ ngày 21/12 theo UTC. Em **còn thiếu 6,0 giờ**.
 
 ## Kế hoạch bổ sung thời lượng
 
-Em dự kiến dành 2,0 giờ mỗi ngày từ 22 đến 24/12. Các phần việc có thể thực hiện riêng từng đợt trên mã nguồn và minh chứng đã lưu, không cần mở lại Lab.
+Em dự kiến dành 2,0 giờ mỗi ngày cho ba buổi tự học, chia thành các đợt 30–45 phút. Nếu thực hiện đủ kế hoạch, tổng thời lượng sẽ đạt 4,0 giờ sau ngày 22/12, 6,0 giờ sau ngày 23/12 và **8,0 giờ sau ngày 24/12**. Các công việc dưới đây dùng mã nguồn và minh chứng đã lưu, không cần mở lại Lab.
 
 | Ngày dự kiến | Nội dung cần thực hiện | Giờ dự kiến | Kết quả cần ghi nhận |
 |---|---|---:|---|

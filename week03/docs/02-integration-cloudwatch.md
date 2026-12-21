@@ -1,6 +1,6 @@
 # 02 — Tích hợp và giám sát Flask bằng CloudWatch
 
-Ngày 21/12/2026, phiên chiều tối (UTC+7). Bám theo hạng mục 2 và 3 trong [kế hoạch Tuần 3](../../week02/docs/13-week03-plan.md).
+Ngày 21/12/2026. Các mốc kiểm thử dùng giờ UTC. Bám theo hạng mục 2 và 3 trong [kế hoạch Tuần 3](../../week02/docs/13-week03-plan.md).
 
 ## 1. Kiểm tra sau khi mở lại Lab
 

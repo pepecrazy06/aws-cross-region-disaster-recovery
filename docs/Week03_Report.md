@@ -8,9 +8,9 @@
 | GVHD | Huỳnh Xuân Phụng |
 | Nhóm | Monitoring & Operations |
 | Môn học | Điện toán đám mây – HK1 2026–2027, đợt 2 |
-| Thời gian thực hành | 21/12/2026 |
+| Thời gian thực hành | 20–21/12/2026 theo UTC trên ảnh AWS (21/12/2026 theo giờ Việt Nam) |
 | Ngày cập nhật tài liệu | 21/12/2026 |
-| Thời lượng thực tế | 2,0 giờ đã xác nhận (0,5 giờ buổi đầu và 1,5 giờ phiên chiều tối) |
+| Thời lượng thực tế | 2,0 giờ đã xác nhận (20/12 UTC làm 0,5 giờ và 21/12 UTC làm 1,5 giờ) |
 | Trạng thái | Hoàn thành các hạng mục kỹ thuật Tuần 3, còn 6,0 giờ cần thực hiện bổ sung theo yêu cầu môn học |
 
 ### 1. Mục tiêu Tuần 3
@@ -153,8 +153,8 @@ Tổng cộng 76 ảnh minh chứng thực tế có danh mục. Giờ UTC, Accou
 
 | Mốc quan sát Learner Lab | Ngân sách đã sử dụng |
 |---|---:|
-| Đầu phiên ngày 21/12 | 3,2/50 USD |
-| Mở lại Lab phiên chiều tối | 3,9/50 USD |
+| Kiểm tra đầu tiên (20/12 UTC) | 3,2/50 USD |
+| Mở lại Lab (21/12 UTC) | 3,9/50 USD |
 | Kiểm tra cuối phiên | **4/50 USD** |
 
 Đã dừng tiến trình lấy mẫu CloudWatch, xác minh cả ba EC2 Stopped và ba RDS Stopped temporarily. Sinh viên xác nhận đã bấm End Lab sau khi kiểm tra trạng thái trên Console. Giữ AMI, S3, các snapshot thủ công và stack để phục vụ kiểm thử Tuần 4. Con số 4/50 USD là số liệu quan sát trên Learner Lab khi kiểm tra, có thể cập nhật trễ. Chi phí cuối dự án sẽ được tổng hợp ở Tuần 4. [Kiểm kê và ngân sách](../week03/docs/06-cost-and-cleanup.md).

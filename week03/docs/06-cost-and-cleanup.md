@@ -19,7 +19,7 @@ Giữ stack `dr-recovery-week03` CREATE_COMPLETE, AMI và dữ liệu S3 phục 
 
 ## 2. Ngân sách và End Lab
 
-Learner Lab hiển thị **Used $4 of $50** khi kiểm tra cuối phiên, so với 3,9 USD ở đầu phiên chiều tối ([ảnh 74](../../evidence/week03/images/74-lab-final-budget.png)). Đây là ngân sách đã sử dụng theo giao diện tại thời điểm quan sát, có thể cập nhật trễ. Chi phí cuối dự án sẽ được tổng hợp ở Tuần 4.
+Learner Lab hiển thị **Used $4 of $50** khi kiểm tra cuối phiên, so với 3,9 USD khi mở lại Lab ([ảnh 74](../../evidence/week03/images/74-lab-final-budget.png)). Đây là ngân sách đã sử dụng theo giao diện tại thời điểm quan sát, có thể cập nhật trễ. Chi phí cuối dự án sẽ được tổng hợp ở Tuần 4.
 
 Đã xác minh đủ 3 EC2 Stopped và 3 RDS Stopped temporarily qua Console. Sau khi các trạng thái dừng đã được kiểm tra, sinh viên xác nhận đã trực tiếp bấm End Lab ngày 21/12/2026. Xác nhận End Lab được ghi theo lời sinh viên; bộ 76 ảnh chưa có ảnh giao diện sau thao tác này.
 
