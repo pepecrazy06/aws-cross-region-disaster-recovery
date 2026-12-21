@@ -31,6 +31,12 @@ Thiết kế và kiểm thử chiến lược sao lưu và khôi phục (Backup 
 - [Mã Flask và kiểm thử](week02/app/) · [Script triển khai](week02/scripts/) · [AWS Backup](week02/docs/11-aws-backup.md) · [Diễn tập và cách đo](week02/docs/12-failover.md).
 - [Hồ sơ tuần 02](week02/README.md) · [Báo cáo Tuần 2](docs/Week02_Report.md) · [Worklog](docs/Week02_Worklog.md) · [72 ảnh minh chứng](evidence/week02/README.md).
 
+## Tiến độ tuần 03 (21/12/2026)
+
+- Rà soát tài nguyên, bản sao và bảo mật hai Region, đọc metric mặc định của EC2 và RDS Primary từ CloudWatch.
+- Hai EC2 đã Stopped. Đã gửi yêu cầu dừng tạm hai RDS và sinh viên xác nhận End Lab.
+- [Hồ sơ Tuần 3](week03/README.md) · [Worklog](docs/Week03_Worklog.md) · [15 ảnh minh chứng](evidence/week03/README.md) · [Kế hoạch ba buổi](week02/docs/13-week03-plan.md).
+
 ## Kế hoạch bốn tuần
 1. Nghiên cứu, thiết kế kiến trúc, thiết lập nền tảng, gắn thẻ.
 2. Triển khai ứng dụng EC2/RDS, sao chép AMI và snapshot, S3 CRR, AWS Backup và kiểm thử từng thành phần.
