@@ -8,10 +8,10 @@
 | GVHD | Huỳnh Xuân Phụng |
 | Nhóm | Monitoring & Operations |
 | Môn học | Điện toán đám mây – HK1 2026–2027, đợt 2 |
-| Thời gian thực hành | 20–21/12/2026 theo UTC trên ảnh AWS (21/12/2026 theo giờ Việt Nam) |
-| Ngày cập nhật tài liệu | 21/12/2026 |
-| Thời lượng thực tế | 2,0 giờ đã xác nhận (20/12 UTC làm 0,5 giờ và 21/12 UTC làm 1,5 giờ) |
-| Trạng thái | Hoàn thành các hạng mục kỹ thuật Tuần 3, còn 6,0 giờ cần thực hiện bổ sung theo yêu cầu môn học |
+| Thời gian thực hành | 21–22/12/2026 theo giờ Việt Nam |
+| Ngày cập nhật tài liệu | 22/12/2026 |
+| Thời lượng thực tế | 8,0 giờ đã xác nhận (2,0 giờ ngày 21/12 và 6,0 giờ ngày 22/12) |
+| Trạng thái | Hoàn thành các hạng mục kỹ thuật và rà soát hồ sơ Tuần 3 |
 
 ### 1. Mục tiêu Tuần 3
 
@@ -145,7 +145,7 @@ Mức giảm RPO MySQL so với Tuần 2 = (7.131,417 − 354,042615) / 7.131,41
 | Route 53 hoặc mô phỏng | Mô phỏng chuyển hướng qua SSM đạt | 50, 58, 61, 66 |
 | RPO MySQL | 5 phút 54,043 giây, đạt trong lần thử | 34–47, 50, 63–64 |
 | Chi phí và dừng tài nguyên | Đã dừng sáu EC2/RDS, sinh viên xác nhận End Lab | 68–76 và xác nhận của sinh viên |
-| Worklog | 2,0/8,0 giờ thực tế, còn 6,0 giờ cần bổ sung | [Worklog](Week03_Worklog.md) |
+| Worklog | 8,0/8,0 giờ thực tế theo xác nhận của sinh viên | [Worklog](Week03_Worklog.md) |
 
 Tổng cộng 76 ảnh minh chứng thực tế có danh mục. Giờ UTC, Account ID và phạm vi Region được đối chiếu theo [danh mục minh chứng](../evidence/week03/README.md). Các ảnh giao diện thiếu giờ chụp và các lệnh liên vùng được ghi giới hạn trong danh mục.
 
@@ -164,7 +164,7 @@ Tổng cộng 76 ảnh minh chứng thực tế có danh mục. Giờ UTC, Accou
 - RPO mới đo cho một kịch bản MySQL và điểm phục hồi đã chọn. Kết quả S3 của Tuần 3 là xác minh hai tệp tải xuống có SHA-256 khớp. RTO đầu cuối sẽ được đo lại trong buổi diễn tập tổng thể Tuần 4, do Primary đã được bật lại trước khi Recovery hoàn tất trong lần thử này.
 - Phạm vi chuyển hướng là mô phỏng thủ công qua SSM. Web App lắng nghe trên loopback, Health Check và DNS failover chính thức của Route 53 là phần có thể nghiên cứu thêm.
 - Một số ảnh Console có Account ID và Region nhưng thiếu timestamp UTC. Ảnh Learner Lab thể hiện ngân sách và trạng thái phiên; ảnh 25 không có dòng Account ID. Xác nhận End Lab dựa trên thông tin của sinh viên, chưa có ảnh sau End Lab.
-- Worklog đã xác nhận 2,0 giờ. Sinh viên dự kiến thực hiện 6,0 giờ tự nghiên cứu, kiểm tra mã nguồn và chuẩn bị vấn đáp trong ba buổi bổ sung. Thời lượng sẽ cập nhật theo công việc thực tế.
+- Sinh viên xác nhận tổng thời lượng Tuần 3 là 8,0 giờ, gồm 2,0 giờ thực hành ngày 21/12 và 6,0 giờ nghiên cứu, phân tích, đối chiếu hồ sơ ngày 22/12. Kết quả nghiên cứu ngày 22/12 được trình bày trong worklog, còn các kết quả AWS được dẫn tới ảnh và biên bản thực hành.
 
 ### 10. Khai báo sử dụng AI
 
@@ -172,7 +172,7 @@ AI hỗ trợ soạn và kiểm tra script/template, thao tác AWS theo yêu c�
 
 ### 11. Kết luận và công việc tiếp theo
 
-Các hạng mục kỹ thuật Tuần 3 đã được kiểm thử thực tế. CloudWatch ghi chu trình OK → ALARM → OK, mẫu CloudFormation tạo thành công môi trường Recovery, RPO MySQL đạt 5 phút 54,043 giây, giảm khoảng 95,04% so với Tuần 2. Tiếp tục hoàn thành [ba buổi nghiên cứu và kiểm chứng bổ sung](Week03_Worklog.md#kế-hoạch-bổ-sung-thời-lượng), cập nhật worklog và Git theo ngày thực hiện. Tuần 4 tập trung diễn tập tổng thể, đánh giá RTO/RPO, chi phí, cleanup, báo cáo và video demo. [Kế hoạch Tuần 4](../week03/docs/07-week04-plan.md).
+Các hạng mục kỹ thuật Tuần 3 đã được kiểm thử thực tế. CloudWatch ghi chu trình OK → ALARM → OK, mẫu CloudFormation tạo thành công môi trường Recovery, RPO MySQL đạt 5 phút 54,043 giây, giảm khoảng 95,04% so với Tuần 2. Worklog ghi 8,0 giờ theo xác nhận của sinh viên. Tuần 4 tập trung diễn tập tổng thể, đánh giá RTO/RPO, chi phí, cleanup, báo cáo và video demo. [Kế hoạch Tuần 4](../week03/docs/07-week04-plan.md).
 
 ### 12. Hồ sơ kỹ thuật bổ sung
 

@@ -61,8 +61,8 @@ Mỗi buổi lưu ảnh thực tế vào `evidence/week03/` theo danh mục ản
 
 Tuần 3 kiểm thử tích hợp, mẫu hạ tầng, tín hiệu giám sát, chuyển hướng và mục tiêu RPO MySQL. Tuần 4 diễn tập đầu cuối, đánh giá lại RTO/RPO toàn hệ thống, tối ưu chi phí, dọn dẹp cuối dự án và hoàn thiện video demo.
 
-## Điều chỉnh lịch sau buổi thực hành ngày 21/12/2026
+## Cập nhật tiến độ thực tế ngày 21–22/12/2026
 
-Theo giờ UTC trên ảnh AWS, em rà soát hạ tầng ngày 20/12 và triển khai, kiểm thử ngày 21/12. Cả hai lần đều trong ngày 21/12 theo giờ Việt Nam. Kết quả ghi theo các mốc thực tế trong [báo cáo Tuần 3](../../docs/Week03_Report.md). Worklog đã xác nhận 2,0 giờ, còn 6,0 giờ để đáp ứng yêu cầu tối thiểu 8 giờ/tuần.
+Ngày trong kế hoạch này là ngày thực hành theo giờ Việt Nam. Một số ảnh CLI đầu phiên mang ngày 20/12 theo UTC, tương ứng ngày 21/12 tại Việt Nam. Ngày 22/12, sinh viên tiếp tục nghiên cứu CloudWatch, phân tích CloudFormation, đối chiếu RTO/RPO và MySQL, xem lại phương án mô phỏng Route 53, rà soát repository và hoàn thiện hồ sơ.
 
-Ba buổi tự nghiên cứu, rà soát mã nguồn, kiểm chứng minh chứng và chuẩn bị vấn đáp được dự kiến vào ngày 22, 23, 24/12, mỗi buổi 2,0 giờ. Lịch có thể điều chỉnh theo hạn nộp. [Bảng phân bổ công việc bổ sung](../../docs/Week03_Worklog.md#kế-hoạch-bổ-sung-thời-lượng). Thời lượng và commit được cập nhật theo thời điểm thực hiện, với số giờ thực tế do sinh viên xác nhận.
+Worklog ghi 2,0 giờ ngày 21/12 và 6,0 giờ ngày 22/12, tổng cộng 8,0 giờ theo xác nhận của sinh viên. Xem [nhật ký công việc](../../docs/Week03_Worklog.md) và [báo cáo Tuần 3](../../docs/Week03_Report.md). Các kết quả AWS được giữ theo ảnh và biên bản thực hành, phần nghiên cứu ngày 22/12 được khai báo trong worklog.

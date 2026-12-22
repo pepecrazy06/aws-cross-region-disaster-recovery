@@ -31,14 +31,14 @@ Thiết kế và kiểm thử chiến lược sao lưu và khôi phục (Backup 
 - [Mã Flask và kiểm thử](week02/app/) · [Script triển khai](week02/scripts/) · [AWS Backup](week02/docs/11-aws-backup.md) · [Diễn tập và cách đo](week02/docs/12-failover.md).
 - [Hồ sơ tuần 02](week02/README.md) · [Báo cáo Tuần 2](docs/Week02_Report.md) · [Worklog](docs/Week02_Worklog.md) · [72 ảnh minh chứng](evidence/week02/README.md).
 
-## Tiến độ tuần 03 (21/12/2026)
+## Tiến độ tuần 03 (21–22/12/2026)
 
 - Rà soát tài nguyên, bản sao và bảo mật hai Region, đọc metric mặc định của EC2 và RDS Primary từ CloudWatch.
 - Kiểm thử tích hợp Flask, MySQL và S3 hai vùng. Triển khai CloudWatch AppReady, log và alarm; xác minh chu trình OK → ALARM → OK.
 - Tạo/copy hai snapshot RDS mới, ghi marker mỗi khoảng 5 phút. Dựng môi trường Recovery mới tại Oregon bằng CloudFormation, stack CREATE_COMPLETE và kiểm thử ứng dụng thành công. Mô phỏng chuyển đầu truy cập qua SSM và quay về Primary.
 - **RPO MySQL đo lại 5 phút 54,043 giây, đạt mục tiêu 30 phút, giảm khoảng 95,04% so với Tuần 2.**
 - Xác minh cả 3 EC2 Stopped, 3 RDS Stopped temporarily; sinh viên xác nhận End Lab. Giữ bản sao và stack phục vụ Tuần 4. Ngân sách Learner Lab quan sát cuối phiên 4/50 USD.
-- Worklog ghi 2,0 giờ thực tế đã xác nhận. Còn 6,0 giờ dự kiến phân bổ qua ba buổi tự nghiên cứu, rà soát và chuẩn bị vấn đáp.
+- Worklog ghi 8,0 giờ theo xác nhận của sinh viên, gồm 2,0 giờ thực hành ngày 21/12 và 6,0 giờ nghiên cứu, phân tích, đối chiếu hồ sơ ngày 22/12.
 - [Hồ sơ Tuần 3](week03/README.md) · [Báo cáo Tuần 3](docs/Week03_Report.md) · [Worklog](docs/Week03_Worklog.md) · [76 ảnh minh chứng](evidence/week03/README.md) · [Kế hoạch Tuần 4](week03/docs/07-week04-plan.md).
 
 ## Kế hoạch bốn tuần
