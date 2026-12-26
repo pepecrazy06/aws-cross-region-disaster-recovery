@@ -41,6 +41,12 @@ Thiết kế và kiểm thử chiến lược sao lưu và khôi phục (Backup 
 - Worklog ghi 8,0 giờ theo xác nhận của sinh viên, gồm 2,0 giờ thực hành ngày 21/12 và 6,0 giờ nghiên cứu, phân tích, đối chiếu hồ sơ ngày 22/12.
 - [Hồ sơ Tuần 3](week03/README.md) · [Báo cáo Tuần 3](docs/Week03_Report.md) · [Worklog](docs/Week03_Worklog.md) · [76 ảnh minh chứng](evidence/week03/README.md) · [Kế hoạch Tuần 4](week03/docs/07-week04-plan.md).
 
+## Tiến độ Tuần 4 (26/12/2026)
+
+- Buổi 1 đã rà soát hạ tầng và bản sao hai vùng. Kiểm thử Primary đọc được 6 bản ghi MySQL, xác minh SHA-256 của 2 tệp S3 ở cả hai vùng và thấy CloudWatch Alarm về OK.
+- EC2 và RDS dùng trong buổi đã dừng. Learner Lab đã kết thúc, hiển thị 5,4/50 USD. Worklog hiện ghi 0,6 giờ theo xác nhận của sinh viên.
+- [Biên bản Buổi 1](week04/docs/01-preflight.md) · [Worklog Tuần 4](docs/Week04_Worklog.md) · [7 ảnh minh chứng](evidence/week04/README.md).
+
 ## Kế hoạch bốn tuần
 1. Nghiên cứu, thiết kế kiến trúc, thiết lập nền tảng, gắn thẻ.
 2. Triển khai ứng dụng EC2/RDS, sao chép AMI và snapshot, S3 CRR, AWS Backup và kiểm thử từng thành phần.
