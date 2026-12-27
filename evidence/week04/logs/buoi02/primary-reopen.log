@@ -1,0 +1,28 @@
+2026-12-27T10:23:25Z
+2026-12-27 10:18:42
+NTPSynchronized=yes
+Primary Flask activating
+curl: (7) Failed to connect to 127.0.0.1:8000 after 0 ms: Could not connect to server
+
+Dec 27 07:40:07 ip-10-10-1-99.ec2.internal systemd[1]: Started dr-w04-20261227-073350-primary-fallback.timer - /usr/bin/systemctl start dr.service.
+Dec 27 07:40:07 ip-10-10-1-99.ec2.internal gunicorn[2626]: [2026-12-27 07:40:07 +0000] [2626] [INFO] Handling signal: term
+Dec 27 07:40:07 ip-10-10-1-99.ec2.internal systemd[1]: Stopping dr.service - DR lab Flask...
+Dec 27 07:40:07 ip-10-10-1-99.ec2.internal gunicorn[2627]: [2026-12-27 07:40:07 +0000] [2627] [INFO] Worker exiting (pid: 2627)
+Dec 27 07:40:07 ip-10-10-1-99.ec2.internal gunicorn[2628]: [2026-12-27 07:40:07 +0000] [2628] [INFO] Worker exiting (pid: 2628)
+Dec 27 07:40:07 ip-10-10-1-99.ec2.internal gunicorn[2626]: [2026-12-27 07:40:07 +0000] [2626] [INFO] Shutting down: Master
+Dec 27 07:40:07 ip-10-10-1-99.ec2.internal systemd[1]: dr.service: Deactivated successfully.
+Dec 27 07:40:07 ip-10-10-1-99.ec2.internal systemd[1]: Stopped dr.service - DR lab Flask.
+Dec 27 07:40:07 ip-10-10-1-99.ec2.internal systemd[1]: dr.service: Consumed 1.710s CPU time.
+Dec 27 08:19:14 ip-10-10-1-99.ec2.internal systemd[1]: dr-w04-20261227-073350-primary-fallback.timer: Deactivated successfully.
+Dec 27 08:19:14 ip-10-10-1-99.ec2.internal systemd[1]: Stopped dr-w04-20261227-073350-primary-fallback.timer - /usr/bin/systemctl start dr.service.
+us-east-1 EC2
+i-0f968ef4505a5d3a5	running	dr-primary-web
+us-east-1 RDS
+dr-primary-db	available
+us-west-2 EC2
+i-0ef99c61d1a74e7cb	stopped	dr-recovery-web
+i-0a60d13f56adec5cd	stopped	dr-recovery-week03-web
+us-west-2 RDS
+dr-recovery-db	stopped
+dr-recovery-week03-db	stopped
+dr-recovery-week04-073350	available

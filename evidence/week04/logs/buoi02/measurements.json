@@ -1,0 +1,91 @@
+{
+  "run": "w04-20261227-073350",
+  "pre_marker": [
+    "035f9110-0f7a-4bef-b0ed-bf2212909c17",
+    "2026-12-27T07:33:59.766154+00:00",
+    "Week04-w04-20261227-073350-before-snapshot"
+  ],
+  "s3_key": "dr/5ef02098-ff58-416e-8475-0fd0e210114c.bin",
+  "s3_sha256": "4dbbd1a67a25d75fe622aa5a99c888fb5537a458b7cd9524c96af3c5b2a5644f",
+  "s3_confirmed_utc": "2026-12-27T07:33:59.763028+00:00",
+  "source_snapshot": "dr-primary-w04-20261227-073350",
+  "target_snapshot": "dr-recovery-w04-20261227-073350",
+  "recovery_db": "dr-recovery-week04-073350",
+  "source_snapshot_arn": "arn:aws:rds:us-east-1:156751526436:snapshot:dr-primary-w04-20261227-073350",
+  "source_request_utc": "2026-12-27T07:34:00.431843+00:00",
+  "source_available_observed_utc": "2026-12-27T07:36:42.931986+00:00",
+  "source_snapshot_create_utc": "2026-12-27T07:34:13.901000+00:00",
+  "post_marker": [
+    "aaae15f7-4c10-47bc-a244-7d3ea833a79c",
+    "2026-12-27T07:36:42.933959+00:00",
+    "Week04-w04-20261227-073350-after-snapshot"
+  ],
+  "target_available_observed_utc": "2026-12-27T07:38:01.494797+00:00",
+  "target_snapshot_arn": "arn:aws:rds:us-west-2:156751526436:snapshot:dr-recovery-w04-20261227-073350",
+  "s3_replication_status": "COMPLETED",
+  "s3_replica_checked_utc": "2026-12-27T07:38:01.879224+00:00",
+  "primary_markers": [
+    [
+      "035f9110-0f7a-4bef-b0ed-bf2212909c17",
+      "2026-12-27T07:33:59.766154+00:00",
+      "Week04-w04-20261227-073350-before-snapshot"
+    ],
+    [
+      "aaae15f7-4c10-47bc-a244-7d3ea833a79c",
+      "2026-12-27T07:36:42.933959+00:00",
+      "Week04-w04-20261227-073350-after-snapshot"
+    ]
+  ],
+  "primary_record_count": 8,
+  "recovery_instance": "i-0a60d13f56adec5cd",
+  "recovery_ami": "ami-0049830209a8f98b8",
+  "recovery_db_subnet_group": "dr-recovery-week03-databasesubnets-r3nntp9pqubs",
+  "safety_unit": "dr-w04-20261227-073350-primary-fallback",
+  "t0_utc": "2026-12-27T07:40:07.546966+00:00",
+  "primary_failure_observed_utc": "2026-12-27T07:40:07.866483+00:00",
+  "primary_failure": "[Errno 111] Connection refused",
+  "recovery_ec2_start_accepted_utc": "2026-12-27T07:40:08.569842+00:00",
+  "recovery_rds_restore_accepted_utc": "2026-12-27T07:40:10.539294+00:00",
+  "t1_utc": "2026-12-27T08:03:46.171178+00:00",
+  "recovery_health": {
+    "region": "us-west-2",
+    "status": "ok"
+  },
+  "recovery_ready": {
+    "mysql": "read",
+    "region": "us-west-2",
+    "s3": "list"
+  },
+  "restored_record_count_before_test_write": 7,
+  "latest_recovered_mysql_marker": [
+    "035f9110-0f7a-4bef-b0ed-bf2212909c17",
+    "2026-12-27T07:33:59.766154+00:00",
+    "Week04-w04-20261227-073350-before-snapshot"
+  ],
+  "marker_comparison": [
+    {
+      "id": "035f9110-0f7a-4bef-b0ed-bf2212909c17",
+      "utc": "2026-12-27T07:33:59.766154+00:00",
+      "note": "Week04-w04-20261227-073350-before-snapshot",
+      "restored": true
+    },
+    {
+      "id": "aaae15f7-4c10-47bc-a244-7d3ea833a79c",
+      "utc": "2026-12-27T07:36:42.933959+00:00",
+      "note": "Week04-w04-20261227-073350-after-snapshot",
+      "restored": false
+    }
+  ],
+  "recovery_test_write": [
+    "e817a8a0-5107-49b1-bfcb-bf55af0a6cea",
+    "2026-12-27T08:03:45.867961+00:00",
+    "Week04-w04-20261227-073350-recovery-write-check"
+  ],
+  "s3_recovery_sha256": "4dbbd1a67a25d75fe622aa5a99c888fb5537a458b7cd9524c96af3c5b2a5644f",
+  "rto_seconds": 1418.624212,
+  "mysql_rpo_seconds": 367.780812,
+  "s3_test_rpo_seconds": 367.783938,
+  "rto_pass": true,
+  "mysql_rpo_pass": true,
+  "s3_test_rpo_pass": true
+}

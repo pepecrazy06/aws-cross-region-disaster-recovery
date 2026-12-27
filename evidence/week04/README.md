@@ -13,3 +13,18 @@
 | 07 | [Sau End Lab](images/07-learner-lab-terminated.png) | Learner Lab | Đèn AWS đỏ, bộ đếm 00:00 và mức sử dụng hiển thị 5,4/50 USD |
 
 Mốc kỹ thuật trong đầu ra terminal theo UTC. Ngày trong worklog theo giờ Việt Nam. [Biên bản Buổi 1](../../week04/docs/01-preflight.md).
+
+## Buổi 2 ngày 27/12/2026
+
+| STT | Ảnh | Phạm vi | Kết quả thấy trên ảnh |
+|---|---|---|---|
+| 08 | [T0 và Primary mất kết nối](images/08-t0-primary-unavailable.png) | `us-east-1` | T0 lúc 07:40:07,546966 UTC. Primary từ chối kết nối. AWS tiếp nhận lệnh bật EC2 và restore RDS ở Oregon |
+| 09 | [T1 và kết quả đo](images/09-t1-recovery-pass.png) | `us-west-2` | T1 lúc 08:03:46,171178 UTC. Recovery đọc và ghi MySQL, đối chiếu SHA-256 và hiển thị RTO/RPO |
+| 10 | [Sau End Lab](images/10-buoi02-lab-terminated.png) | Learner Lab | Đèn AWS đỏ, bộ đếm 00:00 và mức sử dụng hiển thị 5,8/50 USD |
+
+Ảnh công khai đã che định danh đăng nhập trong thanh Session Manager và định danh terminal Learner Lab. Mốc thời gian và kết quả kiểm thử vẫn đọc được.
+
+- [Log Primary tại T0](logs/buoi02/incident-t0.log) và [manifest mốc UTC](logs/buoi02/primary-state.json)
+- [Log kiểm thử Recovery](logs/buoi02/recovery-terminal.log) và [JSON số đo RTO/RPO](logs/buoi02/measurements.json)
+- [Lịch sử alarm](logs/buoi02/cloudwatch-alarm.log), [lần mở lại Primary](logs/buoi02/primary-reopen.log), [kết quả Primary sẵn sàng](logs/buoi02/primary-ready.log) và [kiểm tra RDS đã dừng](logs/buoi02/rds-stop-verification.log)
+- [Biên bản Buổi 2](../../week04/docs/02-failover-drill.md)

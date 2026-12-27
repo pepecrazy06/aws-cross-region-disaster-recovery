@@ -1,0 +1,23 @@
+2026-12-27T10:26:39Z Virginia=stopping Oregon=stopping
+2026-12-27T10:26:56Z Virginia=stopping Oregon=stopping
+2026-12-27T10:27:13Z Virginia=stopping Oregon=stopping
+2026-12-27T10:27:29Z Virginia=stopping Oregon=stopping
+2026-12-27T10:27:46Z Virginia=stopping Oregon=stopping
+2026-12-27T10:28:04Z Virginia=stopping Oregon=stopping
+2026-12-27T10:28:20Z Virginia=stopping Oregon=stopping
+2026-12-27T10:28:37Z Virginia=stopping Oregon=stopping
+2026-12-27T10:28:53Z Virginia=stopping Oregon=stopping
+2026-12-27T10:29:10Z Virginia=stopping Oregon=stopping
+2026-12-27T10:29:26Z Virginia=stopped Oregon=stopped
+2026-12-27T10:29:26Z
+us-east-1 EC2
+i-0f968ef4505a5d3a5	running	dr-primary-web
+us-east-1 RDS
+dr-primary-db	stopped
+us-west-2 EC2
+i-0ef99c61d1a74e7cb	stopped	dr-recovery-web
+i-0a60d13f56adec5cd	stopped	dr-recovery-week03-web
+us-west-2 RDS
+dr-recovery-db	stopped
+dr-recovery-week03-db	stopped
+dr-recovery-week04-073350	stopped

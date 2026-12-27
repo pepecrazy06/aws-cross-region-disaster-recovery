@@ -9,6 +9,7 @@
 | Ngày | Công việc | Thời lượng thực tế (giờ) | Kết quả |
 |---|---|---:|---|
 | 26/12/2026 | Rà soát hạ tầng và bản sao ở hai vùng. Kiểm thử Flask, MySQL, S3 và CloudWatch. Dừng tài nguyên dùng trong buổi, kết thúc Learner Lab và lưu minh chứng. | 0,6 | [Biên bản Buổi 1](../week04/docs/01-preflight.md) và [7 ảnh minh chứng](../evidence/week04/README.md) |
-| | **Tổng hiện tại** | **0,6** | **Đã xác nhận Buổi 1** |
+| 27/12/2026 | Ghi marker MySQL và tệp thử S3, sao chép snapshot sang Oregon, mô phỏng gián đoạn Flask, kiểm thử Recovery và đo T0/T1. Bật lại Primary để kiểm tra, dừng các máy và End Lab. | Chờ xác nhận | RTO 23 phút 38,624 giây, RPO MySQL 6 phút 7,781 giây, RPO tệp thử S3 6 phút 7,784 giây. [Biên bản Buổi 2](../week04/docs/02-failover-drill.md) |
+| | **Tổng giờ đã xác nhận** | **0,6** | Buổi 1 |
 
-Thời lượng Buổi 1 do sinh viên xác nhận. Buổi diễn tập có T0/T1, số đo RTO/RPO và phần tổng kết sẽ được ghi vào ngày thực hiện.
+Thời lượng Buổi 1 do sinh viên xác nhận. T0 và T1 là mốc đo thời gian khôi phục. Thời lượng làm việc Buổi 2 chờ sinh viên xác nhận.

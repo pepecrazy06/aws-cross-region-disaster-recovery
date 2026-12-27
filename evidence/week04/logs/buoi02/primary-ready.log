@@ -1,0 +1,18 @@
+2026-12-27T10:24:36.261876771Z
+active
+{"region":"us-east-1","status":"ok"}
+
+{"mysql":"read","region":"us-east-1","s3":"list"}
+
+[
+    "dr-primary-flask-ready",
+    "DisasterRecovery/Flask",
+    "AppReady",
+    [
+        {
+            "Name": "InstanceId",
+            "Value": "i-0f968ef4505a5d3a5"
+        }
+    ],
+    "INSUFFICIENT_DATA"
+]
