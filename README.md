@@ -41,12 +41,13 @@ Thiết kế và kiểm thử chiến lược sao lưu và khôi phục (Backup 
 - Worklog ghi 8,0 giờ theo xác nhận của sinh viên, gồm 2,0 giờ thực hành ngày 21/12 và 6,0 giờ nghiên cứu, phân tích, đối chiếu hồ sơ ngày 22/12.
 - [Hồ sơ Tuần 3](week03/README.md) · [Báo cáo Tuần 3](docs/Week03_Report.md) · [Worklog](docs/Week03_Worklog.md) · [76 ảnh minh chứng](evidence/week03/README.md) · [Kế hoạch Tuần 4](week03/docs/07-week04-plan.md).
 
-## Tiến độ Tuần 4 (26–27/12/2026)
+## Tiến độ Tuần 4 (26–28/12/2026)
 
 - Buổi 1 đã rà soát hạ tầng và bản sao hai vùng. Kiểm thử Primary đọc được 6 bản ghi MySQL, xác minh SHA-256 của 2 tệp S3 ở cả hai vùng và thấy CloudWatch Alarm về OK.
 - Buổi 2 đã diễn tập gián đoạn Flask ở Virginia và khôi phục ở Oregon. **RTO 23 phút 38,624 giây**, **RPO MySQL 6 phút 7,781 giây** và **RPO trên tệp thử S3 6 phút 7,784 giây**, đều đạt mục tiêu. Recovery đọc và ghi được MySQL, tệp S3 khớp SHA-256.
-- Đã xác minh 3 EC2 và 4 RDS dừng trước End Lab. Learner Lab báo `Terminated`, hiển thị 5,8/50 USD ở lần kiểm tra cuối Buổi 2.
-- [Biên bản Buổi 1](week04/docs/01-preflight.md) · [Biên bản Buổi 2](week04/docs/02-failover-drill.md) · [Worklog Tuần 4](docs/Week04_Worklog.md) · [10 ảnh minh chứng và log](evidence/week04/README.md).
+- Đã xác minh 3 EC2 và 4 RDS dừng trước khi End Lab ở Buổi 2. Learner Lab báo `Terminated`, hiển thị 5,8/50 USD.
+- Buổi 3 đã đối chiếu log và ảnh, kiểm kê hai vùng và tổng hợp báo cáo. EC2 Primary và RDS Recovery Tuần 2 đã dừng trước khi End Lab. Mức hiển thị sau End Lab là 6,0/50 USD.
+- [Biên bản Buổi 1](week04/docs/01-preflight.md) · [Biên bản Buổi 2](week04/docs/02-failover-drill.md) · [Báo cáo tổng kết](docs/Week04_Report.md) · [Worklog Tuần 4](docs/Week04_Worklog.md) · [13 ảnh minh chứng và log](evidence/week04/README.md).
 
 ## Kế hoạch bốn tuần
 1. Nghiên cứu, thiết kế kiến trúc, thiết lập nền tảng, gắn thẻ.

@@ -28,3 +28,13 @@ Mốc kỹ thuật trong đầu ra terminal theo UTC. Ngày trong worklog theo g
 - [Log kiểm thử Recovery](logs/buoi02/recovery-terminal.log) và [JSON số đo RTO/RPO](logs/buoi02/measurements.json)
 - [Lịch sử alarm](logs/buoi02/cloudwatch-alarm.log), [lần mở lại Primary](logs/buoi02/primary-reopen.log), [kết quả Primary sẵn sàng](logs/buoi02/primary-ready.log) và [kiểm tra RDS đã dừng](logs/buoi02/rds-stop-verification.log)
 - [Biên bản Buổi 2](../../week04/docs/02-failover-drill.md)
+
+## Buổi 3 ngày 28/12/2026
+
+| STT | Ảnh | Phạm vi | Kết quả thấy trên ảnh |
+|---|---|---|---|
+| 11 | [Kiểm kê tài nguyên hai vùng](images/11-buoi03-resource-review.png) | `us-east-1` và `us-west-2` | UTC và Account ID trong đầu ra AWS CLI. Trạng thái EC2, RDS, snapshot và AMI, stack Oregon và số đối tượng S3 dưới `dr/` |
+| 12 | [Ngân sách sau khi mở lại Lab](images/12-buoi03-lab-budget.png) | Learner Lab | Đèn AWS xanh, bộ đếm đang chạy và mức hiển thị 6/50 USD. Ảnh không có Account ID hoặc dòng giờ UTC riêng |
+| 13 | [Sau End Lab Buổi 3](images/13-buoi03-lab-terminated.png) | Learner Lab | Đèn AWS đỏ, bộ đếm 00:00 và mức hiển thị 6/50 USD. Trạng thái Terminated được xác nhận trên giao diện khoảng 11:43 UTC+7 |
+
+Ảnh Buổi 3 đã che thông tin định danh phiên hoặc terminal. Ảnh 12 và 13 lần lượt ghi lúc Lab đang mở và sau khi kết thúc phiên ngày 28/12. [Báo cáo tổng kết](../../docs/Week04_Report.md).
