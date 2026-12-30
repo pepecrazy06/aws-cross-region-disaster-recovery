@@ -108,7 +108,9 @@ Trong lượt video-final-03, em dùng EC2 Recovery đã bật sẵn và khôi p
 
 Buổi 2 ngày 27/12 bật EC2 Recovery sau T0. Trong lượt quay ngày 30/12, EC2 Recovery đã chạy trước T0. Mỗi số RTO phản ánh thời gian khôi phục theo điều kiện của lượt đo tương ứng. Mỗi số RPO phản ánh mốc dữ liệu khôi phục được trong lượt đó. Hai lượt đo được đánh giá riêng theo mục tiêu RTO/RPO.
 
-## 4. Tài nguyên, chi phí và End Lab
+## 4. Tối ưu chi phí và dọn dẹp tài nguyên
+
+Em kiểm kê tài nguyên ở Virginia và Oregon, chỉ bật EC2 và RDS cần cho kiểm thử, rồi dừng các máy đã sử dụng khi kết thúc buổi để hạn chế chi phí vận hành. Em giữ AMI, snapshot, stack CloudFormation và dữ liệu S3 phục vụ khôi phục và đối chiếu.
 
 Cuối Buổi 2 ngày 27/12, đã xác minh 3 EC2 và 4 RDS ở trạng thái dừng trước khi End Lab. Hệ thống báo `Terminated`, đồng hồ `00:00`, mức đã dùng **5,8/50 USD**. [Ảnh sau End Lab](../evidence/week04/images/10-buoi02-lab-terminated.png) · [Log kiểm tra dừng RDS](../evidence/week04/logs/buoi02/rds-stop-verification.log).
 
@@ -132,7 +134,7 @@ Sau lượt quay ngày 30/12, Learner Lab báo kết thúc thành công, đèn A
 |---|---|
 | T0/T1, RTO và RPO | Có ảnh, log terminal và JSON đủ mốc UTC để tính lại |
 | Kiểm nghiệm dữ liệu | Có đối chiếu 2 marker MySQL, lần ghi thử tại Recovery và SHA-256 của tệp S3 |
-| Chi phí và End Lab | Có ảnh sau End Lab ở Buổi 2, Buổi 3 và lượt quay ngày 30/12 |
+| Tối ưu chi phí và dọn dẹp tài nguyên | Có kết quả kiểm kê hai vùng, log xác minh dừng tài nguyên và ảnh End Lab, gồm ảnh ghi nhận mức dùng 7,6/50 USD sau lượt quay ngày 30/12 |
 | Nhật ký ngày và Git | Có worklog 26–30/12, ghi rõ thời lượng đã xác nhận và thời lượng ước tính |
 | Video demo tối đa 10 phút | Đã hoàn thành, dài **7 phút 31 giây**. [Xem video trên Google Drive](https://drive.google.com/file/d/1nDzNdN2-utvcuRKuT1X4HLNsYDFfJRKr/view?usp=drive_link) |
 
