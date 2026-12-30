@@ -106,7 +106,7 @@ Trong lượt video-final-03, em dùng EC2 Recovery đã bật sẵn và khôi p
 | RPO MySQL | **4 phút 7,831 giây** | Đạt ≤ 30 phút |
 | RPO S3 trên tệp thử | **4 phút 6,255 giây** | Đạt ≤ 30 phút trong phép thử |
 
-Các số trên là kết quả của lượt quay 30/12. Bảng diễn tập ngày 27/12 ở đầu mục này ghi kết quả của Buổi 2.
+Buổi 2 ngày 27/12 bật EC2 Recovery sau T0. Trong lượt quay ngày 30/12, EC2 Recovery đã chạy trước T0. Mỗi số RTO phản ánh thời gian khôi phục theo điều kiện của lượt đo tương ứng. Mỗi số RPO phản ánh mốc dữ liệu khôi phục được trong lượt đó. Hai lượt đo được đánh giá riêng theo mục tiêu RTO/RPO.
 
 ## 4. Tài nguyên, chi phí và End Lab
 
