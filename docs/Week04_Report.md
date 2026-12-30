@@ -9,8 +9,8 @@ Khôi phục sau thảm họa liên vùng giữa `us-east-1` và `us-west-2`
 | GVHD | Huỳnh Xuân Phụng |
 | Nhóm | Monitoring & Operations |
 | Môn học | Điện toán đám mây – HK1 2026–2027, đợt 2 |
-| Thời gian | 26–28/12/2026 theo giờ Việt Nam (UTC+7) |
-| Thời lượng ghi nhận | Khoảng 5,85 giờ đến bước tổng hợp hồ sơ. Gồm 0,6 giờ đã xác nhận ở Buổi 1, 3,5 giờ ước tính ở Buổi 2 và 1,75 giờ ước tính ở Buổi 3 |
+| Thời gian | 26–30/12/2026 theo giờ Việt Nam (UTC+7) |
+| Thời lượng ghi nhận | Khoảng 8 giờ, gồm 0,6 giờ đã xác nhận và 7,4 giờ ước tính. Phần chuẩn bị, quay và hoàn thiện video ngày 30/12 ghi 2,15 giờ ước tính |
 
 ## 1. Mục tiêu và tiến độ
 
@@ -21,7 +21,7 @@ Em xây dựng và kiểm thử phương án Backup & Restore giữa Virginia v�
 | Tuần 1 | Chuẩn bị mạng Primary, hai bucket S3, key pair Oregon và sơ đồ nền tảng. [Báo cáo Tuần 1](Week01_Report.md) |
 | Tuần 2 | Dựng mạng Recovery, triển khai EC2–Flask–RDS–S3, kiểm thử AMI Copy, RDS Snapshot Copy, S3 CRR, AWS Backup và diễn tập sơ bộ. [Báo cáo Tuần 2](Week02_Report.md) |
 | Tuần 3 | Kiểm thử CloudWatch `OK → ALARM → OK`, dựng stack Recovery gồm 17 tài nguyên, mô phỏng chuyển hướng qua SSM và đưa RPO MySQL về 5 phút 54,043 giây. [Báo cáo Tuần 3](Week03_Report.md) |
-| Tuần 4 | Buổi 1 rà soát hệ thống. Buổi 2 thực hiện diễn tập có T0/T1. Buổi 3 đối chiếu minh chứng, kiểm kê và tổng hợp hồ sơ. [Biên bản Buổi 1](../week04/docs/01-preflight.md) · [Biên bản Buổi 2](../week04/docs/02-failover-drill.md) |
+| Tuần 4 | Buổi 1 rà soát hệ thống. Buổi 2 thực hiện diễn tập có T0/T1. Buổi 3 đối chiếu minh chứng, kiểm kê và tổng hợp hồ sơ. Ngày 30/12 quay video demo với lượt đo riêng video-final-03. [Biên bản Buổi 1](../week04/docs/01-preflight.md) · [Biên bản Buổi 2](../week04/docs/02-failover-drill.md) |
 
 ## 2. Kiến trúc dùng trong diễn tập Tuần 4
 
@@ -89,6 +89,25 @@ RTO bao gồm thời gian chờ restore RDS, xác thực và kiểm thử thủ 
 - RDS được khôi phục từ snapshot thủ công liên vùng. Kết quả sao lưu vào vault AWS Backup thuộc phép thử riêng ở Tuần 2.
 - Lịch sử alarm của Buổi 2 ghi `OK → ALARM → INSUFFICIENT_DATA`. AWS chấp nhận mẫu `AppReady=1` khi kiểm tra lại Primary. [Lịch sử CloudWatch](../evidence/week04/logs/buoi02/cloudwatch-alarm.log).
 
+### Lượt quay demo ngày 30/12/2026
+
+Trong lượt video-final-03, em dùng EC2 Recovery đã bật sẵn và khôi phục một RDS private mới ở Oregon từ bản sao snapshot của lượt quay. T0 được ghi khi dừng Flask ở Virginia. T1 được ghi khi Flask ở Oregon đọc được marker trước snapshot, ghi được bản ghi mới và xác nhận mã SHA-256 của tệp thử S3 khớp với nguồn. Em kiểm thử qua Session Manager.
+
+| Mốc UTC ngày 30/12/2026 | Thời gian |
+|---|---|
+| Marker MySQL được phục hồi | 09:29:44.237528 |
+| S3 nguồn xác nhận ghi tệp thử | 09:29:45.814101 |
+| T0 | 09:33:52.068837 |
+| T1 | 09:45:34.176151 |
+
+| Chỉ số của video-final-03 | Kết quả | Mục tiêu |
+|---|---:|---|
+| RTO | **11 phút 42,107 giây** | Đạt ≤ 60 phút |
+| RPO MySQL | **4 phút 7,831 giây** | Đạt ≤ 30 phút |
+| RPO S3 trên tệp thử | **4 phút 6,255 giây** | Đạt ≤ 30 phút trong phép thử |
+
+Các số trên là kết quả của lượt quay 30/12. Bảng diễn tập ngày 27/12 ở đầu mục này ghi kết quả của Buổi 2.
+
 ## 4. Tài nguyên, chi phí và End Lab
 
 Cuối Buổi 2 ngày 27/12, đã xác minh 3 EC2 và 4 RDS ở trạng thái dừng trước khi End Lab. Hệ thống báo `Terminated`, đồng hồ `00:00`, mức đã dùng **5,8/50 USD**. [Ảnh sau End Lab](../evidence/week04/images/10-buoi02-lab-terminated.png) · [Log kiểm tra dừng RDS](../evidence/week04/logs/buoi02/rds-stop-verification.log).
@@ -105,20 +124,22 @@ Các mốc ngân sách là số hệ thống hiển thị tại thời điểm q
 
 Cuối Buổi 3, đã dừng EC2 `dr-primary-web` và RDS `dr-recovery-db` theo yêu cầu của sinh viên. Đến 04:42:54 UTC ngày 28/12, Console đã báo EC2 `Stopped` và RDS `Stopped temporarily`. Sau đó đã End Lab và xác nhận `Terminated`, đồng hồ `00:00`, mức dùng **6,0/50 USD** lúc 04:43:22 UTC. AMI, snapshot, stack và dữ liệu S3 được giữ. [Ảnh sau End Lab Buổi 3](../evidence/week04/images/13-buoi03-lab-terminated.png).
 
+Sau lượt quay ngày 30/12, Learner Lab báo kết thúc thành công, đèn AWS đỏ và đồng hồ về 00:00. Tại thời điểm chụp, mức sử dụng hiển thị **7,6/50 USD**. [Ảnh sau End Lab của lượt quay](../evidence/week04/images/14-video-final-03-after-end-lab.png).
+
 ## 5. Minh chứng, worklog và bàn giao
 
 | Hạng mục theo góp ý GVHD | Đối chiếu |
 |---|---|
 | T0/T1, RTO và RPO | Có ảnh, log terminal và JSON đủ mốc UTC để tính lại |
 | Kiểm nghiệm dữ liệu | Có đối chiếu 2 marker MySQL, lần ghi thử tại Recovery và SHA-256 của tệp S3 |
-| Chi phí và End Lab | Có ảnh End Lab ở cả Buổi 2 và Buổi 3. Buổi 3 có thêm ảnh kiểm kê và ngân sách lúc mở lại |
-| Nhật ký ngày và Git | Có worklog 26–28/12. Buổi 1 và Buổi 2 có commit riêng. Thời lượng ước tính ở Buổi 2 và 3 dựa trên kế hoạch sinh viên nhớ đã thực hiện |
-| Video demo tối đa 10 phút | Để thực hiện sau bước chốt báo cáo và worklog |
+| Chi phí và End Lab | Có ảnh sau End Lab ở Buổi 2, Buổi 3 và lượt quay ngày 30/12 |
+| Nhật ký ngày và Git | Có worklog 26–30/12, ghi rõ thời lượng đã xác nhận và thời lượng ước tính |
+| Video demo tối đa 10 phút | Đã hoàn thành, dài **7 phút 31 giây**. [Xem video trên Google Drive](https://drive.google.com/file/d/1nDzNdN2-utvcuRKuT1X4HLNsYDFfJRKr/view?usp=drive_link) |
 
-Đã đối chiếu 10 ảnh Buổi 1–2 và bổ sung 3 ảnh Buổi 3. Ảnh terminal T0/T1 chứng minh mốc UTC và kết quả ứng dụng. Account ID dựa trên đối chiếu manifest có ARN snapshot và ảnh kiểm kê ngày 28/12. Ảnh Learner Lab thể hiện trạng thái phiên và ngân sách. [Danh mục 13 ảnh và log](../evidence/week04/README.md) · [Worklog](Week04_Worklog.md) · [Commit hồ sơ Buổi 2](https://github.com/pepecrazy06/aws-cross-region-disaster-recovery/commit/ca44e95b49fc4449f54bdf02df900986fcbbcc4f).
+Danh mục có 13 ảnh từ ba buổi thực hành và một ảnh sau End Lab của lượt quay. Ảnh terminal Buổi 2 chứng minh mốc UTC và kết quả ứng dụng. Bảng cuối video hiển thị T0, T1 và ba chỉ số của lượt video-final-03. [Danh mục 14 ảnh và log](../evidence/week04/README.md) · [Worklog](Week04_Worklog.md) · [Commit hồ sơ Buổi 2](https://github.com/pepecrazy06/aws-cross-region-disaster-recovery/commit/ca44e95b49fc4449f54bdf02df900986fcbbcc4f).
 
 ## 6. Kết luận và khai báo AI
 
 Phương án Backup & Restore khôi phục thành công Flask ở Oregon trong **23 phút 38,624 giây**. Phép thử MySQL có **RPO 6 phút 7,781 giây**, đạt mục tiêu 30 phút. Kết quả nhất quán với dữ liệu phục hồi tới thời điểm snapshot, thể hiện qua marker có mặt và marker bị thiếu.
 
-AI hỗ trợ thao tác AWS trong phạm vi được sinh viên cho phép, kiểm tra log và minh chứng, tính lại RTO/RPO và soạn hồ sơ. Sinh viên xác định phạm vi diễn tập, cung cấp thông tin về thời gian làm việc và chịu trách nhiệm trình bày kết quả khi vấn đáp.
+AI hỗ trợ thao tác AWS trong phạm vi được sinh viên cho phép, chuẩn bị script demo, đối chiếu kết quả đo và soạn hồ sơ. Em trực tiếp thao tác trong lượt quay video, kiểm tra kết quả và trình bày bài demo.

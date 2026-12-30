@@ -38,3 +38,11 @@ Mốc kỹ thuật trong đầu ra terminal theo UTC. Ngày trong worklog theo g
 | 13 | [Sau End Lab Buổi 3](images/13-buoi03-lab-terminated.png) | Learner Lab | Đèn AWS đỏ, bộ đếm 00:00 và mức hiển thị 6/50 USD. Trạng thái Terminated được xác nhận trên giao diện khoảng 11:43 UTC+7 |
 
 Ảnh Buổi 3 đã che thông tin định danh phiên hoặc terminal. Ảnh 12 và 13 lần lượt ghi lúc Lab đang mở và sau khi kết thúc phiên ngày 28/12. [Báo cáo tổng kết](../../docs/Week04_Report.md).
+
+## Lượt quay video-final-03 ngày 30/12/2026
+
+| STT | Ảnh | Phạm vi | Kết quả thấy trên ảnh |
+|---|---|---|---|
+| 14 | [Sau End Lab của lượt quay](images/14-video-final-03-after-end-lab.png) | Learner Lab | Đèn AWS đỏ, bộ đếm 00:00, thông báo kết thúc thành công và mức sử dụng hiển thị 7,6/50 USD |
+
+Kết quả của lượt quay và link video nằm trong [báo cáo tổng kết](../../docs/Week04_Report.md).

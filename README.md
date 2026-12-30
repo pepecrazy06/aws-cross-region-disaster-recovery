@@ -47,7 +47,7 @@ Thiết kế và kiểm thử chiến lược sao lưu và khôi phục (Backup 
 - Buổi 2 đã diễn tập gián đoạn Flask ở Virginia và khôi phục ở Oregon. **RTO 23 phút 38,624 giây**, **RPO MySQL 6 phút 7,781 giây** và **RPO trên tệp thử S3 6 phút 7,784 giây**, đều đạt mục tiêu. Recovery đọc và ghi được MySQL, tệp S3 khớp SHA-256.
 - Đã xác minh 3 EC2 và 4 RDS dừng trước khi End Lab ở Buổi 2. Learner Lab báo `Terminated`, hiển thị 5,8/50 USD.
 - Buổi 3 đã đối chiếu log và ảnh, kiểm kê hai vùng và tổng hợp báo cáo. EC2 Primary và RDS Recovery Tuần 2 đã dừng trước khi End Lab. Mức hiển thị sau End Lab là 6,0/50 USD.
-- [Biên bản Buổi 1](week04/docs/01-preflight.md) · [Biên bản Buổi 2](week04/docs/02-failover-drill.md) · [Báo cáo tổng kết](docs/Week04_Report.md) · [Worklog Tuần 4](docs/Week04_Worklog.md) · [13 ảnh minh chứng và log](evidence/week04/README.md).
+- [Biên bản Buổi 1](week04/docs/01-preflight.md) · [Biên bản Buổi 2](week04/docs/02-failover-drill.md) · [Báo cáo tổng kết và link video demo](docs/Week04_Report.md) · [Worklog Tuần 4](docs/Week04_Worklog.md) · [14 ảnh minh chứng và log](evidence/week04/README.md).
 
 ## Kế hoạch bốn tuần
 1. Nghiên cứu, thiết kế kiến trúc, thiết lập nền tảng, gắn thẻ.
